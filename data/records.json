@@ -11,7 +11,10 @@
     "decision": "John challenged the visual claim and asked for comparison against the whole scene.",
     "result": "John subsequently accepted Aether and told the agent to leave it alone. That acceptance applies to the later build.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 01",
@@ -30,7 +33,10 @@
     "decision": "John asked the agent to repeat the actual assignment and account for each asset.",
     "result": "The agent acknowledged the 1-of-10 scope mismatch. The video had overstated the breadth of the work.",
     "standard": "Scope control",
-    "competencies": ["Technical leadership", "Quality assurance"],
+    "competencies": [
+      "Technical leadership",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 02",
@@ -49,7 +55,9 @@
     "decision": "John made the reference images the visual acceptance standard and rejected the substitutes.",
     "result": "John praised a later visual pass. The following animation issues were separate.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction"],
+    "competencies": [
+      "Creative direction"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 03",
@@ -68,7 +76,10 @@
     "decision": "John requested a rebuilt hand, five distinct fingers and consistent black armor.",
     "result": "Several visual iterations followed.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 04",
@@ -87,7 +98,9 @@
     "decision": "John specified larger, recognizable, oval thumbprints and visible feedback.",
     "result": "A design correction from phone use.",
     "standard": "Mobile interaction",
-    "competencies": ["UI/UX design"],
+    "competencies": [
+      "UI/UX design"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 05",
@@ -106,7 +119,9 @@
     "decision": "John clarified the visual objective, prop consistency and hand contact.",
     "result": "The complaint concerned game presentation. The review has no separate acceptance record for every animation.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction"],
+    "competencies": [
+      "Creative direction"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "Retrospective 06",
@@ -125,7 +140,10 @@
     "decision": "John supplied the operator’s own movement, identified the bad frames and corrected arm length, follow-through and return.",
     "result": "John accepted a later pass for publication. Windup and then Beyond the Ridge were reported live.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Technical instruction"],
+    "competencies": [
+      "Creative direction",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 07",
@@ -144,7 +162,9 @@
     "decision": "John reissued the release instruction and requested a desktop launcher.",
     "result": "The agent reported the Netlify release after the follow-up.",
     "standard": "Release synchronization",
-    "competencies": ["Release engineering"],
+    "competencies": [
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 08",
@@ -163,7 +183,9 @@
     "decision": "John supplied screenshots to identify the four distinct builds.",
     "result": "The lineup was corrected.",
     "standard": "Evidence integrity",
-    "competencies": ["Quality assurance"],
+    "competencies": [
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 09",
@@ -182,7 +204,10 @@
     "decision": "John specified a menu opening, deliberate gameplay and a cinematic walkthrough, then paused posting until GitHub was ready.",
     "result": "The agent subsequently reported four sets of links, repos and videos. That does not establish that LinkedIn posts were published.",
     "standard": "Evidence integrity",
-    "competencies": ["Creative direction", "Technical instruction"],
+    "competencies": [
+      "Creative direction",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 10",
@@ -201,7 +226,10 @@
     "decision": "John told the agent to fix the existing launcher.",
     "result": "The agent updated the original, removed the duplicate and checked the trampoline path. John also flagged camera control during the water-balloon activity.",
     "standard": "Release synchronization",
-    "competencies": ["Product engineering", "Release engineering"],
+    "competencies": [
+      "Product engineering",
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 11",
@@ -220,7 +248,10 @@
     "decision": "John separated walkability, character collision and visibility rules.",
     "result": "The launcher was updated. No independent acceptance for every collision edge case.",
     "standard": "Regression prevention",
-    "competencies": ["Product engineering", "Quality assurance"],
+    "competencies": [
+      "Product engineering",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "Retrospective 12",
@@ -239,7 +270,10 @@
     "decision": "John asked for integrated poses, richer sequences and explicit target selection.",
     "result": "A subsequent control update was reported.",
     "standard": "Mobile interaction",
-    "competencies": ["Product engineering", "UI/UX design"],
+    "competencies": [
+      "Product engineering",
+      "UI/UX design"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 13",
@@ -258,7 +292,10 @@
     "decision": "John challenged the reconstruction method and insisted on a real 3D rider with the same fidelity as the concept.",
     "result": "The reconstruction workflow changed and multiple rider generations were compared.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 14",
@@ -277,7 +314,9 @@
     "decision": "John requested replacement links and playable video.",
     "result": "The agent supplied fresh, compressed copies.",
     "standard": "Release synchronization",
-    "competencies": ["Release engineering"],
+    "competencies": [
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 15",
@@ -296,7 +335,9 @@
     "decision": "John specified crouch and spring, corrected the pose and preserved a valid alternate grab.",
     "result": "The later missing-grab issue concerned which poses actually appeared in play.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction"],
+    "competencies": [
+      "Creative direction"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 16",
@@ -315,7 +356,10 @@
     "decision": "John required the reference and reconstruction workflow across stance, turns, tuck and jumps.",
     "result": "John then caught wrist and mesh artifacts during inspection.",
     "standard": "Approved-work preservation",
-    "competencies": ["Creative direction", "Technical leadership"],
+    "competencies": [
+      "Creative direction",
+      "Technical leadership"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 17",
@@ -334,7 +378,10 @@
     "decision": "John flagged the artifact in the rendered rider.",
     "result": "The agent removed it and added a disconnected-geometry check across 13 poses.",
     "standard": "Regression prevention",
-    "competencies": ["Quality assurance", "Software verification"],
+    "competencies": [
+      "Quality assurance",
+      "Software verification"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 18",
@@ -353,7 +400,9 @@
     "decision": "John repeated the request and directed a cleanup.",
     "result": "The agent verified ALPINE.app and moved 36 development items.",
     "standard": "Release synchronization",
-    "competencies": ["Product engineering"],
+    "competencies": [
+      "Product engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 19",
@@ -372,7 +421,9 @@
     "decision": "John asked for rider-specific assets, alignment to the board and a more convincing ponytail.",
     "result": "These were visual review findings.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction"],
+    "competencies": [
+      "Creative direction"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "Retrospective 20",
@@ -391,7 +442,10 @@
     "decision": "John specified a persistent tap toggle distinct from steering, less chrome and notification placement away from the thumb.",
     "result": "The later HUD release is documented in ledger 187–191.",
     "standard": "Mobile interaction",
-    "competencies": ["UI/UX design", "Frontend development"],
+    "competencies": [
+      "UI/UX design",
+      "Frontend development"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 21 · Implementation Ledger 187–191",
@@ -411,7 +465,9 @@
     "decision": "John called out the specific run, board contact and unstable edges.",
     "result": "These were separate gameplay observations. The agent found no physical-device sign-off for all three.",
     "standard": "Regression prevention",
-    "competencies": ["Quality assurance"],
+    "competencies": [
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "Retrospective 22",
@@ -430,7 +486,10 @@
     "decision": "John described the missing end state and navigation.",
     "result": "The 1.4.0 release reported results and replay/menu controls.",
     "standard": "Regression prevention",
-    "competencies": ["Product engineering", "Quality assurance"],
+    "competencies": [
+      "Product engineering",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 23",
@@ -449,7 +508,9 @@
     "decision": "John required an actual GitHub repository and usable release.",
     "result": "Later GitHub and Netlify checkpoints are documented through 1.5.6 for this review.",
     "standard": "Repository rehydration",
-    "competencies": ["Release engineering"],
+    "competencies": [
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 24",
@@ -468,7 +529,10 @@
     "decision": "John separated immediate input from animation speed and required smooth chaining without losing automatic tricks.",
     "result": "Several successive revisions were needed. A single sensitivity change did not satisfy the request.",
     "standard": "Regression prevention",
-    "competencies": ["Product engineering", "UI/UX design"],
+    "competencies": [
+      "Product engineering",
+      "UI/UX design"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 25",
@@ -487,7 +551,10 @@
     "decision": "John asked why the work was absent from gameplay and why the duel repeated.",
     "result": "Ledger 181–183 confirms the missing coverage and later duel work.",
     "standard": "Evidence integrity",
-    "competencies": ["Quality assurance", "Software verification"],
+    "competencies": [
+      "Quality assurance",
+      "Software verification"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 26 · Implementation Ledger 181–183",
@@ -507,7 +574,10 @@
     "decision": "John proposed preparing the likely course during menu selection.",
     "result": "Ledger 184–186 records Chrome improvements. Phone frame pacing remained unverified.",
     "standard": "Resource stewardship",
-    "competencies": ["Product engineering", "Resource governance"],
+    "competencies": [
+      "Product engineering",
+      "Resource governance"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 27 · Implementation Ledger 184–186",
@@ -527,7 +597,9 @@
     "decision": "John authorized cleanup of reproducible clips and temporary files while protecting project work.",
     "result": "The Dec 20 cleanup reported 9.66 GB recovered.",
     "standard": "Resource stewardship",
-    "competencies": ["Resource governance"],
+    "competencies": [
+      "Resource governance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 28",
@@ -546,7 +618,10 @@
     "decision": "John made the badge treatment standard and requested a real landing page.",
     "result": "The agent recovered the prior badge source and published the illustrated landing page.",
     "standard": "Editorial clarity",
-    "competencies": ["Frontend development", "Release engineering"],
+    "competencies": [
+      "Frontend development",
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 29",
@@ -565,7 +640,10 @@
     "decision": "John reiterated public recovery, including the source and instructions needed by other agents.",
     "result": "The subsequent record identifies a public quickstart and selective restore path.",
     "standard": "Repository rehydration",
-    "competencies": ["Technical leadership", "Release engineering"],
+    "competencies": [
+      "Technical leadership",
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 30",
@@ -584,7 +662,10 @@
     "decision": "John distinguished partial recovery from full archival extraction and told the agent to reclaim everything safely reproducible.",
     "result": "Dec 22 audit recorded 35 offloads, 1,230 deduplicated paths and 9.29 GiB recovered.",
     "standard": "Repository rehydration",
-    "competencies": ["Resource governance", "Release engineering"],
+    "competencies": [
+      "Resource governance",
+      "Release engineering"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 31 · Spatial recovery receipt",
@@ -603,7 +684,10 @@
     "decision": "John demanded a clear connection status and the exact steps for use away from the host.",
     "result": "Pairing was confirmed. The prompt alone does not establish a wrong-account login.",
     "standard": "Mobile interaction",
-    "competencies": ["UI/UX design", "Operational analysis"],
+    "competencies": [
+      "UI/UX design",
+      "Operational analysis"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 32",
@@ -622,7 +706,10 @@
     "decision": "John asked where to type and required a polished composer.",
     "result": "The agent exposed input, microphone and Send, then redesigned the composer.",
     "standard": "Mobile interaction",
-    "competencies": ["UI/UX design", "Frontend development"],
+    "competencies": [
+      "UI/UX design",
+      "Frontend development"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 33",
@@ -641,7 +728,10 @@
     "decision": "John clarified the operator’s launch path and requested better connection and playback controls.",
     "result": "A dedicated iPhone icon and interface revisions followed.",
     "standard": "Mobile interaction",
-    "competencies": ["Frontend development", "UI/UX design"],
+    "competencies": [
+      "Frontend development",
+      "UI/UX design"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 34",
@@ -660,7 +750,9 @@
     "decision": "John required user-controlled stopping, session continuity and conversation restoration.",
     "result": "Restoration was reported. Speech input failed again.",
     "standard": "Shared conversational state",
-    "competencies": ["Product engineering"],
+    "competencies": [
+      "Product engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 35",
@@ -679,7 +771,10 @@
     "decision": "John required restoration and checks against recurrence.",
     "result": "Ledger 1–10 records recovery of all 11 projects.",
     "standard": "Regression prevention",
-    "competencies": ["Quality assurance", "Software verification"],
+    "competencies": [
+      "Quality assurance",
+      "Software verification"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 36 · Implementation Ledger 1–10",
@@ -699,7 +794,10 @@
     "decision": "John required dated records of what failed, why, who intervened and what changed, accessible in the app.",
     "result": "Ledger 11–16 and 80 onward document implementation and later gaps.",
     "standard": "Implementation accountability",
-    "competencies": ["Engineering process design", "Technical leadership"],
+    "competencies": [
+      "Engineering process design",
+      "Technical leadership"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 37 · Implementation Ledger 11–16",
@@ -718,7 +816,9 @@
     "decision": "John demanded the cause, recovery and a record of failed attempts.",
     "result": "Ledger 17–25 records supervision and routing fixes. The exit trigger remained unknown.",
     "standard": "Implementation accountability",
-    "competencies": ["Operational analysis"],
+    "competencies": [
+      "Operational analysis"
+    ],
     "status": "Corroborated",
     "outcome": "Partial",
     "source": "Retrospective 38 · Implementation Ledger 17–25",
@@ -738,7 +838,10 @@
     "decision": "John demanded an actual end-to-end test.",
     "result": "Ledger 26–37 records streaming transcription and lab checks. Physical microphone acceptance remained separate.",
     "standard": "Evidence integrity",
-    "competencies": ["Quality assurance", "UI/UX design"],
+    "competencies": [
+      "Quality assurance",
+      "UI/UX design"
+    ],
     "status": "Corroborated",
     "outcome": "Partial",
     "source": "Retrospective 39 · Implementation Ledger 26–37",
@@ -758,7 +861,10 @@
     "decision": "John expanded the correction to the estate and pointed the agent back to Surface Assistant and the real project files.",
     "result": "The evidence workflow changed. A separate file-access defect follows.",
     "standard": "Capability inventory",
-    "competencies": ["Systems architecture", "Agentic orchestration"],
+    "competencies": [
+      "Systems architecture",
+      "Agentic orchestration"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 40",
@@ -777,7 +883,10 @@
     "decision": "John asked for audio alongside the text, a complete file, playback controls and preservation of Kokoro.",
     "result": "Ledger 50–60 records the shift to a shared host recording.",
     "standard": "Progressive delivery",
-    "competencies": ["Product engineering", "UI/UX design"],
+    "competencies": [
+      "Product engineering",
+      "UI/UX design"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 41 · Implementation Ledger 50–60",
@@ -796,7 +905,10 @@
     "decision": "John challenged removal of read access and separated inspection from edit permission.",
     "result": "Ledger 61–64 documents scoped reads.",
     "standard": "AgentCapabilityParity",
-    "competencies": ["Agentic orchestration", "Systems architecture"],
+    "competencies": [
+      "Agentic orchestration",
+      "Systems architecture"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 42 · Implementation Ledger 61–65",
@@ -816,7 +928,10 @@
     "decision": "John assigned the router to guide investigation and the agent to inspect evidence.",
     "result": "Ledger 63–64 records the separation.",
     "standard": "Deterministic computational authority",
-    "competencies": ["Agentic orchestration", "Systems architecture"],
+    "competencies": [
+      "Agentic orchestration",
+      "Systems architecture"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 43 · Implementation Ledger 63–65",
@@ -836,7 +951,10 @@
     "decision": "John required capability parity and defined a standing job with a trigger and recovery.",
     "result": "Ledger 80–112 shows one review reached verification. Ledger 180 records a separate blocked review.",
     "standard": "AgentCapabilityParity",
-    "competencies": ["Agentic orchestration", "Engineering process design"],
+    "competencies": [
+      "Agentic orchestration",
+      "Engineering process design"
+    ],
     "status": "Corroborated",
     "outcome": "Partial",
     "source": "Retrospective 44 · Implementation Ledger 80–112, 180",
@@ -856,7 +974,10 @@
     "decision": "John escalated the audio defect and questioned which build the phone received.",
     "result": "Ledger 113–117 records revision checks. The earlier phone build could not be identified retroactively.",
     "standard": "Evidence integrity",
-    "competencies": ["Software verification", "Release engineering"],
+    "competencies": [
+      "Software verification",
+      "Release engineering"
+    ],
     "status": "Corroborated",
     "outcome": "Partial",
     "source": "Retrospective 45 · Implementation Ledger 113–117",
@@ -875,7 +996,10 @@
     "decision": "John rejected waiting for the entire file and directed staged delivery.",
     "result": "Ledger 115–124 measured playback advancing after 3.095 seconds in the lab. Full generation still took longer.",
     "standard": "Progressive delivery",
-    "competencies": ["Resource governance", "Product engineering"],
+    "competencies": [
+      "Resource governance",
+      "Product engineering"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 46 · Implementation Ledger 115–124",
@@ -895,7 +1019,10 @@
     "decision": "John rejected the build and required a usable typing view.",
     "result": "Ledger 145–179 preserves both failures and device measurements. At 21:15 on Dec 21 John confirmed the revised build worked.",
     "standard": "Mobile interaction",
-    "competencies": ["Frontend development", "Quality assurance"],
+    "competencies": [
+      "Frontend development",
+      "Quality assurance"
+    ],
     "status": "Accepted",
     "outcome": "Operator accepted",
     "source": "Retrospective 47 · Implementation Ledger 145–179",
@@ -915,7 +1042,9 @@
     "decision": "John required inventory and reuse first.",
     "result": "A prevented duplication risk.",
     "standard": "Capability inventory",
-    "competencies": ["Systems architecture"],
+    "competencies": [
+      "Systems architecture"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Retrospective 48",
@@ -934,7 +1063,10 @@
     "decision": "John identified the wrong asset and limited review to the usable female rider.",
     "result": "The rejected specimen was excluded.",
     "standard": "Approved-work preservation",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 49",
@@ -953,7 +1085,10 @@
     "decision": "John challenged the duration and had to ask for a link.",
     "result": "The agent shortened routine checks and supplied an interactive Netlify link.",
     "standard": "Resource stewardship",
-    "competencies": ["Technical leadership", "Resource governance"],
+    "competencies": [
+      "Technical leadership",
+      "Resource governance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 50",
@@ -972,7 +1107,10 @@
     "decision": "John required articulated fingers, skeletal inspection and consistent anatomy.",
     "result": "Whole-body review followed.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 51",
@@ -991,7 +1129,10 @@
     "decision": "John distinguished the live approved build from a candidate requiring visual review.",
     "result": "The prior release was to stay available.",
     "standard": "Validation authority",
-    "competencies": ["Technical leadership", "Release engineering"],
+    "competencies": [
+      "Technical leadership",
+      "Release engineering"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 52",
@@ -1010,7 +1151,10 @@
     "decision": "John designated reference B as the geometric standard.",
     "result": "Later improvements did not settle every concern.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Technical instruction"],
+    "competencies": [
+      "Creative direction",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 53",
@@ -1029,7 +1173,10 @@
     "decision": "John limited the edit to the pinky toe and returned the agent to the approved model.",
     "result": "The heel and other four toes became explicit preservation requirements.",
     "standard": "Approved-work preservation",
-    "competencies": ["Technical leadership", "Quality assurance"],
+    "competencies": [
+      "Technical leadership",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 54",
@@ -1048,7 +1195,10 @@
     "decision": "John required separation, fidelity in motion and an end to repeated unproductive edits.",
     "result": "Functional tests could not confer visual acceptance.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Quality assurance"],
+    "competencies": [
+      "Creative direction",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "Retrospective 55",
@@ -1067,7 +1217,10 @@
     "decision": "John required the exact revision, viewport, frame rate, release notes, agent instructions and both destinations.",
     "result": "The agent reported v0.2.1 synchronized after further prompts. The later v0.3.0 receipt documents publication and remaining review.",
     "standard": "Release synchronization",
-    "competencies": ["Release engineering", "Software verification"],
+    "competencies": [
+      "Release engineering",
+      "Software verification"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
     "source": "Retrospective 56",
@@ -1086,7 +1239,10 @@
     "decision": "John required fresh evidence and failure propagation while preserving the mannequin.",
     "result": "The v0.3.0 receipt records 14 clean-build jobs and an updated gate.",
     "standard": "Validation authority",
-    "competencies": ["Software verification", "Engineering process design"],
+    "competencies": [
+      "Software verification",
+      "Engineering process design"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 57 · MF-SSC-001 receipt",
@@ -1106,7 +1262,10 @@
     "decision": "John pushed for shared objectives, context, evidence and registered procedures.",
     "result": "The later report showed 11/11 recovered on synthetic cases. That does not establish real-world advising quality.",
     "standard": "Shared conversational state",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Retrospective 58",
@@ -1125,7 +1284,10 @@
     "decision": "John required actual inference traces, a model-disabled baseline and validated language proposals.",
     "result": "The audit at a4757c4 found JavaScript owned planning. It did not establish unique model benefit.",
     "standard": "Evidence integrity",
-    "competencies": ["AI implementation", "Software verification"],
+    "competencies": [
+      "AI implementation",
+      "Software verification"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Retrospective 59",
@@ -1144,7 +1306,10 @@
     "decision": "John requested automatic initialization, modest device-appropriate models and measurable cooperation.",
     "result": "Ledger 200–205 records desktop Qwen3 and the separate mobile route.",
     "standard": "Local-first design",
-    "competencies": ["AI implementation", "Product engineering"],
+    "competencies": [
+      "AI implementation",
+      "Product engineering"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 60 · Implementation Ledger 200–205",
@@ -1163,7 +1328,10 @@
     "decision": "John challenged the routing and the adequacy of the system prompt.",
     "result": "Ledger 202–204 shows zero calls on both rejects. A broad prompt change also hurt two tests.",
     "standard": "Shared conversational state",
-    "competencies": ["AI implementation", "Quality assurance"],
+    "competencies": [
+      "AI implementation",
+      "Quality assurance"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 61 · Implementation Ledger 202–204",
@@ -1183,7 +1351,10 @@
     "decision": "John rejected relying on desktop success or just disabling inference.",
     "result": "Ledger 205–206 records mobile WebKit and later cached Qwen phone evidence. Crash cause and sustained phone reliability remain unconfirmed.",
     "standard": "Resource stewardship",
-    "competencies": ["AI implementation", "Resource governance"],
+    "competencies": [
+      "AI implementation",
+      "Resource governance"
+    ],
     "status": "Corroborated",
     "outcome": "Partial",
     "source": "Retrospective 62 · Implementation Ledger 205–206",
@@ -1203,7 +1374,10 @@
     "decision": "John required prospective-student guidance, interest retention and useful discovery before course selection.",
     "result": "Ledger 198–199 and 206–207 document reproduction and changes. Course suggestions still require clear source boundaries.",
     "standard": "Knowledge Boundary Awareness",
-    "competencies": ["Product engineering", "UI/UX design"],
+    "competencies": [
+      "Product engineering",
+      "UI/UX design"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 63 · Implementation Ledger 198–199, 206–207",
@@ -1223,7 +1397,10 @@
     "decision": "John supplied the contradictory screenshot.",
     "result": "Ledger 206–207. A model guess was accepted where the device clock was the authority.",
     "standard": "Deterministic computational authority",
-    "competencies": ["AI implementation", "Product engineering"],
+    "competencies": [
+      "AI implementation",
+      "Product engineering"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 64 · Implementation Ledger 206–207",
@@ -1242,7 +1419,10 @@
     "decision": "John required acknowledgment before asking, concurrent loading and progressive text.",
     "result": "Ledger 207 records presentation checks.",
     "standard": "Progressive delivery",
-    "competencies": ["Frontend development", "UI/UX design"],
+    "competencies": [
+      "Frontend development",
+      "UI/UX design"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 65 · Implementation Ledger 207",
@@ -1262,7 +1442,10 @@
     "decision": "John put complete prior exchanges, active and suspended goals, relevant evidence and receipts under coordinator control.",
     "result": "Ledger 208–213 records context tests. Raw JSON alone produced echoes and speaker confusion.",
     "standard": "Shared conversational state",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 66 · Implementation Ledger 208–213",
@@ -1282,7 +1465,10 @@
     "decision": "John stopped the search and authorized the design description as sufficient input.",
     "result": "That superseded the earlier source-recovery request.",
     "standard": "Scope control",
-    "competencies": ["Technical leadership", "Technical instruction"],
+    "competencies": [
+      "Technical leadership",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Retrospective 67",
@@ -1301,7 +1487,10 @@
     "decision": "John required Fieldnote as the speaker and genuinely animated feedback during a wait.",
     "result": "Ledger 214–218 finds reduced-motion CSS disabled blinking. Later tests measured three distinct pixel patterns.",
     "standard": "Editorial clarity",
-    "competencies": ["Frontend development", "UI/UX design"],
+    "competencies": [
+      "Frontend development",
+      "UI/UX design"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 68 · Implementation Ledger 214–218",
@@ -1321,7 +1510,10 @@
     "decision": "John required host knowledge and a coordinator decision about whether any model call was needed.",
     "result": "Ledger 216–220 records the wrong study route and later coverage checks.",
     "standard": "Executive review",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 69 · Implementation Ledger 216–220",
@@ -1341,7 +1533,10 @@
     "decision": "John extended the presentation standard to the rest of the recent sites.",
     "result": "Ledger 223–227 records nine automated site checks. That does not prove a native save or third-party preview cache refreshed.",
     "standard": "Release synchronization",
-    "competencies": ["Frontend development", "Release engineering"],
+    "competencies": [
+      "Frontend development",
+      "Release engineering"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 70 · Implementation Ledger 223–227",
@@ -1361,7 +1556,10 @@
     "decision": "John required UCSD and Miramar sources, visible uncertainty and a reusable provider and gap registry.",
     "result": "Ledger 228–241. This was an expansion of scope. No transfer equivalency should be inferred.",
     "standard": "Knowledge Boundary Awareness",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 71 · Implementation Ledger 228–241",
@@ -1381,7 +1579,9 @@
     "decision": "John required the public application to match the material institutions would inspect.",
     "result": "Ledger 242–251 records the rc.15 publication and later live alignment. John also separated CognitionForge inspection rights from reuse permission.",
     "standard": "Release synchronization",
-    "competencies": ["Release engineering"],
+    "competencies": [
+      "Release engineering"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 72 · Implementation Ledger 242–251",
@@ -1401,7 +1601,10 @@
     "decision": "John required a root-cause investigation and reliable explanations of the developer, prototype, roadmap, privacy, architecture and institutional limits.",
     "result": "Ledger 252–254 found a missed route, omitted real-source context and a validator that accepted a contradiction.",
     "standard": "Knowledge Boundary Awareness",
-    "competencies": ["AI implementation", "Software verification"],
+    "competencies": [
+      "AI implementation",
+      "Software verification"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 73 · Implementation Ledger 252–254 and 258",
@@ -1421,7 +1624,10 @@
     "decision": "John required ordinary off-topic conversation and return to the earlier task.",
     "result": "The agent later reproduced an owl correction going to course comparison and recall to academic discovery. Those exact failures were found in tests, ledger 260–266.",
     "standard": "Shared conversational state",
-    "competencies": ["AI implementation", "Quality assurance"],
+    "competencies": [
+      "AI implementation",
+      "Quality assurance"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Retrospective 74 · Implementation Ledger 260–266",
@@ -1440,7 +1646,10 @@
     "decision": "John instructed the agent to reuse one tab and origin, refresh and use the cache.",
     "result": "Ledger 256–259. Verified copies shared storage. Free space rose by 7.61 GB. Warm tests blocked downloads. Other growth remained unassigned.",
     "standard": "Cache-preserving qualification",
-    "competencies": ["Resource governance", "Software verification"],
+    "competencies": [
+      "Resource governance",
+      "Software verification"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 75 · Implementation Ledger 256–259",
@@ -1460,7 +1669,10 @@
     "decision": "John required shared changes in CognitionForge first, then a pinned Fieldnote dependency and real multi-turn tests.",
     "result": "The runtime was checked separately, then pinned in Fieldnote and exercised in an offline conversation. Earlier failed word-count and correction tests were retained.",
     "standard": "Regression prevention",
-    "competencies": ["Systems architecture", "Release engineering"],
+    "competencies": [
+      "Systems architecture",
+      "Release engineering"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 76 · Implementation Ledger 260–268",
@@ -1480,7 +1692,10 @@
     "decision": "John corrected the agent’s diagnosis and required stronger review of what reaches the user.",
     "result": "Ledger 267–268 records constrained validation, including a real offline conversation with four calls. Broad factual correctness remains unproven.",
     "standard": "Executive review",
-    "competencies": ["AI implementation", "Agentic orchestration"],
+    "competencies": [
+      "AI implementation",
+      "Agentic orchestration"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 77 · Implementation Ledger 267–268",
@@ -1500,7 +1715,10 @@
     "decision": "John made both GitHub handoff and verified live delivery part of completion.",
     "result": "Ledger 269–270 records Fieldnote 0.2.1-rc.18 and CognitionForge 0.1.0-rc.10 plus the matching Netlify manifest.",
     "standard": "Release synchronization",
-    "competencies": ["Release engineering", "Technical leadership"],
+    "competencies": [
+      "Release engineering",
+      "Technical leadership"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "Retrospective 78 · Implementation Ledger 269–270",
@@ -1520,7 +1738,10 @@
     "decision": "John specified a local-first browser build with an explicit distinction between the assistant identity and its adapter.",
     "result": "The hybrid build plan records the split. Later setup questions show that configuration still needed work.",
     "standard": "Local-first design",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "IronLoop v2 hybrid build instruction",
@@ -1539,7 +1760,10 @@
     "decision": "John challenged the assumption that filled settings proved successful operation.",
     "result": "The follow-up documents the failure. The cause and resolution are unconfirmed.",
     "standard": "Evidence integrity",
-    "competencies": ["Product engineering", "Quality assurance"],
+    "competencies": [
+      "Product engineering",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Partial",
     "source": "IronLoop settings follow-up",
@@ -1558,7 +1782,10 @@
     "decision": "John included ergonomics, state visibility and mobile strategy in the design review.",
     "result": "The directive names those criteria. A later Surface Assistant receipt tests viewport behavior separately.",
     "standard": "Editorial clarity",
-    "competencies": ["UI/UX design", "Frontend development"],
+    "competencies": [
+      "UI/UX design",
+      "Frontend development"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Mobile-first UX review",
@@ -1577,7 +1804,10 @@
     "decision": "John identified the phone as the active control surface during a distributed workflow experiment.",
     "result": "The message establishes the operating context. No uptime measurement survives in this record.",
     "standard": "Mobile interaction",
-    "competencies": ["Operational analysis", "Systems architecture"],
+    "competencies": [
+      "Operational analysis",
+      "Systems architecture"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Mobile operation context update",
@@ -1596,7 +1826,10 @@
     "decision": "John framed local workers as bounded participants under a persistent coordination layer.",
     "result": "The directive describes responsibilities. Deployment of each worker was outside the evidence reviewed.",
     "standard": "Scope control",
-    "competencies": ["Agentic orchestration", "Systems architecture"],
+    "competencies": [
+      "Agentic orchestration",
+      "Systems architecture"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Orchestration context brief",
@@ -1615,7 +1848,10 @@
     "decision": "John requested an execution summary focused on the feature as a standalone product.",
     "result": "The request establishes product scope. It does not establish a separate launch.",
     "standard": "Scope control",
-    "competencies": ["Product engineering", "Technical instruction"],
+    "competencies": [
+      "Product engineering",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Vault feature review",
@@ -1634,7 +1870,10 @@
     "decision": "John referred the reviewer to the screenshot and corrected the transcription.",
     "result": "The correction is recorded. The underlying matching behavior was not retested here.",
     "standard": "Evidence integrity",
-    "competencies": ["Quality assurance", "Technical instruction"],
+    "competencies": [
+      "Quality assurance",
+      "Technical instruction"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "WebMem question review",
@@ -1653,7 +1892,10 @@
     "decision": "John requested an inventory across the related delivery surfaces.",
     "result": "The mismatch was reported. No final count is inferred from the message.",
     "standard": "Evidence integrity",
-    "competencies": ["Operational analysis", "Quality assurance"],
+    "competencies": [
+      "Operational analysis",
+      "Quality assurance"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Site inventory correction",
@@ -1672,7 +1914,10 @@
     "decision": "John required full-text review and explicit human approval before publication.",
     "result": "The publication instruction is documented. Enforcement across every site is unknown.",
     "standard": "Validation authority",
-    "competencies": ["Technical leadership", "Engineering process design"],
+    "competencies": [
+      "Technical leadership",
+      "Engineering process design"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Editorial approval directive",
@@ -1691,7 +1936,10 @@
     "decision": "John required instructions that both audiences could use to reconstruct the experience.",
     "result": "The review establishes the documentation goal. The public repository gives later implementation context.",
     "standard": "Repository rehydration",
-    "competencies": ["Technical instruction", "Product engineering"],
+    "competencies": [
+      "Technical instruction",
+      "Product engineering"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "SV2 reconstruction request",
@@ -1710,7 +1958,10 @@
     "decision": "John connected workflow definitions with compilers, tools and validators.",
     "result": "The registry guide separates workflow identity, execution and completion proof.",
     "standard": "Capability inventory",
-    "competencies": ["Systems architecture", "Engineering process design"],
+    "competencies": [
+      "Systems architecture",
+      "Engineering process design"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Typed Workflow Registry · README",
@@ -1729,7 +1980,10 @@
     "decision": "John assigned judgment to the calling agent rather than another independent user-facing service.",
     "result": "The Fusion Agent guide describes a caller review packet and a provisional synthesis.",
     "standard": "Executive review",
-    "competencies": ["Agentic orchestration", "AI implementation"],
+    "competencies": [
+      "Agentic orchestration",
+      "AI implementation"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Fusion Agent v0.1 · README",
@@ -1748,7 +2002,10 @@
     "decision": "John placed reusable findings alongside workflow and synthesis responsibilities.",
     "result": "The registry guide distinguishes retained reasoning artifacts from fresh evaluation.",
     "standard": "Shared conversational state",
-    "competencies": ["AI implementation", "Systems architecture"],
+    "competencies": [
+      "AI implementation",
+      "Systems architecture"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Inference Memory Registry · README",
@@ -1767,7 +2024,10 @@
     "decision": "John commissioned a control layer for evaluators and completion checks.",
     "result": "The governance guide defines the scope of validators and judges. Individual validators need their own tests.",
     "standard": "Validation authority",
-    "competencies": ["Engineering process design", "Software verification"],
+    "competencies": [
+      "Engineering process design",
+      "Software verification"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Evaluator Governance v0.1 · doctrine",
@@ -1786,7 +2046,10 @@
     "decision": "John asked for the short action label “Ask”.",
     "result": "The message verifies the requested label. This entry does not claim adoption across all sites.",
     "standard": "Editorial clarity",
-    "competencies": ["UI/UX design", "Product engineering"],
+    "competencies": [
+      "UI/UX design",
+      "Product engineering"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Launcher wording instruction",
@@ -1805,7 +2068,10 @@
     "decision": "John requested synthesis of the existing assistant, registry and static answer work.",
     "result": "The framework describes deployable bounded surfaces. That scope limits what the assistant can establish.",
     "standard": "Deterministic computational authority",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Compiled conversation work order and framework README",
@@ -1824,7 +2090,10 @@
     "decision": "John supplied a repository-embedded capsule design for focused review.",
     "result": "The implementation receipt describes local review contracts, scope limits, fixtures and before-and-after checks.",
     "standard": "Validation authority",
-    "competencies": ["Engineering process design", "Technical instruction"],
+    "competencies": [
+      "Engineering process design",
+      "Technical instruction"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Agent Mode Capsule System receipt · June 16",
@@ -1843,7 +2112,10 @@
     "decision": "John asked whether coding agents used the mode system and set a reusable review standard.",
     "result": "A subsequent viewport receipt lists UI_FRONTEND_POLISH_MODE, mobile checks and a source-panel smoke test.",
     "standard": "Mobile interaction",
-    "competencies": ["Frontend development", "Software verification"],
+    "competencies": [
+      "Frontend development",
+      "Software verification"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Premium mobile viewport receipt · June 16 Pacific",
@@ -1862,7 +2134,10 @@
     "decision": "John limited capsule use to work that reaches the corresponding repository area.",
     "result": "The existing capsule guide directs an editor to the nearest applicable contract. The refinement’s effect was not measured.",
     "standard": "Scope control",
-    "competencies": ["Agentic orchestration", "Technical instruction"],
+    "competencies": [
+      "Agentic orchestration",
+      "Technical instruction"
+    ],
     "status": "Corroborated",
     "outcome": "Direction only",
     "source": "Local capsule scope clarification",
@@ -1881,7 +2156,10 @@
     "decision": "John requested a self-contained import and a separate development branch.",
     "result": "The SV2 history records a restored BioSphere Kids surface. Surface Assistant history records focus and print fixes.",
     "standard": "Approved-work preservation",
-    "competencies": ["Systems architecture", "Frontend development"],
+    "competencies": [
+      "Systems architecture",
+      "Frontend development"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "SV2 history · c35475c · Surface Assistant 273f203",
@@ -1900,7 +2178,10 @@
     "decision": "John limited the first pass to planning the chat shell and premium UI system.",
     "result": "The plan separates documentation from implementation. Later Git history identifies the Chatverse shell.",
     "standard": "Scope control",
-    "competencies": ["Systems architecture", "UI/UX design"],
+    "competencies": [
+      "Systems architecture",
+      "UI/UX design"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Chat-first shell plan and later README",
@@ -1919,7 +2200,10 @@
     "decision": "John chose Lex 4i and kept the functional explanation in supporting material.",
     "result": "The public project uses Lex 4i. The entry covers branding only.",
     "standard": "Editorial clarity",
-    "competencies": ["Product engineering", "Creative direction"],
+    "competencies": [
+      "Product engineering",
+      "Creative direction"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "Product naming review · repository overview",
@@ -1938,7 +2222,10 @@
     "decision": "John commissioned a ShieldCN README presentation pass.",
     "result": "The repository README includes the branded header. No private case material is used here.",
     "standard": "Repository rehydration",
-    "competencies": ["Release engineering", "Frontend development"],
+    "competencies": [
+      "Release engineering",
+      "Frontend development"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "README rebuild order and public header",
@@ -1957,7 +2244,10 @@
     "decision": "John requested a shared context cache with project-level controls.",
     "result": "The directive establishes the requested behavior. Cache correctness remains outside this evidence set.",
     "standard": "Shared conversational state",
-    "competencies": ["Systems architecture", "AI implementation"],
+    "competencies": [
+      "Systems architecture",
+      "AI implementation"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Shared context cache work order",
@@ -1976,7 +2266,10 @@
     "decision": "John restricted the pass to the local operator console and excluded promotional work.",
     "result": "The scope is documented. No performance conclusion follows from the work order.",
     "standard": "Scope control",
-    "competencies": ["Technical leadership", "Engineering process design"],
+    "competencies": [
+      "Technical leadership",
+      "Engineering process design"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "MicroForge v0.1 hardening pass",
@@ -1995,7 +2288,10 @@
     "decision": "John requested a narrative organized around the actual work.",
     "result": "The request establishes the editorial correction. Audience testing was not recovered.",
     "standard": "Editorial clarity",
-    "competencies": ["Technical instruction", "UI/UX design"],
+    "competencies": [
+      "Technical instruction",
+      "UI/UX design"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Video briefing narrative review",
@@ -2014,7 +2310,10 @@
     "decision": "John required an operational need, a contract and a dependency inventory before implementation.",
     "result": "The later engineering inventory guide documents local discovery before acquisition.",
     "standard": "Capability inventory",
-    "competencies": ["Systems architecture", "Engineering process design"],
+    "competencies": [
+      "Systems architecture",
+      "Engineering process design"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "CapabilityForge charter and EI-ACQ-001",
@@ -2033,7 +2332,10 @@
     "decision": "John required a project switch, preservation of the game and independent qualification.",
     "result": "The Salt Hall README records an isolated experiment with integration suspended.",
     "standard": "Approved-work preservation",
-    "competencies": ["Technical leadership", "Systems architecture"],
+    "competencies": [
+      "Technical leadership",
+      "Systems architecture"
+    ],
     "status": "Corroborated",
     "outcome": "Recorded",
     "source": "BS-SWITCH-LF-001 · Salt Hall 0.2",
@@ -2052,7 +2354,10 @@
     "decision": "John approved use of LightForge techniques without importing the experiment’s visual style.",
     "result": "The instruction establishes a design boundary. It does not demonstrate a shared code dependency.",
     "standard": "Reference fidelity",
-    "competencies": ["Creative direction", "Systems architecture"],
+    "competencies": [
+      "Creative direction",
+      "Systems architecture"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Rooftop production direction",
@@ -2071,7 +2376,10 @@
     "decision": "John specified a synthetic exercise, contracts, validation and a distributable operator shell.",
     "result": "The local release at abd2fd3 was reconstructed. All eleven distribution outputs matched the preserved version.",
     "standard": "Repository rehydration",
-    "competencies": ["Operational analysis", "Systems architecture"],
+    "competencies": [
+      "Operational analysis",
+      "Systems architecture"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "EI-REC-001 · release receipt",
@@ -2091,7 +2399,10 @@
     "decision": "John requested a second validation pass on the claims workflow.",
     "result": "The working copy was compiled independently and compared with a repeat build. This establishes reproducibility only.",
     "standard": "Evidence integrity",
-    "competencies": ["Software verification", "Operational analysis"],
+    "competencies": [
+      "Software verification",
+      "Operational analysis"
+    ],
     "status": "Verified",
     "outcome": "Tested",
     "source": "EI-REC-001 · working tree receipt",
@@ -2111,11 +2422,102 @@
     "decision": "John distinguished source integration from later interactive work.",
     "result": "Only the proposal is documented. No connection or production adoption is claimed.",
     "standard": "Knowledge Boundary Awareness",
-    "competencies": ["Operational analysis", "Product engineering"],
+    "competencies": [
+      "Operational analysis",
+      "Product engineering"
+    ],
     "status": "Documented",
     "outcome": "Direction only",
     "source": "Source integration proposal · technical scope only",
     "checkpoint": null,
     "url": null
+  },
+  {
+    "id": "EIL-111",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Prove recognition on an unfamiliar order",
+    "category": "Engineering governance",
+    "issue": "Synthetic discrepancies exercised reconciliation while the original intake path supplied the transcription.",
+    "decision": "John required a user-supplied scan to pass through actual recognition in the standalone application and public sandbox.",
+    "reasoning": "A fixed candidate can exercise a comparison even if the recognizer never runs.",
+    "result": "The Gateway pilot demonstrated browser OCR. Standalone qualification required its own independent challenge.",
+    "standard": "Functional integrity",
+    "competencies": [
+      "Software verification",
+      "Product engineering"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot LEDGER.md",
+    "checkpoint": "f36800d",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/LEDGER.md"
+  },
+  {
+    "id": "EIL-112",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Keep business capabilities portable across delivery modes",
+    "category": "Engineering governance",
+    "issue": "Recognition, reconciliation and intake were implemented in the access product.",
+    "decision": "John required document reading to be reusable and order decisions to belong to ClaimsForge.",
+    "reasoning": "An access service must be removable without removing the application workflow.",
+    "result": "The pilot architecture identifies the original file locations. The follow-up requires package parity and isolated execution.",
+    "standard": "Functional integrity",
+    "competencies": [
+      "Systems architecture",
+      "Technical leadership"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot ARCHITECTURE.md",
+    "checkpoint": "f36800d",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/ARCHITECTURE.md"
+  },
+  {
+    "id": "EIL-113",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Isolate concurrent reviews at record scope",
+    "category": "Engineering governance",
+    "issue": "One active review and a ledger revision coupled work on unrelated orders.",
+    "decision": "John required independent selections while keeping one organizational transaction history.",
+    "reasoning": "A successful race on a single record cannot prove unrelated reviews survive concurrent edits.",
+    "result": "The pilot contract documented interference. Separate different-record and same-record trials are required.",
+    "standard": "Functional integrity",
+    "competencies": [
+      "Operational analysis",
+      "Quality assurance"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot CONTRACT.md",
+    "checkpoint": "f36800d",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/CONTRACT.md"
+  },
+  {
+    "id": "EIL-114",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Require executable evidence for workflow closure",
+    "category": "Engineering governance",
+    "issue": "Passing component tests left ownership and full workflow coverage unresolved.",
+    "decision": "John required a machine-checkable link between each requirement, owner, implementation and independent test.",
+    "reasoning": "A component pass can conceal a failed customer workflow. The acceptance process itself needs negative controls.",
+    "result": "The intervention established the acceptance requirement. Physical and production approvals remain separate.",
+    "standard": "Functional integrity",
+    "competencies": [
+      "Engineering process design",
+      "Release engineering"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md"
   }
 ]

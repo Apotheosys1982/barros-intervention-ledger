@@ -13,3 +13,5 @@ John P. Barros III owns strategic direction and acceptance. Separate attributed 
 Begin with [CONTRACT.md](CONTRACT.md). Run `node tools/eil.mjs search "observed deficiency"` from this checkout. Read the matching skill, source entries and limitations before executing within the caller’s authority. No external service required.
 
 Read docs/OPERATIONS.md before changes. The patterns and existing standards drive all derivative files. Run npm run registry, npm test, npm run replay and both browser checks before release. Keep the frozen trial intact. A saved replay is not a fresh agent experiment. Do not promote a proposed skill based on search success. Preserve operator ownership and the original license.
+
+Apply [functional integrity](docs/ACCEPTANCE.md) before claiming a workflow. Keep the reviewer policy independent from candidate disclosures.

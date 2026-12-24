@@ -22,3 +22,5 @@ Review counts and payload cost before scaling beyond a client-side collection. A
 ## Operational extension · v1.1.0
 
 The versioned [registry](OPERATIONS.md) compiles many-to-many mappings from the original records into one read model. Both the website and Node interface use the same manifest and ranking implementation. Policy rules come directly from standards. A diagnostic links to its preventive check, evidence and standalone agent package. The checkout is the complete distribution. Netlify serves the public manifest under /intelligence/manifest.json and links to version-pinned repository skills. No app can write to the ledger at runtime.
+
+The [acceptance runner](ACCEPTANCE.md) is a local Node API. Reviewed callers supply test functions. Website content cannot execute tests.

@@ -1,0 +1,100 @@
+[
+  {
+    "engine": "chrome",
+    "version": "159.0.8154.113",
+    "checks": [
+      {
+        "width": 1536,
+        "height": 1024,
+        "loadMs": 53,
+        "firstContentMs": 116,
+        "bytes": 775599
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "loadMs": 44,
+        "firstContentMs": 76,
+        "bytes": 775599
+      },
+      {
+        "width": 320,
+        "height": 844,
+        "loadMs": 42,
+        "firstContentMs": 80,
+        "bytes": 775599
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "loadMs": 37,
+        "firstContentMs": 88,
+        "bytes": 775599
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "loadMs": 38,
+        "firstContentMs": 84,
+        "bytes": 775599
+      }
+    ],
+    "records": 114,
+    "projects": 32,
+    "baseline": 78,
+    "competencies": 15,
+    "mappings": 212,
+    "standards": 22,
+    "links": 25,
+    "studies": 5
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "checks": [
+      {
+        "width": 1536,
+        "height": 1024,
+        "loadMs": 128,
+        "firstContentMs": 164,
+        "bytes": 775756
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "loadMs": 40,
+        "firstContentMs": 75,
+        "bytes": 775756
+      },
+      {
+        "width": 320,
+        "height": 844,
+        "loadMs": 57,
+        "firstContentMs": 54,
+        "bytes": 775756
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "loadMs": 36,
+        "firstContentMs": 68,
+        "bytes": 775756
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "loadMs": 51,
+        "firstContentMs": 62,
+        "bytes": 775756
+      }
+    ],
+    "records": 114,
+    "projects": 32,
+    "baseline": 78,
+    "competencies": 15,
+    "mappings": 212,
+    "standards": 22,
+    "links": 25,
+    "studies": 5
+  }
+]

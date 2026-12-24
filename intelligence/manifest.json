@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.1.0",
+  "version": "1.2.0",
   "records": "data/records.json",
   "policies": [
     {
@@ -129,6 +129,12 @@
       "name": "Editorial clarity",
       "rule": "Use typography, motion and placement to express task priority.",
       "regression": "Check the primary task with a new reader on a narrow screen."
+    },
+    {
+      "id": "functional-integrity",
+      "name": "Functional integrity",
+      "rule": "Require the named capability to participate in its owner's workflow.",
+      "regression": "Test independent input and reject simulated substitutes and misplaced ownership."
     }
   ],
   "items": [
@@ -1561,6 +1567,65 @@
       ],
       "skill": "skills/eil-stream-feedback/SKILL.md",
       "regression": "check:stream-feedback"
+    },
+    {
+      "id": "functional-integrity",
+      "name": "EIL-FUNCTIONAL-INTEGRITY-001 · Verify the complete workflow",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-111",
+        "EIL-112",
+        "EIL-113",
+        "EIL-114"
+      ],
+      "policies": [
+        "Functional integrity",
+        "Evidence integrity"
+      ],
+      "symptoms": [
+        "simulated OCR",
+        "fixture passes",
+        "standalone capability missing",
+        "wrong architectural owner",
+        "shared review invalidated",
+        "same source verification"
+      ],
+      "cause": "A downstream fixture stands in for an upstream operation, or a delivery adapter owns the missing implementation.",
+      "applies": "A working demo, test suite or bundled integration is cited as evidence of a complete application capability.",
+      "avoid": "Retain clearly labeled synthetic regression fixtures. Never use sensitive customer data or trigger real external consequences for this check.",
+      "evidence": "Requirement matrix, owner source, package digests, independent inputs, execution receipts and explicit release limitations.",
+      "diagnose": "Trace input through recognition, proposed values, independently maintained facts and final action. Remove the delivery layer and repeat. Distinguish unrelated edits from competing writes.",
+      "correct": "Move logic to its canonical owner. Link the same package in consumers. Separate user selections from shared authority. Bind each requirement to fresh behavioral proof with tools/acceptance.mjs.",
+      "verify": "Use unseen input and an independent expected value. Substitute a fixed result and a wrong owner in isolation. Require rejection of both. Record outstanding acceptance conditions.",
+      "checks": [
+        "Fresh input changes result",
+        "Wrong owner rejected",
+        "Fixed substitution rejected",
+        "Unresolved conditions travel with receipt"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from the December 24 functional integrity review."
+        }
+      ],
+      "projects": [
+        "ClaimsForge",
+        "Remote Gateway"
+      ],
+      "evidenceStatus": {
+        "EIL-111": "Documented",
+        "EIL-112": "Documented",
+        "EIL-113": "Documented",
+        "EIL-114": "Documented"
+      },
+      "policyIds": [
+        "functional-integrity",
+        "evidence-integrity"
+      ],
+      "skill": "skills/eil-functional-integrity/SKILL.md",
+      "regression": "check:functional-integrity"
     }
   ],
   "indexes": {
@@ -1596,7 +1661,8 @@
       ],
       "ClaimsForge": [
         "behavior-proof",
-        "clean-restore"
+        "clean-restore",
+        "functional-integrity"
       ],
       "CognitionForge": [
         "scope-diff",
@@ -1677,6 +1743,9 @@
         "release-sync",
         "preserve-approved",
         "fresh-gate"
+      ],
+      "Remote Gateway": [
+        "functional-integrity"
       ],
       "RenderForge": [
         "visual-match"
@@ -1816,6 +1885,9 @@
       ],
       "false pass": [
         "fresh-gate"
+      ],
+      "fixture passes": [
+        "functional-integrity"
       ],
       "forgotten correction": [
         "turn-state"
@@ -1970,6 +2042,9 @@
       "same defect returns": [
         "incident-history"
       ],
+      "same source verification": [
+        "functional-integrity"
+      ],
       "scope creep": [
         "scope-diff"
       ],
@@ -1982,6 +2057,9 @@
       "service unavailable": [
         "incident-history"
       ],
+      "shared review invalidated": [
+        "functional-integrity"
+      ],
       "short reply": [
         "turn-state"
       ],
@@ -1993,6 +2071,9 @@
       ],
       "silhouette": [
         "visual-match"
+      ],
+      "simulated OCR": [
+        "functional-integrity"
       ],
       "slow startup": [
         "resource-budget"
@@ -2011,6 +2092,9 @@
       ],
       "stale runtime": [
         "dependency-owner"
+      ],
+      "standalone capability missing": [
+        "functional-integrity"
       ],
       "status text": [
         "editorial-focus"
@@ -2069,6 +2153,9 @@
       "wrong approved version": [
         "inventory-first"
       ],
+      "wrong architectural owner": [
+        "functional-integrity"
+      ],
       "wrong library": [
         "adjacent-paths"
       ],
@@ -2115,6 +2202,9 @@
       ],
       "Controls disappear during touch input": [
         "viewport"
+      ],
+      "EIL-FUNCTIONAL-INTEGRITY-001 · Verify the complete workflow": [
+        "functional-integrity"
       ],
       "Each browser test downloads the model again": [
         "warm-cache"
@@ -2173,10 +2263,14 @@
         "editorial-focus"
       ],
       "evidence-integrity": [
-        "behavior-proof"
+        "behavior-proof",
+        "functional-integrity"
       ],
       "executive-review": [
         "draft-review"
+      ],
+      "functional-integrity": [
+        "functional-integrity"
       ],
       "implementation-accountability": [
         "incident-history"
@@ -2578,6 +2672,18 @@
       ],
       "EIL-110": [
         "knowledge-gaps"
+      ],
+      "EIL-111": [
+        "functional-integrity"
+      ],
+      "EIL-112": [
+        "functional-integrity"
+      ],
+      "EIL-113": [
+        "functional-integrity"
+      ],
+      "EIL-114": [
+        "functional-integrity"
       ]
     },
     "skill": {
@@ -2607,6 +2713,9 @@
       ],
       "skills/eil-fresh-gate/SKILL.md": [
         "fresh-gate"
+      ],
+      "skills/eil-functional-integrity/SKILL.md": [
+        "functional-integrity"
       ],
       "skills/eil-incident-history/SKILL.md": [
         "incident-history"

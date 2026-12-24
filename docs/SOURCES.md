@@ -28,3 +28,5 @@ Use [records.json](../data/records.json) or [Evidence](https://barros-interventi
 - Titles summarize objectives. Observations, directives and outcomes are paraphrases except the identified exchange in EIL-066 and label in EIL-093. Technical reasoning, competency associations and suggested checks are editorial. A shared standard suggests a related record. Only explicit edges appear in lineage. Interpretations describe possible influence. One dependency is identified separately.
 - Dated entries occur in May, June, July and December. Other months may contain work beyond this edition. No independent dated correction was recovered for EPUB.py. OmniWatch and the proposed professional origin of ClaimsForge lack a publishable evidence chain. Those leads remain outside the counts.
 - Access restrictions prevent full public replay of private historical investigations. This release tests the ledger itself. Historical verification remains scoped to the cited receipts.
+
+EIL-111–114 summarize the operator’s December 24 functional review. Each links to its public Gateway pilot evidence. Private correspondence and private source material are excluded.

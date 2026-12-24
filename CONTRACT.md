@@ -10,3 +10,5 @@ Use Node 22. From the repository root run `node tools/eil.mjs search "describe t
 6. Report the problem, selected procedure ID and version, EIL IDs, source and baseline, rejected analogies, changes, exact checks with results, outstanding limits and rollback. Keep private material local.
 
 Optional `node tools/eil.mjs check ID findings.json` evaluates an object keyed by exact check labels. Each positive assertion requires boolean true. Missing or failed checks return nonzero. This evaluates declared findings only. It cannot substitute for independent execution.
+
+The [functional integrity contract](docs/ACCEPTANCE.md) adds executable candidate checks to checklist discovery.

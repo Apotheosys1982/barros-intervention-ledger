@@ -1,3 +1,9 @@
+# What’s new in BARROS Engineering Intervention Ledger v1.2.0
+
+[Open operational intelligence](https://barros-intervention-ledger.netlify.app/#operations) and search for **simulated OCR**. Four decisions connect workflow completeness, architectural ownership, independent evidence and per-record concurrency. The new functional integrity procedure adds a local acceptance runner, review contract and regression fixtures.
+
+114 records, 212 competency associations, 25 relationships, 22 standards and 25 discoverable skills. The 78-record historical baseline remains frozen. No private report, customer documents or credentials are distributed. Independent agent qualification of this new skill remains open.
+
 # What’s new in BARROS Engineering Intervention Ledger v1.1.0
 
 December 24, 2026 · Operational intelligence

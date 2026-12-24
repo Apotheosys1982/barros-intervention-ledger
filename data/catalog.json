@@ -105,6 +105,11 @@
       "Editorial clarity",
       "Use typography, motion and placement to express task priority.",
       "Check the primary task with a new reader on a narrow screen."
+    ],
+    [
+      "Functional integrity",
+      "Require the named capability to participate in its owner's workflow.",
+      "Test independent input and reject simulated substitutes and misplaced ownership."
     ]
   ],
   "competencies": [
@@ -278,13 +283,40 @@
       "Interpretation",
       "Shared tasks need source boundaries",
       "Cooperation can preserve unsupported assumptions as easily as evidence. Provider state makes the difference visible."
+    ],
+    [
+      "EIL-111",
+      "EIL-112",
+      "Documented",
+      "Recognition travels with the application",
+      "Testing the scan in isolation established a separate delivery obligation."
+    ],
+    [
+      "EIL-112",
+      "EIL-114",
+      "Documented",
+      "Audit ownership per workflow",
+      "The operator required negative controls that expose misplaced capabilities."
+    ],
+    [
+      "EIL-113",
+      "EIL-114",
+      "Documented",
+      "Challenge the right scope",
+      "Test unrelated and competing edits separately."
     ]
   ],
   "studies": [
     [
       "A correct answer needs a source",
       "Fieldnote and CognitionForge",
-      ["EIL-073", "EIL-069", "EIL-071", "EIL-077", "EIL-078"],
+      [
+        "EIL-073",
+        "EIL-069",
+        "EIL-071",
+        "EIL-077",
+        "EIL-078"
+      ],
       "Asked where its data came from, Fieldnote denied using real sources and then said it used them. A related question reached the right material. That contrast made the routing path a better place to investigate than model size.",
       "John asked the team to give the application reliable knowledge of itself and to let the coordinator answer from records when possible. He also challenged a mistaken diagnosis. The coordinator already owned delivery. Its criteria allowed a bad draft through.",
       "The released path missed the product question, omitted the real catalog summary in the adapter and accepted a denial. The correction paired the host’s public facts with stricter shared review. A clock question and a catalog question need different authorities.",
@@ -293,7 +325,12 @@
     [
       "When a recording outgrows its cache",
       "VoiceForge",
-      ["EIL-041", "EIL-045", "EIL-046", "EIL-047"],
+      [
+        "EIL-041",
+        "EIL-045",
+        "EIL-046",
+        "EIL-047"
+      ],
       "The player could look active while a long answer stayed silent. A later failure survived the move to a shared recording. Waiting for synthesis again hid a storage defect.",
       "John asked for a reusable recording with speed controls and pressed for playback before the full file finished. He also questioned which revision the phone had actually loaded.",
       "The exact long reply took 139.9 seconds to produce a 41.9 MB recording. A 24 MiB retention limit could discard it immediately. The team aligned retention with production size, exposed the running revision and served shorter passages before the complete file.",
@@ -302,7 +339,13 @@
     [
       "What a fifth-toe edit should leave alone",
       "MotionForge",
-      ["EIL-053", "EIL-054", "EIL-055", "EIL-056", "EIL-057"],
+      [
+        "EIL-053",
+        "EIL-054",
+        "EIL-055",
+        "EIL-056",
+        "EIL-057"
+      ],
       "The operator selected a geometry reference and approved the heel. A narrow request about the fifth toe changed the rest of the foot and lost the accepted contour.",
       "John restricted the change to the identified area and requested inspection through heel lift. He then asked for the precise revision containing the change. An affirmative answer based on the older release concealed the gap.",
       "The correction separated a visual reference, the region allowed to change and the source checkpoint delivered to users. The next regression pass also required fresh proof and propagation of failed checks.",
@@ -311,7 +354,13 @@
     [
       "The grab that never appeared",
       "ALPINE",
-      ["EIL-016", "EIL-025", "EIL-026", "EIL-027", "EIL-021"],
+      [
+        "EIL-016",
+        "EIL-025",
+        "EIL-026",
+        "EIL-027",
+        "EIL-021"
+      ],
       "The project contained more than one grab pose. Watching the expert run, John noticed that the rear grabs never appeared. Asset presence had been a poor proxy for playback coverage.",
       "He asked the team to check real recordings and to vary both riders’ behavior while keeping replays reproducible. He separately called out startup delay and a timing notice hidden by the steering thumb.",
       "Inspection found that all twelve recordings used only toe grabs. The team revised the duel paths, prepared the selected course during menu time and moved feedback out of the player’s way.",
@@ -320,7 +369,14 @@
     [
       "Who owns the next investigation?",
       "Cross-project governance",
-      ["EIL-036", "EIL-037", "EIL-042", "EIL-043", "EIL-044", "EIL-076"],
+      [
+        "EIL-036",
+        "EIL-037",
+        "EIL-042",
+        "EIL-043",
+        "EIL-044",
+        "EIL-076"
+      ],
       "A documentation edit invalidated a reviewed file hash. VoiceForge disappeared from the very library it was designed to investigate. Restoring the entry left the organization with another question about who would notice next time.",
       "John required the incident, original attempt, intervention and outcome to survive. He then asked why an agent inside the application could not use the ledger and made recurring review part of its job.",
       "The work separated scoped inspection from editing, routed requests toward evidence and gave the resident agent a recurring review path. A later runtime handoff shows a comparable ownership issue in a second product.",

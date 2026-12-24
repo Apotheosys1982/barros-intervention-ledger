@@ -22,5 +22,6 @@
   "editorial-focus": "technical labels obscure primary action",
   "dependency-owner": "consumer resolves stale dependency",
   "input-chain": "touch gesture ignored during rotation",
-  "stream-feedback": "waiting dots freeze while streaming"
+  "stream-feedback": "waiting dots freeze while streaming",
+  "functional-integrity": "simulated OCR fixture passes standalone capability missing"
 }

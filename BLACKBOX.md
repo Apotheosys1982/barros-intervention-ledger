@@ -1,3 +1,7 @@
+# BLACKBOX · v1.2.0 · December 24, 2026
+
+69/69 checks passed including the constant-response, wrong-owner, missing-proof and dependency-drift fixtures. Search for simulated OCR returns functional-integrity first. Registry generation verified 114 origins, 25 skills and 22 policies. Baseline digest preserved. Prior trial replay passed against frozen inputs. Chrome and WebKit exercised 320, 390, 768, 1024 and 1536 pixel layouts. See [browser receipt](verification/browser-120.json) and [release assets](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.2.0) for deployment verification. No physical device or new agent trial claimed.
+
 # BLACKBOX · BARROS-EIL-002 · v1.1.0
 
 December 24, 2026. [Release receipts](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.1.0) contain the post-publication results and recovery artifacts. [Production manifest](https://barros-intervention-ledger.netlify.app/version.json).

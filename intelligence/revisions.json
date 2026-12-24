@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "reason": "Register functional integrity and delivery boundary interventions",
+    "source": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/LEDGER.md",
+    "add": [
+      "EIL-111",
+      "EIL-112",
+      "EIL-113",
+      "EIL-114"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "functional-integrity",
+        "1.0.0"
+      ]
+    ],
+    "policies": [
+      "Functional integrity"
+    ],
+    "parent": "928b43d9d70b8b97175ac4e5b42a962d8f67a6cb"
+  }
+]

@@ -1,3 +1,7 @@
+# BARROS-GATEWAY-002 · December 24, 2026
+
+John required executable enforcement after the pilot's component checks left a standalone gap. Registered EIL-111–114 from the private review as sanitized decisions, each anchored to a public pilot artifact. The first 110 records remain structurally identical. The reader and order workflow now have separate owner checks. Added [acceptance criteria](docs/ACCEPTANCE.md) and a constant-result regression. A fresh agent trial has not been performed. The existing trial is preserved.
+
 # Implementation Ledger · BARROS-EIL-001
 
 ## December 24, 2026

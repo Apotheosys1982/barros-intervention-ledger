@@ -980,5 +980,48 @@
         "change": "Extracted from the cited interventions."
       }
     ]
+  },
+  {
+    "id": "functional-integrity",
+    "name": "EIL-FUNCTIONAL-INTEGRITY-001 · Verify the complete workflow",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-111",
+      "EIL-112",
+      "EIL-113",
+      "EIL-114"
+    ],
+    "policies": [
+      "Functional integrity",
+      "Evidence integrity"
+    ],
+    "symptoms": [
+      "simulated OCR",
+      "fixture passes",
+      "standalone capability missing",
+      "wrong architectural owner",
+      "shared review invalidated",
+      "same source verification"
+    ],
+    "cause": "A downstream fixture stands in for an upstream operation, or a delivery adapter owns the missing implementation.",
+    "applies": "A working demo, test suite or bundled integration is cited as evidence of a complete application capability.",
+    "avoid": "Retain clearly labeled synthetic regression fixtures. Never use sensitive customer data or trigger real external consequences for this check.",
+    "evidence": "Requirement matrix, owner source, package digests, independent inputs, execution receipts and explicit release limitations.",
+    "diagnose": "Trace input through recognition, proposed values, independently maintained facts and final action. Remove the delivery layer and repeat. Distinguish unrelated edits from competing writes.",
+    "correct": "Move logic to its canonical owner. Link the same package in consumers. Separate user selections from shared authority. Bind each requirement to fresh behavioral proof with tools/acceptance.mjs.",
+    "verify": "Use unseen input and an independent expected value. Substitute a fixed result and a wrong owner in isolation. Require rejection of both. Record outstanding acceptance conditions.",
+    "checks": [
+      "Fresh input changes result",
+      "Wrong owner rejected",
+      "Fixed substitution rejected",
+      "Unresolved conditions travel with receipt"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from the December 24 functional integrity review."
+      }
+    ]
   }
 ]
