@@ -1,0 +1,984 @@
+[
+  {
+    "id": "visual-match",
+    "name": "Geometry misses the reference",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-001",
+      "EIL-003",
+      "EIL-004",
+      "EIL-006",
+      "EIL-007",
+      "EIL-014",
+      "EIL-016",
+      "EIL-020",
+      "EIL-051",
+      "EIL-053",
+      "EIL-055",
+      "EIL-107"
+    ],
+    "policies": [
+      "Reference fidelity"
+    ],
+    "symptoms": [
+      "silhouette",
+      "pose",
+      "rider alignment",
+      "prop contact",
+      "proportions",
+      "art mismatch"
+    ],
+    "cause": "A flattering angle hides a contour or contact error.",
+    "applies": "An approved view or sequence exists.",
+    "avoid": "Do not infer hidden geometry from one crop.",
+    "evidence": "Approved views and matching render settings",
+    "diagnose": "Align camera and scale. Overlay landmarks at rest and through release or landing.",
+    "correct": "Adjust only the failing contour or attachment, then render the sequence with the same framing.",
+    "verify": "Review at full size and in the whole scene. Retain operator signoff separately.",
+    "checks": [
+      "Matched camera",
+      "Contact frames checked"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "scope-diff",
+    "name": "Work exceeds the authorized change",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-002",
+      "EIL-067",
+      "EIL-083",
+      "EIL-084",
+      "EIL-097",
+      "EIL-099",
+      "EIL-103",
+      "EIL-106"
+    ],
+    "policies": [
+      "Scope control"
+    ],
+    "symptoms": [
+      "extra files",
+      "missed assets",
+      "scope creep",
+      "superseded instructions"
+    ],
+    "cause": "An older order or broad worker assignment outlived a revision.",
+    "applies": "The request sets an explicit surface or deliverable list.",
+    "avoid": "Do not extend a task from a historical order alone.",
+    "evidence": "Current instruction and changed file list",
+    "diagnose": "Compare required outputs, prohibited areas and actual diff. Identify which directive supersedes each conflict.",
+    "correct": "Narrow the worker inputs and recover only your out-of-scope changes. Complete the missing deliverables.",
+    "verify": "Confirm every requested output and check that excluded areas stayed unchanged.",
+    "checks": [
+      "All deliverables covered",
+      "Excluded surfaces unchanged"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "viewport",
+    "name": "Controls disappear during touch input",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-005",
+      "EIL-021",
+      "EIL-032",
+      "EIL-033",
+      "EIL-034",
+      "EIL-047",
+      "EIL-082",
+      "EIL-096"
+    ],
+    "policies": [
+      "Mobile interaction"
+    ],
+    "symptoms": [
+      "keyboard covers composer",
+      "phone clipping",
+      "safe area",
+      "thumb hides feedback",
+      "installed app"
+    ],
+    "cause": "Layout uses the unfocused viewport or places status under the pointer.",
+    "applies": "The visible area changes during interaction.",
+    "avoid": "A desktop resize alone cannot establish installed phone acceptance.",
+    "evidence": "Viewport offsets, control bounds and installed revision",
+    "diagnose": "Focus a populated composer. Compare its bottom with visualViewport offsetTop plus height and check the actual tap target.",
+    "correct": "Anchor input to the visible area, account for insets once and move feedback away from the touch point.",
+    "verify": "Type, scroll, rotate, dismiss and reopen. Record the exact display mode and any physical test gap.",
+    "checks": [
+      "Focused control visible",
+      "Reopen succeeds"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "behavior-proof",
+    "name": "A status indicator overstates success",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-009",
+      "EIL-010",
+      "EIL-026",
+      "EIL-039",
+      "EIL-045",
+      "EIL-059",
+      "EIL-080",
+      "EIL-085",
+      "EIL-086",
+      "EIL-109"
+    ],
+    "policies": [
+      "Evidence integrity"
+    ],
+    "symptoms": [
+      "ready but idle",
+      "silent microphone",
+      "duplicate counts",
+      "demo mismatch",
+      "inference calls"
+    ],
+    "cause": "A proxy event was counted as the requested action.",
+    "applies": "The claim can be checked independently.",
+    "avoid": "Do not elevate a recorded demonstration to fresh device evidence.",
+    "evidence": "Claim, exact input, visible result and execution event",
+    "diagnose": "Pair the observed result with the event that would produce it. Compare unique identifiers and replay the same input with that event withheld.",
+    "correct": "Expose separate availability, invocation and completion signals. Correct the public claim to the measured scope.",
+    "verify": "Confirm the absent event no longer reports success and the valid operation still works.",
+    "checks": [
+      "Independent signal captured",
+      "Negative control rejected"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "release-sync",
+    "name": "The public site serves an older build",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-008",
+      "EIL-011",
+      "EIL-015",
+      "EIL-019",
+      "EIL-045",
+      "EIL-056",
+      "EIL-070",
+      "EIL-072",
+      "EIL-078"
+    ],
+    "policies": [
+      "Release synchronization"
+    ],
+    "symptoms": [
+      "stale deploy",
+      "wrong revision",
+      "broken link",
+      "old app icon",
+      "tag mismatch"
+    ],
+    "cause": "A launcher, service worker or alias still resolves to an earlier artifact.",
+    "applies": "A published revision and delivery URL can be compared.",
+    "avoid": "Do not replace a live build without release authority and rollback.",
+    "evidence": "Tag commit, dependency lock, build manifest and live entry URL",
+    "diagnose": "Resolve the tag and final public URL. Compare served version and hashes to a clean build, including workers, sharing images and icons.",
+    "correct": "Correct the first stale link or cache identity. Promote the qualified artifact once and preserve the prior deploy.",
+    "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection.",
+    "checks": [
+      "Revision matches",
+      "Asset checksums verified",
+      "Rollback available"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "preserve-approved",
+    "name": "A local edit damages accepted work",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-017",
+      "EIL-049",
+      "EIL-054",
+      "EIL-098",
+      "EIL-106"
+    ],
+    "policies": [
+      "Approved-work preservation"
+    ],
+    "symptoms": [
+      "heel changed",
+      "adjacent geometry distorted",
+      "approved asset replaced",
+      "rejected rider"
+    ],
+    "cause": "A global deformation or broad substitution affected protected regions.",
+    "applies": "There is a fixed approved baseline.",
+    "avoid": "Do not freeze a region the operator explicitly reopened.",
+    "evidence": "Accepted revision, rejected variants and edit boundary",
+    "diagnose": "List protected vertices, assets or views and compare their transforms and identities to the candidate.",
+    "correct": "Isolate the edit by mask or module. Restore protected values from the approved checkpoint without discarding unrelated pending work.",
+    "verify": "Compare the requested change and protected neighbors at rest and in motion. Check excluded variants stay excluded.",
+    "checks": [
+      "Protected values preserved",
+      "Requested change visible"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "adjacent-paths",
+    "name": "A feature passes alone and fails in context",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-012",
+      "EIL-013",
+      "EIL-018",
+      "EIL-022",
+      "EIL-023",
+      "EIL-025",
+      "EIL-026",
+      "EIL-036",
+      "EIL-076"
+    ],
+    "policies": [
+      "Regression prevention"
+    ],
+    "symptoms": [
+      "collision",
+      "occlusion",
+      "landing",
+      "replay stuck",
+      "wrong library",
+      "disconnected controls"
+    ],
+    "cause": "An adjacent state transition breaks an otherwise working component.",
+    "applies": "A multi-step workflow can be reproduced.",
+    "avoid": "Static captures cannot validate a transition.",
+    "evidence": "Steps, input trace and known working neighboring workflow",
+    "diagnose": "Replay from entry to exit. Check ownership, state and visible output at each boundary, including a second pass.",
+    "correct": "Repair the earliest broken transition. Keep independent movement, input and view states separate.",
+    "verify": "Exercise the failure sequence, its neighboring path and a replay with state reset.",
+    "checks": [
+      "Original flow passes",
+      "Neighbor passes",
+      "Replay passes"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "resource-budget",
+    "name": "Test setup exhausts memory or storage",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-027",
+      "EIL-028",
+      "EIL-050",
+      "EIL-062",
+      "EIL-075"
+    ],
+    "policies": [
+      "Resource stewardship"
+    ],
+    "symptoms": [
+      "disk full",
+      "browser crashes",
+      "slow startup",
+      "temporary media",
+      "repeated downloads"
+    ],
+    "cause": "Repeated setup or retained temporary outputs increase the working set.",
+    "applies": "Measurements can be taken on the target workload.",
+    "avoid": "Do not delete originals or assume all large files are disposable.",
+    "evidence": "Storage and memory observations before and after each phase",
+    "diagnose": "Measure one warm run. Separate unique sources, caches, generated media and active processes. Locate the largest delta.",
+    "correct": "Reuse the active environment, bound parallel jobs and stage the selected assets only. Remove authorized scratch outputs only after proving recovery.",
+    "verify": "Compare peak and residual cost against the prior run and reproduce the original operation.",
+    "checks": [
+      "Resource delta measured",
+      "Unique work retained"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "clean-restore",
+    "name": "A checkout depends on the author’s machine",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-024",
+      "EIL-030",
+      "EIL-031",
+      "EIL-088",
+      "EIL-101",
+      "EIL-108",
+      "EIL-109"
+    ],
+    "policies": [
+      "Repository rehydration"
+    ],
+    "symptoms": [
+      "missing assets",
+      "recovery bundle",
+      "private clone",
+      "selective restore",
+      "rehydrate"
+    ],
+    "cause": "A working tree, release asset or untracked dependency was assumed available.",
+    "applies": "A specific revision and access policy exist.",
+    "avoid": "A snapshot receipt cannot establish public repository visibility.",
+    "evidence": "Source revision, dependency lock, asset manifest and allowed access level",
+    "diagnose": "Start in an empty directory using the intended reader permissions. Identify off-repository inputs, sizes and hashes.",
+    "correct": "Supply a pinned bootstrap, separately recoverable assets and a minimal path. Keep private dependencies outside publication.",
+    "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope.",
+    "checks": [
+      "Clean checkout works",
+      "Artifact set checked"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "incident-history",
+    "name": "A recurring problem loses its history",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-037",
+      "EIL-038",
+      "EIL-044"
+    ],
+    "policies": [
+      "Implementation accountability"
+    ],
+    "symptoms": [
+      "same defect returns",
+      "no owner",
+      "service unavailable",
+      "incident forgotten"
+    ],
+    "cause": "Only the final successful attempt was saved.",
+    "applies": "Recovery spans multiple attempts or sessions.",
+    "avoid": "Private conversation text is unnecessary for operational receipts.",
+    "evidence": "Incident ID, authorized owner and last observed failure",
+    "diagnose": "Find the first failed attempt and last known good run. Distinguish an unresolved dependency from completed repair.",
+    "correct": "Append observations, attempted changes, blockers and next owner. Set a bounded follow-up check if authorized.",
+    "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable.",
+    "checks": [
+      "Failure retained",
+      "Follow-up traceable"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "agent-parity",
+    "name": "The interface can do something its agent cannot",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-040",
+      "EIL-042",
+      "EIL-044",
+      "EIL-089"
+    ],
+    "policies": [
+      "AgentCapabilityParity"
+    ],
+    "symptoms": [
+      "discussion mode cannot inspect files",
+      "missing agent tool",
+      "inaccessible operation"
+    ],
+    "cause": "A UI action has no authorized counterpart in the tool registry.",
+    "applies": "The operation is within the agent’s assigned role.",
+    "avoid": "Do not use parity to expand access or enable writes in read-only mode.",
+    "evidence": "UI operation, tool schema, permission scope and target fixture",
+    "diagnose": "Compare UI and agent discovery, inputs and returned evidence against the same fixture. Include a denied action.",
+    "correct": "Register a typed operation that shares the existing implementation and enforces the caller’s permissions.",
+    "verify": "Compare results on the same allowed input and verify denied or out-of-scope inputs remain blocked.",
+    "checks": [
+      "Equivalent result",
+      "Denied action blocked"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "knowledge-gaps",
+    "name": "Missing evidence becomes a confident answer",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-063",
+      "EIL-071",
+      "EIL-073",
+      "EIL-110"
+    ],
+    "policies": [
+      "Knowledge Boundary Awareness"
+    ],
+    "symptoms": [
+      "conflicting sources",
+      "unavailable records",
+      "stale catalog",
+      "invented equivalence",
+      "partial knowledge"
+    ],
+    "cause": "Evidence state was collapsed into a binary success flag.",
+    "applies": "A provider or source registry owns factual scope.",
+    "avoid": "Do not substitute general model output for institutional approval.",
+    "evidence": "Source identities, revisions, timestamps and unanswered fields",
+    "diagnose": "Check which specific claim each record supports. Separate stale, partial, absent, conflicting and unsupported states from provider errors.",
+    "correct": "Return the supported subset with attribution. Preserve the gap, ask for the missing discriminator and refresh only through authorized sources.",
+    "verify": "Try incompatible sources and a missing record. Verify that both uncertainty and useful confirmed information survive.",
+    "checks": [
+      "Source scope preserved",
+      "Uncertainty surfaced"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "compute-authority",
+    "name": "Generated text overrides a checkable result",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-043",
+      "EIL-064",
+      "EIL-069",
+      "EIL-094"
+    ],
+    "policies": [
+      "Deterministic computational authority"
+    ],
+    "symptoms": [
+      "clock wrong",
+      "arithmetic error",
+      "model invents time",
+      "search summary",
+      "product facts"
+    ],
+    "cause": "A probabilistic draft bypasses the canonical operation.",
+    "applies": "A local clock, record or exact procedure exists.",
+    "avoid": "An exact operation cannot resolve ambiguous inputs by itself.",
+    "evidence": "Raw inputs, trusted procedure output and delivered answer",
+    "diagnose": "Replay the request with inference off. Compare time zone, units, source and result to the displayed claim.",
+    "correct": "Bind the answer to the verified output. Let language assistance explain the result within its recorded scope.",
+    "verify": "Exercise boundary inputs and compare model-disabled and enabled factual values.",
+    "checks": [
+      "Exact result preserved",
+      "Disabled mode checked"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "turn-state",
+    "name": "A follow-up loses the active objective",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-035",
+      "EIL-058",
+      "EIL-061",
+      "EIL-066",
+      "EIL-074",
+      "EIL-091",
+      "EIL-102"
+    ],
+    "policies": [
+      "Shared conversational state"
+    ],
+    "symptoms": [
+      "topic change",
+      "short reply",
+      "forgotten correction",
+      "digression",
+      "chat resets",
+      "memory loss"
+    ],
+    "cause": "The adapter received only the current prompt or changed the workspace before a complete reply.",
+    "applies": "Conversation or task state crosses turns.",
+    "avoid": "Never import unrelated sessions or promote casual remarks to durable facts.",
+    "evidence": "Before and after workspace, role-ordered messages and failure trace",
+    "diagnose": "Inspect the packet at the handoff. Track complete pairs, suspended goals and which fields a correction actually replaces.",
+    "correct": "Stage the merged objective on a detached snapshot. Send isolated copies of relevant prior pairs and proposed state. Commit the exchange and changed fields together only after success.",
+    "verify": "Interrupt, correct one constraint and resume. Force a failed or mutating responder and verify the prior thread remains intact.",
+    "checks": [
+      "Previous pairs supplied",
+      "Correction retained",
+      "Failure isolated"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "warm-cache",
+    "name": "Each browser test downloads the model again",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-075",
+      "EIL-062"
+    ],
+    "policies": [
+      "Cache-preserving qualification"
+    ],
+    "symptoms": [
+      "weights downloaded again",
+      "cache miss",
+      "new tab",
+      "warm reload",
+      "offline inference"
+    ],
+    "cause": "Different origins or ephemeral profiles prevent reuse.",
+    "applies": "The same model revision and browser storage can be reused.",
+    "avoid": "Do not call a warm run a cold qualification or reset shared storage.",
+    "evidence": "Origin, cache identity, model version and request counts",
+    "diagnose": "Inspect existing tabs and profile before loading. Check retained files and distinguish cache presence from engine readiness.",
+    "correct": "Keep the original tab and origin, reload once with external transfers blocked and reuse stored weights. Stop if another large transfer begins.",
+    "verify": "Record transport bytes, warm initialization and one actual offline response. Note any eviction.",
+    "checks": [
+      "Origin retained",
+      "No weight transfer",
+      "Inference completed"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "inventory-first",
+    "name": "A new tool duplicates an existing capability",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-040",
+      "EIL-048",
+      "EIL-049",
+      "EIL-089",
+      "EIL-105"
+    ],
+    "policies": [
+      "Capability inventory"
+    ],
+    "symptoms": [
+      "duplicate implementation",
+      "tool discovery",
+      "wrong approved version",
+      "acquire dependency"
+    ],
+    "cause": "The local inventory was searched by product name alone.",
+    "applies": "An operation and required quality can be described.",
+    "avoid": "A listed tool does not establish live entitlement.",
+    "evidence": "Operation, installed versions, prior approvals and evidence hashes",
+    "diagnose": "Search by function and inspect the last qualified input and output. Recheck access and cost separately.",
+    "correct": "Use the compatible approved path. If it falls short, record the missing operation before adding a dependency.",
+    "verify": "Run a representative fixture and compare scope and cost with the requirement.",
+    "checks": [
+      "Inventory reviewed",
+      "Capability demonstrated"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "draft-review",
+    "name": "An unsupported draft reaches the user",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-069",
+      "EIL-073",
+      "EIL-077",
+      "EIL-090"
+    ],
+    "policies": [
+      "Executive review"
+    ],
+    "symptoms": [
+      "contradictory answer",
+      "inaccurate self description",
+      "invalid proposal",
+      "model hallucination"
+    ],
+    "cause": "The coordinator validates formatting without checking claim ownership.",
+    "applies": "Authoritative facts and untrusted suggestions share a response path.",
+    "avoid": "Do not impose academic evidence requirements on ordinary greetings.",
+    "evidence": "Supplied evidence, proposal and final response decision",
+    "diagnose": "Trace the input, bounded context, suggested action and delivery. Locate the first place the supported facts diverge.",
+    "correct": "Validate the proposal against registered actions and verified fields. Reject conflicts and retain a useful bounded answer if inference fails.",
+    "verify": "Challenge one false claim, one legitimate conversational answer and one valid procedure. Record actual model calls.",
+    "checks": [
+      "Invalid claim rejected",
+      "Valid answer delivered"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "progressive-audio",
+    "name": "Long answers stay silent or disappear on replay",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-041",
+      "EIL-045",
+      "EIL-046"
+    ],
+    "policies": [
+      "Progressive delivery"
+    ],
+    "symptoms": [
+      "speech synthesis",
+      "long clip",
+      "late playback",
+      "cache eviction",
+      "silent audio",
+      "recording vanishes"
+    ],
+    "cause": "The player waits for complete synthesis or the completed clip exceeds retention capacity.",
+    "applies": "The producer can emit ordered playable segments.",
+    "avoid": "Do not raise a fixed storage limit without a measured budget. A moving indicator cannot establish audibility.",
+    "evidence": "First synthesis, first playback, completion, replay events and cache budget",
+    "diagnose": "Trace a long reply from first passage to media clock movement. Compare final retained size to the cap and inspect eviction order.",
+    "correct": "Play each available passage once in order. Retain the completed clip for replay within budget. When it cannot fit, keep existing entries and stream without caching. Reuse cache hits without regenerating.",
+    "verify": "Observe playback before the final segment, then replay, test exact capacity and oversized output. Report physical listening separately.",
+    "checks": [
+      "First passage delivered",
+      "Replay reused",
+      "Retention bounded"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "fresh-gate",
+    "name": "A green gate hides broken checks",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-052",
+      "EIL-057",
+      "EIL-087",
+      "EIL-092",
+      "EIL-095"
+    ],
+    "policies": [
+      "Validation authority"
+    ],
+    "symptoms": [
+      "tests green",
+      "stale receipt",
+      "false pass",
+      "aggregate exit code",
+      "failed job",
+      "old results"
+    ],
+    "cause": "Old evidence or the last successful child masks missing or failed work.",
+    "applies": "Release qualification requires an explicit set of current checks.",
+    "avoid": "A historical replay is valid as history only. Automated checks cannot grant human acceptance.",
+    "evidence": "Required jobs, candidate revision, per-job results and final status",
+    "diagnose": "Run a failing first check followed by a success with prior green receipts present. Check which jobs actually executed.",
+    "correct": "Execute every required job afresh. Record exceptions as failed jobs and continue independent checks. Fail closed for empty, missing or unsuccessful evidence. Propagate aggregate failure to the caller.",
+    "verify": "Inject a failure and an exception, then a fully passing fresh run with an old failure. Verify each job ran exactly once.",
+    "checks": [
+      "Fresh execution",
+      "Complete coverage",
+      "Failure propagated"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "offline-start",
+    "name": "Provider startup blocks the application",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-060",
+      "EIL-062",
+      "EIL-065",
+      "EIL-079",
+      "EIL-080"
+    ],
+    "policies": [
+      "Local-first design"
+    ],
+    "symptoms": [
+      "offline reload",
+      "provider unavailable",
+      "local model initialization",
+      "crash loop"
+    ],
+    "cause": "Shell readiness and model lifecycle share a single failure path.",
+    "applies": "The core operation has a supported local implementation.",
+    "avoid": "Do not claim local generation when only the guide is running.",
+    "evidence": "Device capability, saved state and startup phase signals",
+    "diagnose": "Test the first and subsequent boot with provider initialization missing, slow and failing. Confirm what remains usable.",
+    "correct": "Restore local state first and initialize a supported provider independently under device constraints. Bound retries and retain user choices.",
+    "verify": "Reload offline and perform an operation in each supported state. Confirm no remote inference occurs.",
+    "checks": [
+      "Local task succeeds",
+      "Retry bounded"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "editorial-focus",
+    "name": "Labels obscure the next action",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-029",
+      "EIL-068",
+      "EIL-081",
+      "EIL-093",
+      "EIL-100",
+      "EIL-104"
+    ],
+    "policies": [
+      "Editorial clarity"
+    ],
+    "symptoms": [
+      "confusing button",
+      "model names",
+      "status text",
+      "badges",
+      "technical jargon",
+      "unclear walkthrough"
+    ],
+    "cause": "Internal implementation labels displaced task language.",
+    "applies": "People need to recognize one voice or a primary action.",
+    "avoid": "Preserve required disclosures and evidence attribution.",
+    "evidence": "Narrow-screen capture, task sequence and intended audience",
+    "diagnose": "Compare the first visible action with the user’s objective. Trace identity, pending state and completion across screens.",
+    "correct": "Name the user action directly. Keep a consistent speaker and show a perceptible progress state while work continues.",
+    "verify": "Follow the task at small width and verify status changes and attribution through completion.",
+    "checks": [
+      "Action legible",
+      "Progress distinguishable"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "dependency-owner",
+    "name": "A host silently diverges from its runtime",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-058",
+      "EIL-076",
+      "EIL-077",
+      "EIL-078"
+    ],
+    "policies": [
+      "Regression prevention"
+    ],
+    "symptoms": [
+      "package boundary",
+      "vendored copy",
+      "consumer version drift",
+      "stale runtime",
+      "dependency mismatch"
+    ],
+    "cause": "The consumer ships a copied implementation or resolves a different package.",
+    "applies": "A reusable component has its own lifecycle.",
+    "avoid": "Do not move application-specific data into a shared runtime for convenience.",
+    "evidence": "Import graph, lock file, package artifact and installed runtime identity",
+    "diagnose": "Trace the executable path to its source and compare the public package to the version actually resolved by the consumer.",
+    "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision.",
+    "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point.",
+    "checks": [
+      "Owner suite passed",
+      "Resolved dependency matches",
+      "Consumer suite passed"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "input-chain",
+    "name": "A visible control fails to trigger its action",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-005",
+      "EIL-013",
+      "EIL-021",
+      "EIL-025",
+      "EIL-026"
+    ],
+    "policies": [
+      "Mobile interaction"
+    ],
+    "symptoms": [
+      "touch ignored",
+      "gesture blocked",
+      "missing grab",
+      "wrong target",
+      "input timing"
+    ],
+    "cause": "The gesture is bound to an unrelated animation state or routed to a different target.",
+    "applies": "The action is authorized and reachable through a visible control.",
+    "avoid": "Do not treat automated playback as proof of human input.",
+    "evidence": "Touch coordinates, target, event ordering and visible response",
+    "diagnose": "Follow touch from hit testing to state change. Vary rotation, timing and overlapping controls one at a time.",
+    "correct": "Separate action eligibility from unrelated animation phases and keep acknowledgement visible outside the contact zone.",
+    "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path.",
+    "checks": [
+      "Gesture registered",
+      "Visible result observed"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  },
+  {
+    "id": "stream-feedback",
+    "name": "Slow operations appear frozen",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-065",
+      "EIL-068",
+      "EIL-081"
+    ],
+    "policies": [
+      "Progressive delivery"
+    ],
+    "symptoms": [
+      "blinking dots",
+      "waiting indicator",
+      "sudden text",
+      "no feedback",
+      "streaming reply"
+    ],
+    "cause": "A pending state renders once or waits behind the expensive operation.",
+    "applies": "An operation can take long enough to need a visible pending state.",
+    "avoid": "Never present unvalidated partial facts or hidden reasoning as progress.",
+    "evidence": "Frame sequence, reduced motion preference and completion trace",
+    "diagnose": "Inspect multiple frames across an actual wait. Compare time to acknowledgement and first permitted content against completion.",
+    "correct": "Render pending state before expensive work. Update progress accessibly and stream approved content without duplicating the final reply.",
+    "verify": "Exercise slow, fast, canceled and failed tasks. Check that no stale pending state remains.",
+    "checks": [
+      "Pending visible",
+      "Completion clears pending"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Extracted from the cited interventions."
+      }
+    ]
+  }
+]

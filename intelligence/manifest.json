@@ -1,0 +1,2657 @@
+{
+  "schema": 1,
+  "version": "1.1.0",
+  "records": "data/records.json",
+  "policies": [
+    {
+      "id": "reference-fidelity",
+      "name": "Reference fidelity",
+      "rule": "Compare the delivered form, pose or sequence with the approved reference at the same scale.",
+      "regression": "Repeat the comparison with the full scene and with details enlarged."
+    },
+    {
+      "id": "scope-control",
+      "name": "Scope control",
+      "rule": "State which objects and behaviors may change before starting an edit.",
+      "regression": "Review the diff against the authorized scope and check adjacent behavior."
+    },
+    {
+      "id": "mobile-interaction",
+      "name": "Mobile interaction",
+      "rule": "Judge controls where the hand, keyboard and browser chrome compete for space.",
+      "regression": "Exercise the real input sequence in the smallest supported viewport."
+    },
+    {
+      "id": "evidence-integrity",
+      "name": "Evidence integrity",
+      "rule": "A demonstration should show the behavior behind the claim.",
+      "regression": "Reproduce the claim with an independent observer or test and retain the limitations."
+    },
+    {
+      "id": "release-synchronization",
+      "name": "Release synchronization",
+      "rule": "Publication includes the tested revision, its source and a usable delivery path.",
+      "regression": "Compare the running revision with the release and open the published links."
+    },
+    {
+      "id": "approved-work-preservation",
+      "name": "Approved-work preservation",
+      "rule": "Keep the accepted reference fixed while correcting a local defect.",
+      "regression": "Compare the accepted surroundings as well as the changed area."
+    },
+    {
+      "id": "regression-prevention",
+      "name": "Regression prevention",
+      "rule": "A fix must survive the adjacent workflows that already work.",
+      "regression": "Replay the original failure and the previously successful path."
+    },
+    {
+      "id": "resource-stewardship",
+      "name": "Resource stewardship",
+      "rule": "Account for storage and interactive cost before repeating expensive work.",
+      "regression": "Measure the incremental cost and retain a recovery path."
+    },
+    {
+      "id": "repository-rehydration",
+      "name": "Repository rehydration",
+      "rule": "A handoff needs instructions, versioned inputs and a reproducible build.",
+      "regression": "Recover in an empty directory without relying on the author’s workspace."
+    },
+    {
+      "id": "implementation-accountability",
+      "name": "Implementation accountability",
+      "rule": "Keep the operator decision, attempted fix and actual outcome distinguishable.",
+      "regression": "Preserve the failed attempt when recording a correction."
+    },
+    {
+      "id": "agentcapabilityparity",
+      "name": "AgentCapabilityParity",
+      "rule": "A resident agent needs a scoped way to discover and inspect the capabilities users can see.",
+      "regression": "Exercise the same operation through the interface and through the authorized agent path."
+    },
+    {
+      "id": "knowledge-boundary-awareness",
+      "name": "Knowledge Boundary Awareness",
+      "rule": "Distinguish what is known, unavailable, in conflict or outside the product’s scope.",
+      "regression": "Ask about missing or conflicting sources and check whether uncertainty survives."
+    },
+    {
+      "id": "deterministic-computational-authority",
+      "name": "Deterministic computational authority",
+      "rule": "Use application-owned facts, clocks and procedures for results that can be checked directly.",
+      "regression": "Test the same calculation with inference enabled and disabled."
+    },
+    {
+      "id": "shared-conversational-state",
+      "name": "Shared conversational state",
+      "rule": "Keep objectives, corrections and supporting evidence through a change of topic.",
+      "regression": "Interrupt a task, revise it, and resume without losing the correction."
+    },
+    {
+      "id": "cache-preserving-qualification",
+      "name": "Cache-preserving qualification",
+      "rule": "Hold the browser origin and storage constant during routine model checks.",
+      "regression": "Block fresh downloads and reload the same tab before measuring the warm path."
+    },
+    {
+      "id": "capability-inventory",
+      "name": "Capability inventory",
+      "rule": "Check existing components and their approval state before building or selecting another one.",
+      "regression": "Confirm the selected component is the accepted revision and record any gaps."
+    },
+    {
+      "id": "executive-review",
+      "name": "Executive review",
+      "rule": "The coordinator decides which draft is safe and relevant enough to show.",
+      "regression": "Try an unsupported claim and a valid answer under the same constraints."
+    },
+    {
+      "id": "progressive-delivery",
+      "name": "Progressive delivery",
+      "rule": "Surface useful progress while expensive work continues.",
+      "regression": "Measure time to the first usable result separately from completion."
+    },
+    {
+      "id": "validation-authority",
+      "name": "Validation authority",
+      "rule": "Specify who can accept the result and what evidence that decision requires.",
+      "regression": "Challenge a passing check with stale evidence or a deliberately failing fixture."
+    },
+    {
+      "id": "local-first-design",
+      "name": "Local-first design",
+      "rule": "Separate application state and offline behavior from provider availability.",
+      "regression": "Interrupt connectivity and preserve the user’s ability to continue."
+    },
+    {
+      "id": "editorial-clarity",
+      "name": "Editorial clarity",
+      "rule": "Use typography, motion and placement to express task priority.",
+      "regression": "Check the primary task with a new reader on a narrow screen."
+    }
+  ],
+  "items": [
+    {
+      "id": "visual-match",
+      "name": "Geometry misses the reference",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-001",
+        "EIL-003",
+        "EIL-004",
+        "EIL-006",
+        "EIL-007",
+        "EIL-014",
+        "EIL-016",
+        "EIL-020",
+        "EIL-051",
+        "EIL-053",
+        "EIL-055",
+        "EIL-107"
+      ],
+      "policies": [
+        "Reference fidelity"
+      ],
+      "symptoms": [
+        "silhouette",
+        "pose",
+        "rider alignment",
+        "prop contact",
+        "proportions",
+        "art mismatch"
+      ],
+      "cause": "A flattering angle hides a contour or contact error.",
+      "applies": "An approved view or sequence exists.",
+      "avoid": "Do not infer hidden geometry from one crop.",
+      "evidence": "Approved views and matching render settings",
+      "diagnose": "Align camera and scale. Overlay landmarks at rest and through release or landing.",
+      "correct": "Adjust only the failing contour or attachment, then render the sequence with the same framing.",
+      "verify": "Review at full size and in the whole scene. Retain operator signoff separately.",
+      "checks": [
+        "Matched camera",
+        "Contact frames checked"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "Frontier Ground",
+        "MeshForge",
+        "MotionForge",
+        "RenderForge",
+        "WHITEOUT"
+      ],
+      "evidenceStatus": {
+        "EIL-001": "Documented",
+        "EIL-003": "Documented",
+        "EIL-004": "Documented",
+        "EIL-006": "Documented",
+        "EIL-007": "Documented",
+        "EIL-014": "Documented",
+        "EIL-016": "Documented",
+        "EIL-020": "Documented",
+        "EIL-051": "Documented",
+        "EIL-053": "Documented",
+        "EIL-055": "Documented",
+        "EIL-107": "Documented"
+      },
+      "policyIds": [
+        "reference-fidelity"
+      ],
+      "skill": "skills/eil-visual-match/SKILL.md",
+      "regression": "check:visual-match"
+    },
+    {
+      "id": "scope-diff",
+      "name": "Work exceeds the authorized change",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-002",
+        "EIL-067",
+        "EIL-083",
+        "EIL-084",
+        "EIL-097",
+        "EIL-099",
+        "EIL-103",
+        "EIL-106"
+      ],
+      "policies": [
+        "Scope control"
+      ],
+      "symptoms": [
+        "extra files",
+        "missed assets",
+        "scope creep",
+        "superseded instructions"
+      ],
+      "cause": "An older order or broad worker assignment outlived a revision.",
+      "applies": "The request sets an explicit surface or deliverable list.",
+      "avoid": "Do not extend a task from a historical order alone.",
+      "evidence": "Current instruction and changed file list",
+      "diagnose": "Compare required outputs, prohibited areas and actual diff. Identify which directive supersedes each conflict.",
+      "correct": "Narrow the worker inputs and recover only your out-of-scope changes. Complete the missing deliverables.",
+      "verify": "Confirm every requested output and check that excluded areas stayed unchanged.",
+      "checks": [
+        "All deliverables covered",
+        "Excluded surfaces unchanged"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "Aether Observatory",
+        "Chatverse",
+        "CognitionForge",
+        "Distributed AI operations",
+        "LightForge",
+        "MicroForge",
+        "Surface Assistant",
+        "WebMem"
+      ],
+      "evidenceStatus": {
+        "EIL-002": "Documented",
+        "EIL-067": "Documented",
+        "EIL-083": "Documented",
+        "EIL-084": "Documented",
+        "EIL-097": "Corroborated",
+        "EIL-099": "Corroborated",
+        "EIL-103": "Documented",
+        "EIL-106": "Corroborated"
+      },
+      "policyIds": [
+        "scope-control"
+      ],
+      "skill": "skills/eil-scope-diff/SKILL.md",
+      "regression": "check:scope-diff"
+    },
+    {
+      "id": "viewport",
+      "name": "Controls disappear during touch input",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-005",
+        "EIL-021",
+        "EIL-032",
+        "EIL-033",
+        "EIL-034",
+        "EIL-047",
+        "EIL-082",
+        "EIL-096"
+      ],
+      "policies": [
+        "Mobile interaction"
+      ],
+      "symptoms": [
+        "keyboard covers composer",
+        "phone clipping",
+        "safe area",
+        "thumb hides feedback",
+        "installed app"
+      ],
+      "cause": "Layout uses the unfocused viewport or places status under the pointer.",
+      "applies": "The visible area changes during interaction.",
+      "avoid": "A desktop resize alone cannot establish installed phone acceptance.",
+      "evidence": "Viewport offsets, control bounds and installed revision",
+      "diagnose": "Focus a populated composer. Compare its bottom with visualViewport offsetTop plus height and check the actual tap target.",
+      "correct": "Anchor input to the visible area, account for insets once and move feedback away from the touch point.",
+      "verify": "Type, scroll, rotate, dismiss and reopen. Record the exact display mode and any physical test gap.",
+      "checks": [
+        "Focused control visible",
+        "Reopen succeeds"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "Distributed AI operations",
+        "Surface Assistant",
+        "VoiceForge",
+        "WHITEOUT"
+      ],
+      "evidenceStatus": {
+        "EIL-005": "Documented",
+        "EIL-021": "Corroborated",
+        "EIL-032": "Documented",
+        "EIL-033": "Documented",
+        "EIL-034": "Documented",
+        "EIL-047": "Accepted",
+        "EIL-082": "Documented",
+        "EIL-096": "Corroborated"
+      },
+      "policyIds": [
+        "mobile-interaction"
+      ],
+      "skill": "skills/eil-viewport/SKILL.md",
+      "regression": "check:viewport"
+    },
+    {
+      "id": "behavior-proof",
+      "name": "A status indicator overstates success",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-009",
+        "EIL-010",
+        "EIL-026",
+        "EIL-039",
+        "EIL-045",
+        "EIL-059",
+        "EIL-080",
+        "EIL-085",
+        "EIL-086",
+        "EIL-109"
+      ],
+      "policies": [
+        "Evidence integrity"
+      ],
+      "symptoms": [
+        "ready but idle",
+        "silent microphone",
+        "duplicate counts",
+        "demo mismatch",
+        "inference calls"
+      ],
+      "cause": "A proxy event was counted as the requested action.",
+      "applies": "The claim can be checked independently.",
+      "avoid": "Do not elevate a recorded demonstration to fresh device evidence.",
+      "evidence": "Claim, exact input, visible result and execution event",
+      "diagnose": "Pair the observed result with the event that would produce it. Compare unique identifiers and replay the same input with that event withheld.",
+      "correct": "Expose separate availability, invocation and completion signals. Correct the public claim to the measured scope.",
+      "verify": "Confirm the absent event no longer reports success and the valid operation still works.",
+      "checks": [
+        "Independent signal captured",
+        "Negative control rejected"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "BARROS Spatial",
+        "ClaimsForge",
+        "CognitionForge",
+        "IronLoop",
+        "VoiceForge",
+        "WebMem",
+        "WebNEM"
+      ],
+      "evidenceStatus": {
+        "EIL-009": "Documented",
+        "EIL-010": "Documented",
+        "EIL-026": "Verified",
+        "EIL-039": "Corroborated",
+        "EIL-045": "Corroborated",
+        "EIL-059": "Documented",
+        "EIL-080": "Documented",
+        "EIL-085": "Documented",
+        "EIL-086": "Documented",
+        "EIL-109": "Verified"
+      },
+      "policyIds": [
+        "evidence-integrity"
+      ],
+      "skill": "skills/eil-behavior-proof/SKILL.md",
+      "regression": "check:behavior-proof"
+    },
+    {
+      "id": "release-sync",
+      "name": "The public site serves an older build",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-008",
+        "EIL-011",
+        "EIL-015",
+        "EIL-019",
+        "EIL-045",
+        "EIL-056",
+        "EIL-070",
+        "EIL-072",
+        "EIL-078"
+      ],
+      "policies": [
+        "Release synchronization"
+      ],
+      "symptoms": [
+        "stale deploy",
+        "wrong revision",
+        "broken link",
+        "old app icon",
+        "tag mismatch"
+      ],
+      "cause": "A launcher, service worker or alias still resolves to an earlier artifact.",
+      "applies": "A published revision and delivery URL can be compared.",
+      "avoid": "Do not replace a live build without release authority and rollback.",
+      "evidence": "Tag commit, dependency lock, build manifest and live entry URL",
+      "diagnose": "Resolve the tag and final public URL. Compare served version and hashes to a clean build, including workers, sharing images and icons.",
+      "correct": "Correct the first stale link or cache identity. Promote the qualified artifact once and preserve the prior deploy.",
+      "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection.",
+      "checks": [
+        "Revision matches",
+        "Asset checksums verified",
+        "Rollback available"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "Fieldnote",
+        "Frontier Ground",
+        "MotionForge",
+        "VoiceForge",
+        "WHITEOUT"
+      ],
+      "evidenceStatus": {
+        "EIL-008": "Documented",
+        "EIL-011": "Documented",
+        "EIL-015": "Documented",
+        "EIL-019": "Documented",
+        "EIL-045": "Corroborated",
+        "EIL-056": "Documented",
+        "EIL-070": "Verified",
+        "EIL-072": "Verified",
+        "EIL-078": "Verified"
+      },
+      "policyIds": [
+        "release-synchronization"
+      ],
+      "skill": "skills/eil-release-sync/SKILL.md",
+      "regression": "check:release-sync"
+    },
+    {
+      "id": "preserve-approved",
+      "name": "A local edit damages accepted work",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-017",
+        "EIL-049",
+        "EIL-054",
+        "EIL-098",
+        "EIL-106"
+      ],
+      "policies": [
+        "Approved-work preservation"
+      ],
+      "symptoms": [
+        "heel changed",
+        "adjacent geometry distorted",
+        "approved asset replaced",
+        "rejected rider"
+      ],
+      "cause": "A global deformation or broad substitution affected protected regions.",
+      "applies": "There is a fixed approved baseline.",
+      "avoid": "Do not freeze a region the operator explicitly reopened.",
+      "evidence": "Accepted revision, rejected variants and edit boundary",
+      "diagnose": "List protected vertices, assets or views and compare their transforms and identities to the candidate.",
+      "correct": "Isolate the edit by mask or module. Restore protected values from the approved checkpoint without discarding unrelated pending work.",
+      "verify": "Compare the requested change and protected neighbors at rest and in motion. Check excluded variants stay excluded.",
+      "checks": [
+        "Protected values preserved",
+        "Requested change visible"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "InkForge",
+        "LightForge",
+        "MotionForge",
+        "SV2"
+      ],
+      "evidenceStatus": {
+        "EIL-017": "Documented",
+        "EIL-049": "Documented",
+        "EIL-054": "Documented",
+        "EIL-098": "Corroborated",
+        "EIL-106": "Corroborated"
+      },
+      "policyIds": [
+        "approved-work-preservation"
+      ],
+      "skill": "skills/eil-preserve-approved/SKILL.md",
+      "regression": "check:preserve-approved"
+    },
+    {
+      "id": "adjacent-paths",
+      "name": "A feature passes alone and fails in context",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-012",
+        "EIL-013",
+        "EIL-018",
+        "EIL-022",
+        "EIL-023",
+        "EIL-025",
+        "EIL-026",
+        "EIL-036",
+        "EIL-076"
+      ],
+      "policies": [
+        "Regression prevention"
+      ],
+      "symptoms": [
+        "collision",
+        "occlusion",
+        "landing",
+        "replay stuck",
+        "wrong library",
+        "disconnected controls"
+      ],
+      "cause": "An adjacent state transition breaks an otherwise working component.",
+      "applies": "A multi-step workflow can be reproduced.",
+      "avoid": "Static captures cannot validate a transition.",
+      "evidence": "Steps, input trace and known working neighboring workflow",
+      "diagnose": "Replay from entry to exit. Check ownership, state and visible output at each boundary, including a second pass.",
+      "correct": "Repair the earliest broken transition. Keep independent movement, input and view states separate.",
+      "verify": "Exercise the failure sequence, its neighboring path and a replay with state reset.",
+      "checks": [
+        "Original flow passes",
+        "Neighbor passes",
+        "Replay passes"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "CognitionForge",
+        "Lanternwood",
+        "MeshForge",
+        "VoiceForge"
+      ],
+      "evidenceStatus": {
+        "EIL-012": "Documented",
+        "EIL-013": "Documented",
+        "EIL-018": "Documented",
+        "EIL-022": "Documented",
+        "EIL-023": "Documented",
+        "EIL-025": "Documented",
+        "EIL-026": "Verified",
+        "EIL-036": "Verified",
+        "EIL-076": "Verified"
+      },
+      "policyIds": [
+        "regression-prevention"
+      ],
+      "skill": "skills/eil-adjacent-paths/SKILL.md",
+      "regression": "check:adjacent-paths"
+    },
+    {
+      "id": "resource-budget",
+      "name": "Test setup exhausts memory or storage",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-027",
+        "EIL-028",
+        "EIL-050",
+        "EIL-062",
+        "EIL-075"
+      ],
+      "policies": [
+        "Resource stewardship"
+      ],
+      "symptoms": [
+        "disk full",
+        "browser crashes",
+        "slow startup",
+        "temporary media",
+        "repeated downloads"
+      ],
+      "cause": "Repeated setup or retained temporary outputs increase the working set.",
+      "applies": "Measurements can be taken on the target workload.",
+      "avoid": "Do not delete originals or assume all large files are disposable.",
+      "evidence": "Storage and memory observations before and after each phase",
+      "diagnose": "Measure one warm run. Separate unique sources, caches, generated media and active processes. Locate the largest delta.",
+      "correct": "Reuse the active environment, bound parallel jobs and stage the selected assets only. Remove authorized scratch outputs only after proving recovery.",
+      "verify": "Compare peak and residual cost against the prior run and reproduce the original operation.",
+      "checks": [
+        "Resource delta measured",
+        "Unique work retained"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "BARROS Spatial",
+        "Fieldnote",
+        "InkForge"
+      ],
+      "evidenceStatus": {
+        "EIL-027": "Verified",
+        "EIL-028": "Documented",
+        "EIL-050": "Documented",
+        "EIL-062": "Corroborated",
+        "EIL-075": "Verified"
+      },
+      "policyIds": [
+        "resource-stewardship"
+      ],
+      "skill": "skills/eil-resource-budget/SKILL.md",
+      "regression": "check:resource-budget"
+    },
+    {
+      "id": "clean-restore",
+      "name": "A checkout depends on the author’s machine",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-024",
+        "EIL-030",
+        "EIL-031",
+        "EIL-088",
+        "EIL-101",
+        "EIL-108",
+        "EIL-109"
+      ],
+      "policies": [
+        "Repository rehydration"
+      ],
+      "symptoms": [
+        "missing assets",
+        "recovery bundle",
+        "private clone",
+        "selective restore",
+        "rehydrate"
+      ],
+      "cause": "A working tree, release asset or untracked dependency was assumed available.",
+      "applies": "A specific revision and access policy exist.",
+      "avoid": "A snapshot receipt cannot establish public repository visibility.",
+      "evidence": "Source revision, dependency lock, asset manifest and allowed access level",
+      "diagnose": "Start in an empty directory using the intended reader permissions. Identify off-repository inputs, sizes and hashes.",
+      "correct": "Supply a pinned bootstrap, separately recoverable assets and a minimal path. Keep private dependencies outside publication.",
+      "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope.",
+      "checks": [
+        "Clean checkout works",
+        "Artifact set checked"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "BARROS Spatial",
+        "ClaimsForge",
+        "Lex 4i",
+        "SV2"
+      ],
+      "evidenceStatus": {
+        "EIL-024": "Documented",
+        "EIL-030": "Documented",
+        "EIL-031": "Verified",
+        "EIL-088": "Documented",
+        "EIL-101": "Corroborated",
+        "EIL-108": "Verified",
+        "EIL-109": "Verified"
+      },
+      "policyIds": [
+        "repository-rehydration"
+      ],
+      "skill": "skills/eil-clean-restore/SKILL.md",
+      "regression": "check:clean-restore"
+    },
+    {
+      "id": "incident-history",
+      "name": "A recurring problem loses its history",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-037",
+        "EIL-038",
+        "EIL-044"
+      ],
+      "policies": [
+        "Implementation accountability"
+      ],
+      "symptoms": [
+        "same defect returns",
+        "no owner",
+        "service unavailable",
+        "incident forgotten"
+      ],
+      "cause": "Only the final successful attempt was saved.",
+      "applies": "Recovery spans multiple attempts or sessions.",
+      "avoid": "Private conversation text is unnecessary for operational receipts.",
+      "evidence": "Incident ID, authorized owner and last observed failure",
+      "diagnose": "Find the first failed attempt and last known good run. Distinguish an unresolved dependency from completed repair.",
+      "correct": "Append observations, attempted changes, blockers and next owner. Set a bounded follow-up check if authorized.",
+      "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable.",
+      "checks": [
+        "Failure retained",
+        "Follow-up traceable"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "VoiceForge"
+      ],
+      "evidenceStatus": {
+        "EIL-037": "Corroborated",
+        "EIL-038": "Corroborated",
+        "EIL-044": "Corroborated"
+      },
+      "policyIds": [
+        "implementation-accountability"
+      ],
+      "skill": "skills/eil-incident-history/SKILL.md",
+      "regression": "check:incident-history"
+    },
+    {
+      "id": "agent-parity",
+      "name": "The interface can do something its agent cannot",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-040",
+        "EIL-042",
+        "EIL-044",
+        "EIL-089"
+      ],
+      "policies": [
+        "AgentCapabilityParity"
+      ],
+      "symptoms": [
+        "discussion mode cannot inspect files",
+        "missing agent tool",
+        "inaccessible operation"
+      ],
+      "cause": "A UI action has no authorized counterpart in the tool registry.",
+      "applies": "The operation is within the agent’s assigned role.",
+      "avoid": "Do not use parity to expand access or enable writes in read-only mode.",
+      "evidence": "UI operation, tool schema, permission scope and target fixture",
+      "diagnose": "Compare UI and agent discovery, inputs and returned evidence against the same fixture. Include a denied action.",
+      "correct": "Register a typed operation that shares the existing implementation and enforces the caller’s permissions.",
+      "verify": "Compare results on the same allowed input and verify denied or out-of-scope inputs remain blocked.",
+      "checks": [
+        "Equivalent result",
+        "Denied action blocked"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "VoiceForge",
+        "Workflow Registry"
+      ],
+      "evidenceStatus": {
+        "EIL-040": "Documented",
+        "EIL-042": "Verified",
+        "EIL-044": "Corroborated",
+        "EIL-089": "Corroborated"
+      },
+      "policyIds": [
+        "agentcapabilityparity"
+      ],
+      "skill": "skills/eil-agent-parity/SKILL.md",
+      "regression": "check:agent-parity"
+    },
+    {
+      "id": "knowledge-gaps",
+      "name": "Missing evidence becomes a confident answer",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-063",
+        "EIL-071",
+        "EIL-073",
+        "EIL-110"
+      ],
+      "policies": [
+        "Knowledge Boundary Awareness"
+      ],
+      "symptoms": [
+        "conflicting sources",
+        "unavailable records",
+        "stale catalog",
+        "invented equivalence",
+        "partial knowledge"
+      ],
+      "cause": "Evidence state was collapsed into a binary success flag.",
+      "applies": "A provider or source registry owns factual scope.",
+      "avoid": "Do not substitute general model output for institutional approval.",
+      "evidence": "Source identities, revisions, timestamps and unanswered fields",
+      "diagnose": "Check which specific claim each record supports. Separate stale, partial, absent, conflicting and unsupported states from provider errors.",
+      "correct": "Return the supported subset with attribution. Preserve the gap, ask for the missing discriminator and refresh only through authorized sources.",
+      "verify": "Try incompatible sources and a missing record. Verify that both uncertainty and useful confirmed information survive.",
+      "checks": [
+        "Source scope preserved",
+        "Uncertainty surfaced"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CareerForge",
+        "CognitionForge",
+        "Fieldnote"
+      ],
+      "evidenceStatus": {
+        "EIL-063": "Corroborated",
+        "EIL-071": "Corroborated",
+        "EIL-073": "Corroborated",
+        "EIL-110": "Documented"
+      },
+      "policyIds": [
+        "knowledge-boundary-awareness"
+      ],
+      "skill": "skills/eil-knowledge-gaps/SKILL.md",
+      "regression": "check:knowledge-gaps"
+    },
+    {
+      "id": "compute-authority",
+      "name": "Generated text overrides a checkable result",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-043",
+        "EIL-064",
+        "EIL-069",
+        "EIL-094"
+      ],
+      "policies": [
+        "Deterministic computational authority"
+      ],
+      "symptoms": [
+        "clock wrong",
+        "arithmetic error",
+        "model invents time",
+        "search summary",
+        "product facts"
+      ],
+      "cause": "A probabilistic draft bypasses the canonical operation.",
+      "applies": "A local clock, record or exact procedure exists.",
+      "avoid": "An exact operation cannot resolve ambiguous inputs by itself.",
+      "evidence": "Raw inputs, trusted procedure output and delivered answer",
+      "diagnose": "Replay the request with inference off. Compare time zone, units, source and result to the displayed claim.",
+      "correct": "Bind the answer to the verified output. Let language assistance explain the result within its recorded scope.",
+      "verify": "Exercise boundary inputs and compare model-disabled and enabled factual values.",
+      "checks": [
+        "Exact result preserved",
+        "Disabled mode checked"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CognitionForge",
+        "Fieldnote",
+        "Surface Assistant",
+        "VoiceForge"
+      ],
+      "evidenceStatus": {
+        "EIL-043": "Verified",
+        "EIL-064": "Corroborated",
+        "EIL-069": "Corroborated",
+        "EIL-094": "Corroborated"
+      },
+      "policyIds": [
+        "deterministic-computational-authority"
+      ],
+      "skill": "skills/eil-compute-authority/SKILL.md",
+      "regression": "check:compute-authority"
+    },
+    {
+      "id": "turn-state",
+      "name": "A follow-up loses the active objective",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-035",
+        "EIL-058",
+        "EIL-061",
+        "EIL-066",
+        "EIL-074",
+        "EIL-091",
+        "EIL-102"
+      ],
+      "policies": [
+        "Shared conversational state"
+      ],
+      "symptoms": [
+        "topic change",
+        "short reply",
+        "forgotten correction",
+        "digression",
+        "chat resets",
+        "memory loss"
+      ],
+      "cause": "The adapter received only the current prompt or changed the workspace before a complete reply.",
+      "applies": "Conversation or task state crosses turns.",
+      "avoid": "Never import unrelated sessions or promote casual remarks to durable facts.",
+      "evidence": "Before and after workspace, role-ordered messages and failure trace",
+      "diagnose": "Inspect the packet at the handoff. Track complete pairs, suspended goals and which fields a correction actually replaces.",
+      "correct": "Stage the merged objective on a detached snapshot. Send isolated copies of relevant prior pairs and proposed state. Commit the exchange and changed fields together only after success.",
+      "verify": "Interrupt, correct one constraint and resume. Force a failed or mutating responder and verify the prior thread remains intact.",
+      "checks": [
+        "Previous pairs supplied",
+        "Correction retained",
+        "Failure isolated"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CognitionForge",
+        "Fieldnote",
+        "Inference Memory Registry",
+        "MicroForge",
+        "VoiceForge"
+      ],
+      "evidenceStatus": {
+        "EIL-035": "Documented",
+        "EIL-058": "Documented",
+        "EIL-061": "Verified",
+        "EIL-066": "Corroborated",
+        "EIL-074": "Corroborated",
+        "EIL-091": "Corroborated",
+        "EIL-102": "Documented"
+      },
+      "policyIds": [
+        "shared-conversational-state"
+      ],
+      "skill": "skills/eil-turn-state/SKILL.md",
+      "regression": "check:turn-state"
+    },
+    {
+      "id": "warm-cache",
+      "name": "Each browser test downloads the model again",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-075",
+        "EIL-062"
+      ],
+      "policies": [
+        "Cache-preserving qualification"
+      ],
+      "symptoms": [
+        "weights downloaded again",
+        "cache miss",
+        "new tab",
+        "warm reload",
+        "offline inference"
+      ],
+      "cause": "Different origins or ephemeral profiles prevent reuse.",
+      "applies": "The same model revision and browser storage can be reused.",
+      "avoid": "Do not call a warm run a cold qualification or reset shared storage.",
+      "evidence": "Origin, cache identity, model version and request counts",
+      "diagnose": "Inspect existing tabs and profile before loading. Check retained files and distinguish cache presence from engine readiness.",
+      "correct": "Keep the original tab and origin, reload once with external transfers blocked and reuse stored weights. Stop if another large transfer begins.",
+      "verify": "Record transport bytes, warm initialization and one actual offline response. Note any eviction.",
+      "checks": [
+        "Origin retained",
+        "No weight transfer",
+        "Inference completed"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "Fieldnote"
+      ],
+      "evidenceStatus": {
+        "EIL-075": "Verified",
+        "EIL-062": "Corroborated"
+      },
+      "policyIds": [
+        "cache-preserving-qualification"
+      ],
+      "skill": "skills/eil-warm-cache/SKILL.md",
+      "regression": "check:warm-cache"
+    },
+    {
+      "id": "inventory-first",
+      "name": "A new tool duplicates an existing capability",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-040",
+        "EIL-048",
+        "EIL-049",
+        "EIL-089",
+        "EIL-105"
+      ],
+      "policies": [
+        "Capability inventory"
+      ],
+      "symptoms": [
+        "duplicate implementation",
+        "tool discovery",
+        "wrong approved version",
+        "acquire dependency"
+      ],
+      "cause": "The local inventory was searched by product name alone.",
+      "applies": "An operation and required quality can be described.",
+      "avoid": "A listed tool does not establish live entitlement.",
+      "evidence": "Operation, installed versions, prior approvals and evidence hashes",
+      "diagnose": "Search by function and inspect the last qualified input and output. Recheck access and cost separately.",
+      "correct": "Use the compatible approved path. If it falls short, record the missing operation before adding a dependency.",
+      "verify": "Run a representative fixture and compare scope and cost with the requirement.",
+      "checks": [
+        "Inventory reviewed",
+        "Capability demonstrated"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CapabilityForge",
+        "InkForge",
+        "VoiceForge",
+        "Workflow Registry"
+      ],
+      "evidenceStatus": {
+        "EIL-040": "Documented",
+        "EIL-048": "Documented",
+        "EIL-049": "Documented",
+        "EIL-089": "Corroborated",
+        "EIL-105": "Corroborated"
+      },
+      "policyIds": [
+        "capability-inventory"
+      ],
+      "skill": "skills/eil-inventory-first/SKILL.md",
+      "regression": "check:inventory-first"
+    },
+    {
+      "id": "draft-review",
+      "name": "An unsupported draft reaches the user",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-069",
+        "EIL-073",
+        "EIL-077",
+        "EIL-090"
+      ],
+      "policies": [
+        "Executive review"
+      ],
+      "symptoms": [
+        "contradictory answer",
+        "inaccurate self description",
+        "invalid proposal",
+        "model hallucination"
+      ],
+      "cause": "The coordinator validates formatting without checking claim ownership.",
+      "applies": "Authoritative facts and untrusted suggestions share a response path.",
+      "avoid": "Do not impose academic evidence requirements on ordinary greetings.",
+      "evidence": "Supplied evidence, proposal and final response decision",
+      "diagnose": "Trace the input, bounded context, suggested action and delivery. Locate the first place the supported facts diverge.",
+      "correct": "Validate the proposal against registered actions and verified fields. Reject conflicts and retain a useful bounded answer if inference fails.",
+      "verify": "Challenge one false claim, one legitimate conversational answer and one valid procedure. Record actual model calls.",
+      "checks": [
+        "Invalid claim rejected",
+        "Valid answer delivered"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CognitionForge",
+        "Fieldnote",
+        "Fusion Agent"
+      ],
+      "evidenceStatus": {
+        "EIL-069": "Corroborated",
+        "EIL-073": "Corroborated",
+        "EIL-077": "Verified",
+        "EIL-090": "Corroborated"
+      },
+      "policyIds": [
+        "executive-review"
+      ],
+      "skill": "skills/eil-draft-review/SKILL.md",
+      "regression": "check:draft-review"
+    },
+    {
+      "id": "progressive-audio",
+      "name": "Long answers stay silent or disappear on replay",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-041",
+        "EIL-045",
+        "EIL-046"
+      ],
+      "policies": [
+        "Progressive delivery"
+      ],
+      "symptoms": [
+        "speech synthesis",
+        "long clip",
+        "late playback",
+        "cache eviction",
+        "silent audio",
+        "recording vanishes"
+      ],
+      "cause": "The player waits for complete synthesis or the completed clip exceeds retention capacity.",
+      "applies": "The producer can emit ordered playable segments.",
+      "avoid": "Do not raise a fixed storage limit without a measured budget. A moving indicator cannot establish audibility.",
+      "evidence": "First synthesis, first playback, completion, replay events and cache budget",
+      "diagnose": "Trace a long reply from first passage to media clock movement. Compare final retained size to the cap and inspect eviction order.",
+      "correct": "Play each available passage once in order. Retain the completed clip for replay within budget. When it cannot fit, keep existing entries and stream without caching. Reuse cache hits without regenerating.",
+      "verify": "Observe playback before the final segment, then replay, test exact capacity and oversized output. Report physical listening separately.",
+      "checks": [
+        "First passage delivered",
+        "Replay reused",
+        "Retention bounded"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "VoiceForge"
+      ],
+      "evidenceStatus": {
+        "EIL-041": "Corroborated",
+        "EIL-045": "Corroborated",
+        "EIL-046": "Verified"
+      },
+      "policyIds": [
+        "progressive-delivery"
+      ],
+      "skill": "skills/eil-progressive-audio/SKILL.md",
+      "regression": "check:progressive-audio"
+    },
+    {
+      "id": "fresh-gate",
+      "name": "A green gate hides broken checks",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-052",
+        "EIL-057",
+        "EIL-087",
+        "EIL-092",
+        "EIL-095"
+      ],
+      "policies": [
+        "Validation authority"
+      ],
+      "symptoms": [
+        "tests green",
+        "stale receipt",
+        "false pass",
+        "aggregate exit code",
+        "failed job",
+        "old results"
+      ],
+      "cause": "Old evidence or the last successful child masks missing or failed work.",
+      "applies": "Release qualification requires an explicit set of current checks.",
+      "avoid": "A historical replay is valid as history only. Automated checks cannot grant human acceptance.",
+      "evidence": "Required jobs, candidate revision, per-job results and final status",
+      "diagnose": "Run a failing first check followed by a success with prior green receipts present. Check which jobs actually executed.",
+      "correct": "Execute every required job afresh. Record exceptions as failed jobs and continue independent checks. Fail closed for empty, missing or unsuccessful evidence. Propagate aggregate failure to the caller.",
+      "verify": "Inject a failure and an exception, then a fully passing fresh run with an old failure. Verify each job ran exactly once.",
+      "checks": [
+        "Fresh execution",
+        "Complete coverage",
+        "Failure propagated"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "Evaluator Governance",
+        "MotionForge",
+        "Surface Assistant",
+        "WebNEM"
+      ],
+      "evidenceStatus": {
+        "EIL-052": "Documented",
+        "EIL-057": "Verified",
+        "EIL-087": "Documented",
+        "EIL-092": "Corroborated",
+        "EIL-095": "Corroborated"
+      },
+      "policyIds": [
+        "validation-authority"
+      ],
+      "skill": "skills/eil-fresh-gate/SKILL.md",
+      "regression": "check:fresh-gate"
+    },
+    {
+      "id": "offline-start",
+      "name": "Provider startup blocks the application",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-060",
+        "EIL-062",
+        "EIL-065",
+        "EIL-079",
+        "EIL-080"
+      ],
+      "policies": [
+        "Local-first design"
+      ],
+      "symptoms": [
+        "offline reload",
+        "provider unavailable",
+        "local model initialization",
+        "crash loop"
+      ],
+      "cause": "Shell readiness and model lifecycle share a single failure path.",
+      "applies": "The core operation has a supported local implementation.",
+      "avoid": "Do not claim local generation when only the guide is running.",
+      "evidence": "Device capability, saved state and startup phase signals",
+      "diagnose": "Test the first and subsequent boot with provider initialization missing, slow and failing. Confirm what remains usable.",
+      "correct": "Restore local state first and initialize a supported provider independently under device constraints. Bound retries and retain user choices.",
+      "verify": "Reload offline and perform an operation in each supported state. Confirm no remote inference occurs.",
+      "checks": [
+        "Local task succeeds",
+        "Retry bounded"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "Fieldnote",
+        "IronLoop"
+      ],
+      "evidenceStatus": {
+        "EIL-060": "Corroborated",
+        "EIL-062": "Corroborated",
+        "EIL-065": "Verified",
+        "EIL-079": "Documented",
+        "EIL-080": "Documented"
+      },
+      "policyIds": [
+        "local-first-design"
+      ],
+      "skill": "skills/eil-offline-start/SKILL.md",
+      "regression": "check:offline-start"
+    },
+    {
+      "id": "editorial-focus",
+      "name": "Labels obscure the next action",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-029",
+        "EIL-068",
+        "EIL-081",
+        "EIL-093",
+        "EIL-100",
+        "EIL-104"
+      ],
+      "policies": [
+        "Editorial clarity"
+      ],
+      "symptoms": [
+        "confusing button",
+        "model names",
+        "status text",
+        "badges",
+        "technical jargon",
+        "unclear walkthrough"
+      ],
+      "cause": "Internal implementation labels displaced task language.",
+      "applies": "People need to recognize one voice or a primary action.",
+      "avoid": "Preserve required disclosures and evidence attribution.",
+      "evidence": "Narrow-screen capture, task sequence and intended audience",
+      "diagnose": "Compare the first visible action with the user’s objective. Trace identity, pending state and completion across screens.",
+      "correct": "Name the user action directly. Keep a consistent speaker and show a perceptible progress state while work continues.",
+      "verify": "Follow the task at small width and verify status changes and attribution through completion.",
+      "checks": [
+        "Action legible",
+        "Progress distinguishable"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "BARROS Spatial",
+        "Fieldnote",
+        "Frontend architecture",
+        "Lex 4i",
+        "MicroForge",
+        "Surface Assistant"
+      ],
+      "evidenceStatus": {
+        "EIL-029": "Documented",
+        "EIL-068": "Verified",
+        "EIL-081": "Documented",
+        "EIL-093": "Documented",
+        "EIL-100": "Corroborated",
+        "EIL-104": "Documented"
+      },
+      "policyIds": [
+        "editorial-clarity"
+      ],
+      "skill": "skills/eil-editorial-focus/SKILL.md",
+      "regression": "check:editorial-focus"
+    },
+    {
+      "id": "dependency-owner",
+      "name": "A host silently diverges from its runtime",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-058",
+        "EIL-076",
+        "EIL-077",
+        "EIL-078"
+      ],
+      "policies": [
+        "Regression prevention"
+      ],
+      "symptoms": [
+        "package boundary",
+        "vendored copy",
+        "consumer version drift",
+        "stale runtime",
+        "dependency mismatch"
+      ],
+      "cause": "The consumer ships a copied implementation or resolves a different package.",
+      "applies": "A reusable component has its own lifecycle.",
+      "avoid": "Do not move application-specific data into a shared runtime for convenience.",
+      "evidence": "Import graph, lock file, package artifact and installed runtime identity",
+      "diagnose": "Trace the executable path to its source and compare the public package to the version actually resolved by the consumer.",
+      "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision.",
+      "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point.",
+      "checks": [
+        "Owner suite passed",
+        "Resolved dependency matches",
+        "Consumer suite passed"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "CognitionForge",
+        "Fieldnote"
+      ],
+      "evidenceStatus": {
+        "EIL-058": "Documented",
+        "EIL-076": "Verified",
+        "EIL-077": "Verified",
+        "EIL-078": "Verified"
+      },
+      "policyIds": [
+        "regression-prevention"
+      ],
+      "skill": "skills/eil-dependency-owner/SKILL.md",
+      "regression": "check:dependency-owner"
+    },
+    {
+      "id": "input-chain",
+      "name": "A visible control fails to trigger its action",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-005",
+        "EIL-013",
+        "EIL-021",
+        "EIL-025",
+        "EIL-026"
+      ],
+      "policies": [
+        "Mobile interaction"
+      ],
+      "symptoms": [
+        "touch ignored",
+        "gesture blocked",
+        "missing grab",
+        "wrong target",
+        "input timing"
+      ],
+      "cause": "The gesture is bound to an unrelated animation state or routed to a different target.",
+      "applies": "The action is authorized and reachable through a visible control.",
+      "avoid": "Do not treat automated playback as proof of human input.",
+      "evidence": "Touch coordinates, target, event ordering and visible response",
+      "diagnose": "Follow touch from hit testing to state change. Vary rotation, timing and overlapping controls one at a time.",
+      "correct": "Separate action eligibility from unrelated animation phases and keep acknowledgement visible outside the contact zone.",
+      "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path.",
+      "checks": [
+        "Gesture registered",
+        "Visible result observed"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "ALPINE",
+        "Lanternwood",
+        "WHITEOUT"
+      ],
+      "evidenceStatus": {
+        "EIL-005": "Documented",
+        "EIL-013": "Documented",
+        "EIL-021": "Corroborated",
+        "EIL-025": "Documented",
+        "EIL-026": "Verified"
+      },
+      "policyIds": [
+        "mobile-interaction"
+      ],
+      "skill": "skills/eil-input-chain/SKILL.md",
+      "regression": "check:input-chain"
+    },
+    {
+      "id": "stream-feedback",
+      "name": "Slow operations appear frozen",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-065",
+        "EIL-068",
+        "EIL-081"
+      ],
+      "policies": [
+        "Progressive delivery"
+      ],
+      "symptoms": [
+        "blinking dots",
+        "waiting indicator",
+        "sudden text",
+        "no feedback",
+        "streaming reply"
+      ],
+      "cause": "A pending state renders once or waits behind the expensive operation.",
+      "applies": "An operation can take long enough to need a visible pending state.",
+      "avoid": "Never present unvalidated partial facts or hidden reasoning as progress.",
+      "evidence": "Frame sequence, reduced motion preference and completion trace",
+      "diagnose": "Inspect multiple frames across an actual wait. Compare time to acknowledgement and first permitted content against completion.",
+      "correct": "Render pending state before expensive work. Update progress accessibly and stream approved content without duplicating the final reply.",
+      "verify": "Exercise slow, fast, canceled and failed tasks. Check that no stale pending state remains.",
+      "checks": [
+        "Pending visible",
+        "Completion clears pending"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Extracted from the cited interventions."
+        }
+      ],
+      "projects": [
+        "Fieldnote",
+        "Frontend architecture"
+      ],
+      "evidenceStatus": {
+        "EIL-065": "Verified",
+        "EIL-068": "Verified",
+        "EIL-081": "Documented"
+      },
+      "policyIds": [
+        "progressive-delivery"
+      ],
+      "skill": "skills/eil-stream-feedback/SKILL.md",
+      "regression": "check:stream-feedback"
+    }
+  ],
+  "indexes": {
+    "project": {
+      "ALPINE": [
+        "visual-match",
+        "viewport",
+        "behavior-proof",
+        "release-sync",
+        "preserve-approved",
+        "adjacent-paths",
+        "resource-budget",
+        "clean-restore",
+        "input-chain"
+      ],
+      "Aether Observatory": [
+        "scope-diff"
+      ],
+      "BARROS Spatial": [
+        "behavior-proof",
+        "resource-budget",
+        "clean-restore",
+        "editorial-focus"
+      ],
+      "CapabilityForge": [
+        "inventory-first"
+      ],
+      "CareerForge": [
+        "knowledge-gaps"
+      ],
+      "Chatverse": [
+        "scope-diff"
+      ],
+      "ClaimsForge": [
+        "behavior-proof",
+        "clean-restore"
+      ],
+      "CognitionForge": [
+        "scope-diff",
+        "behavior-proof",
+        "adjacent-paths",
+        "knowledge-gaps",
+        "compute-authority",
+        "turn-state",
+        "draft-review",
+        "dependency-owner"
+      ],
+      "Distributed AI operations": [
+        "scope-diff",
+        "viewport"
+      ],
+      "Evaluator Governance": [
+        "fresh-gate"
+      ],
+      "Fieldnote": [
+        "release-sync",
+        "resource-budget",
+        "knowledge-gaps",
+        "compute-authority",
+        "turn-state",
+        "warm-cache",
+        "draft-review",
+        "offline-start",
+        "editorial-focus",
+        "dependency-owner",
+        "stream-feedback"
+      ],
+      "Frontend architecture": [
+        "editorial-focus",
+        "stream-feedback"
+      ],
+      "Frontier Ground": [
+        "visual-match",
+        "release-sync"
+      ],
+      "Fusion Agent": [
+        "draft-review"
+      ],
+      "Inference Memory Registry": [
+        "turn-state"
+      ],
+      "InkForge": [
+        "preserve-approved",
+        "resource-budget",
+        "inventory-first"
+      ],
+      "IronLoop": [
+        "behavior-proof",
+        "offline-start"
+      ],
+      "Lanternwood": [
+        "adjacent-paths",
+        "input-chain"
+      ],
+      "Lex 4i": [
+        "clean-restore",
+        "editorial-focus"
+      ],
+      "LightForge": [
+        "scope-diff",
+        "preserve-approved"
+      ],
+      "MeshForge": [
+        "visual-match",
+        "adjacent-paths"
+      ],
+      "MicroForge": [
+        "scope-diff",
+        "turn-state",
+        "editorial-focus"
+      ],
+      "MotionForge": [
+        "visual-match",
+        "release-sync",
+        "preserve-approved",
+        "fresh-gate"
+      ],
+      "RenderForge": [
+        "visual-match"
+      ],
+      "SV2": [
+        "preserve-approved",
+        "clean-restore"
+      ],
+      "Surface Assistant": [
+        "scope-diff",
+        "viewport",
+        "compute-authority",
+        "fresh-gate",
+        "editorial-focus"
+      ],
+      "VoiceForge": [
+        "viewport",
+        "behavior-proof",
+        "release-sync",
+        "adjacent-paths",
+        "incident-history",
+        "agent-parity",
+        "compute-authority",
+        "turn-state",
+        "inventory-first",
+        "progressive-audio"
+      ],
+      "WHITEOUT": [
+        "visual-match",
+        "viewport",
+        "release-sync",
+        "input-chain"
+      ],
+      "WebMem": [
+        "scope-diff",
+        "behavior-proof"
+      ],
+      "WebNEM": [
+        "behavior-proof",
+        "fresh-gate"
+      ],
+      "Workflow Registry": [
+        "agent-parity",
+        "inventory-first"
+      ]
+    },
+    "symptom": {
+      "acquire dependency": [
+        "inventory-first"
+      ],
+      "adjacent geometry distorted": [
+        "preserve-approved"
+      ],
+      "aggregate exit code": [
+        "fresh-gate"
+      ],
+      "approved asset replaced": [
+        "preserve-approved"
+      ],
+      "arithmetic error": [
+        "compute-authority"
+      ],
+      "art mismatch": [
+        "visual-match"
+      ],
+      "badges": [
+        "editorial-focus"
+      ],
+      "blinking dots": [
+        "stream-feedback"
+      ],
+      "broken link": [
+        "release-sync"
+      ],
+      "browser crashes": [
+        "resource-budget"
+      ],
+      "cache eviction": [
+        "progressive-audio"
+      ],
+      "cache miss": [
+        "warm-cache"
+      ],
+      "chat resets": [
+        "turn-state"
+      ],
+      "clock wrong": [
+        "compute-authority"
+      ],
+      "collision": [
+        "adjacent-paths"
+      ],
+      "conflicting sources": [
+        "knowledge-gaps"
+      ],
+      "confusing button": [
+        "editorial-focus"
+      ],
+      "consumer version drift": [
+        "dependency-owner"
+      ],
+      "contradictory answer": [
+        "draft-review"
+      ],
+      "crash loop": [
+        "offline-start"
+      ],
+      "demo mismatch": [
+        "behavior-proof"
+      ],
+      "dependency mismatch": [
+        "dependency-owner"
+      ],
+      "digression": [
+        "turn-state"
+      ],
+      "disconnected controls": [
+        "adjacent-paths"
+      ],
+      "discussion mode cannot inspect files": [
+        "agent-parity"
+      ],
+      "disk full": [
+        "resource-budget"
+      ],
+      "duplicate counts": [
+        "behavior-proof"
+      ],
+      "duplicate implementation": [
+        "inventory-first"
+      ],
+      "extra files": [
+        "scope-diff"
+      ],
+      "failed job": [
+        "fresh-gate"
+      ],
+      "false pass": [
+        "fresh-gate"
+      ],
+      "forgotten correction": [
+        "turn-state"
+      ],
+      "gesture blocked": [
+        "input-chain"
+      ],
+      "heel changed": [
+        "preserve-approved"
+      ],
+      "inaccessible operation": [
+        "agent-parity"
+      ],
+      "inaccurate self description": [
+        "draft-review"
+      ],
+      "incident forgotten": [
+        "incident-history"
+      ],
+      "inference calls": [
+        "behavior-proof"
+      ],
+      "input timing": [
+        "input-chain"
+      ],
+      "installed app": [
+        "viewport"
+      ],
+      "invalid proposal": [
+        "draft-review"
+      ],
+      "invented equivalence": [
+        "knowledge-gaps"
+      ],
+      "keyboard covers composer": [
+        "viewport"
+      ],
+      "landing": [
+        "adjacent-paths"
+      ],
+      "late playback": [
+        "progressive-audio"
+      ],
+      "local model initialization": [
+        "offline-start"
+      ],
+      "long clip": [
+        "progressive-audio"
+      ],
+      "memory loss": [
+        "turn-state"
+      ],
+      "missed assets": [
+        "scope-diff"
+      ],
+      "missing agent tool": [
+        "agent-parity"
+      ],
+      "missing assets": [
+        "clean-restore"
+      ],
+      "missing grab": [
+        "input-chain"
+      ],
+      "model hallucination": [
+        "draft-review"
+      ],
+      "model invents time": [
+        "compute-authority"
+      ],
+      "model names": [
+        "editorial-focus"
+      ],
+      "new tab": [
+        "warm-cache"
+      ],
+      "no feedback": [
+        "stream-feedback"
+      ],
+      "no owner": [
+        "incident-history"
+      ],
+      "occlusion": [
+        "adjacent-paths"
+      ],
+      "offline inference": [
+        "warm-cache"
+      ],
+      "offline reload": [
+        "offline-start"
+      ],
+      "old app icon": [
+        "release-sync"
+      ],
+      "old results": [
+        "fresh-gate"
+      ],
+      "package boundary": [
+        "dependency-owner"
+      ],
+      "partial knowledge": [
+        "knowledge-gaps"
+      ],
+      "phone clipping": [
+        "viewport"
+      ],
+      "pose": [
+        "visual-match"
+      ],
+      "private clone": [
+        "clean-restore"
+      ],
+      "product facts": [
+        "compute-authority"
+      ],
+      "prop contact": [
+        "visual-match"
+      ],
+      "proportions": [
+        "visual-match"
+      ],
+      "provider unavailable": [
+        "offline-start"
+      ],
+      "ready but idle": [
+        "behavior-proof"
+      ],
+      "recording vanishes": [
+        "progressive-audio"
+      ],
+      "recovery bundle": [
+        "clean-restore"
+      ],
+      "rehydrate": [
+        "clean-restore"
+      ],
+      "rejected rider": [
+        "preserve-approved"
+      ],
+      "repeated downloads": [
+        "resource-budget"
+      ],
+      "replay stuck": [
+        "adjacent-paths"
+      ],
+      "rider alignment": [
+        "visual-match"
+      ],
+      "safe area": [
+        "viewport"
+      ],
+      "same defect returns": [
+        "incident-history"
+      ],
+      "scope creep": [
+        "scope-diff"
+      ],
+      "search summary": [
+        "compute-authority"
+      ],
+      "selective restore": [
+        "clean-restore"
+      ],
+      "service unavailable": [
+        "incident-history"
+      ],
+      "short reply": [
+        "turn-state"
+      ],
+      "silent audio": [
+        "progressive-audio"
+      ],
+      "silent microphone": [
+        "behavior-proof"
+      ],
+      "silhouette": [
+        "visual-match"
+      ],
+      "slow startup": [
+        "resource-budget"
+      ],
+      "speech synthesis": [
+        "progressive-audio"
+      ],
+      "stale catalog": [
+        "knowledge-gaps"
+      ],
+      "stale deploy": [
+        "release-sync"
+      ],
+      "stale receipt": [
+        "fresh-gate"
+      ],
+      "stale runtime": [
+        "dependency-owner"
+      ],
+      "status text": [
+        "editorial-focus"
+      ],
+      "streaming reply": [
+        "stream-feedback"
+      ],
+      "sudden text": [
+        "stream-feedback"
+      ],
+      "superseded instructions": [
+        "scope-diff"
+      ],
+      "tag mismatch": [
+        "release-sync"
+      ],
+      "technical jargon": [
+        "editorial-focus"
+      ],
+      "temporary media": [
+        "resource-budget"
+      ],
+      "tests green": [
+        "fresh-gate"
+      ],
+      "thumb hides feedback": [
+        "viewport"
+      ],
+      "tool discovery": [
+        "inventory-first"
+      ],
+      "topic change": [
+        "turn-state"
+      ],
+      "touch ignored": [
+        "input-chain"
+      ],
+      "unavailable records": [
+        "knowledge-gaps"
+      ],
+      "unclear walkthrough": [
+        "editorial-focus"
+      ],
+      "vendored copy": [
+        "dependency-owner"
+      ],
+      "waiting indicator": [
+        "stream-feedback"
+      ],
+      "warm reload": [
+        "warm-cache"
+      ],
+      "weights downloaded again": [
+        "warm-cache"
+      ],
+      "wrong approved version": [
+        "inventory-first"
+      ],
+      "wrong library": [
+        "adjacent-paths"
+      ],
+      "wrong revision": [
+        "release-sync"
+      ],
+      "wrong target": [
+        "input-chain"
+      ]
+    },
+    "problem": {
+      "A checkout depends on the author’s machine": [
+        "clean-restore"
+      ],
+      "A feature passes alone and fails in context": [
+        "adjacent-paths"
+      ],
+      "A follow-up loses the active objective": [
+        "turn-state"
+      ],
+      "A green gate hides broken checks": [
+        "fresh-gate"
+      ],
+      "A host silently diverges from its runtime": [
+        "dependency-owner"
+      ],
+      "A local edit damages accepted work": [
+        "preserve-approved"
+      ],
+      "A new tool duplicates an existing capability": [
+        "inventory-first"
+      ],
+      "A recurring problem loses its history": [
+        "incident-history"
+      ],
+      "A status indicator overstates success": [
+        "behavior-proof"
+      ],
+      "A visible control fails to trigger its action": [
+        "input-chain"
+      ],
+      "An unsupported draft reaches the user": [
+        "draft-review"
+      ],
+      "Controls disappear during touch input": [
+        "viewport"
+      ],
+      "Each browser test downloads the model again": [
+        "warm-cache"
+      ],
+      "Generated text overrides a checkable result": [
+        "compute-authority"
+      ],
+      "Geometry misses the reference": [
+        "visual-match"
+      ],
+      "Labels obscure the next action": [
+        "editorial-focus"
+      ],
+      "Long answers stay silent or disappear on replay": [
+        "progressive-audio"
+      ],
+      "Missing evidence becomes a confident answer": [
+        "knowledge-gaps"
+      ],
+      "Provider startup blocks the application": [
+        "offline-start"
+      ],
+      "Slow operations appear frozen": [
+        "stream-feedback"
+      ],
+      "Test setup exhausts memory or storage": [
+        "resource-budget"
+      ],
+      "The interface can do something its agent cannot": [
+        "agent-parity"
+      ],
+      "The public site serves an older build": [
+        "release-sync"
+      ],
+      "Work exceeds the authorized change": [
+        "scope-diff"
+      ]
+    },
+    "policy": {
+      "agentcapabilityparity": [
+        "agent-parity"
+      ],
+      "approved-work-preservation": [
+        "preserve-approved"
+      ],
+      "cache-preserving-qualification": [
+        "warm-cache"
+      ],
+      "capability-inventory": [
+        "inventory-first"
+      ],
+      "deterministic-computational-authority": [
+        "compute-authority"
+      ],
+      "editorial-clarity": [
+        "editorial-focus"
+      ],
+      "evidence-integrity": [
+        "behavior-proof"
+      ],
+      "executive-review": [
+        "draft-review"
+      ],
+      "implementation-accountability": [
+        "incident-history"
+      ],
+      "knowledge-boundary-awareness": [
+        "knowledge-gaps"
+      ],
+      "local-first-design": [
+        "offline-start"
+      ],
+      "mobile-interaction": [
+        "viewport",
+        "input-chain"
+      ],
+      "progressive-delivery": [
+        "progressive-audio",
+        "stream-feedback"
+      ],
+      "reference-fidelity": [
+        "visual-match"
+      ],
+      "regression-prevention": [
+        "adjacent-paths",
+        "dependency-owner"
+      ],
+      "release-synchronization": [
+        "release-sync"
+      ],
+      "repository-rehydration": [
+        "clean-restore"
+      ],
+      "resource-stewardship": [
+        "resource-budget"
+      ],
+      "scope-control": [
+        "scope-diff"
+      ],
+      "shared-conversational-state": [
+        "turn-state"
+      ],
+      "validation-authority": [
+        "fresh-gate"
+      ]
+    },
+    "intervention": {
+      "EIL-001": [
+        "visual-match"
+      ],
+      "EIL-002": [
+        "scope-diff"
+      ],
+      "EIL-003": [
+        "visual-match"
+      ],
+      "EIL-004": [
+        "visual-match"
+      ],
+      "EIL-005": [
+        "viewport",
+        "input-chain"
+      ],
+      "EIL-006": [
+        "visual-match"
+      ],
+      "EIL-007": [
+        "visual-match"
+      ],
+      "EIL-008": [
+        "release-sync"
+      ],
+      "EIL-009": [
+        "behavior-proof"
+      ],
+      "EIL-010": [
+        "behavior-proof"
+      ],
+      "EIL-011": [
+        "release-sync"
+      ],
+      "EIL-012": [
+        "adjacent-paths"
+      ],
+      "EIL-013": [
+        "adjacent-paths",
+        "input-chain"
+      ],
+      "EIL-014": [
+        "visual-match"
+      ],
+      "EIL-015": [
+        "release-sync"
+      ],
+      "EIL-016": [
+        "visual-match"
+      ],
+      "EIL-017": [
+        "preserve-approved"
+      ],
+      "EIL-018": [
+        "adjacent-paths"
+      ],
+      "EIL-019": [
+        "release-sync"
+      ],
+      "EIL-020": [
+        "visual-match"
+      ],
+      "EIL-021": [
+        "viewport",
+        "input-chain"
+      ],
+      "EIL-022": [
+        "adjacent-paths"
+      ],
+      "EIL-023": [
+        "adjacent-paths"
+      ],
+      "EIL-024": [
+        "clean-restore"
+      ],
+      "EIL-025": [
+        "adjacent-paths",
+        "input-chain"
+      ],
+      "EIL-026": [
+        "behavior-proof",
+        "adjacent-paths",
+        "input-chain"
+      ],
+      "EIL-027": [
+        "resource-budget"
+      ],
+      "EIL-028": [
+        "resource-budget"
+      ],
+      "EIL-029": [
+        "editorial-focus"
+      ],
+      "EIL-030": [
+        "clean-restore"
+      ],
+      "EIL-031": [
+        "clean-restore"
+      ],
+      "EIL-032": [
+        "viewport"
+      ],
+      "EIL-033": [
+        "viewport"
+      ],
+      "EIL-034": [
+        "viewport"
+      ],
+      "EIL-035": [
+        "turn-state"
+      ],
+      "EIL-036": [
+        "adjacent-paths"
+      ],
+      "EIL-037": [
+        "incident-history"
+      ],
+      "EIL-038": [
+        "incident-history"
+      ],
+      "EIL-039": [
+        "behavior-proof"
+      ],
+      "EIL-040": [
+        "agent-parity",
+        "inventory-first"
+      ],
+      "EIL-041": [
+        "progressive-audio"
+      ],
+      "EIL-042": [
+        "agent-parity"
+      ],
+      "EIL-043": [
+        "compute-authority"
+      ],
+      "EIL-044": [
+        "incident-history",
+        "agent-parity"
+      ],
+      "EIL-045": [
+        "behavior-proof",
+        "release-sync",
+        "progressive-audio"
+      ],
+      "EIL-046": [
+        "progressive-audio"
+      ],
+      "EIL-047": [
+        "viewport"
+      ],
+      "EIL-048": [
+        "inventory-first"
+      ],
+      "EIL-049": [
+        "preserve-approved",
+        "inventory-first"
+      ],
+      "EIL-050": [
+        "resource-budget"
+      ],
+      "EIL-051": [
+        "visual-match"
+      ],
+      "EIL-052": [
+        "fresh-gate"
+      ],
+      "EIL-053": [
+        "visual-match"
+      ],
+      "EIL-054": [
+        "preserve-approved"
+      ],
+      "EIL-055": [
+        "visual-match"
+      ],
+      "EIL-056": [
+        "release-sync"
+      ],
+      "EIL-057": [
+        "fresh-gate"
+      ],
+      "EIL-058": [
+        "turn-state",
+        "dependency-owner"
+      ],
+      "EIL-059": [
+        "behavior-proof"
+      ],
+      "EIL-060": [
+        "offline-start"
+      ],
+      "EIL-061": [
+        "turn-state"
+      ],
+      "EIL-062": [
+        "resource-budget",
+        "warm-cache",
+        "offline-start"
+      ],
+      "EIL-063": [
+        "knowledge-gaps"
+      ],
+      "EIL-064": [
+        "compute-authority"
+      ],
+      "EIL-065": [
+        "offline-start",
+        "stream-feedback"
+      ],
+      "EIL-066": [
+        "turn-state"
+      ],
+      "EIL-067": [
+        "scope-diff"
+      ],
+      "EIL-068": [
+        "editorial-focus",
+        "stream-feedback"
+      ],
+      "EIL-069": [
+        "compute-authority",
+        "draft-review"
+      ],
+      "EIL-070": [
+        "release-sync"
+      ],
+      "EIL-071": [
+        "knowledge-gaps"
+      ],
+      "EIL-072": [
+        "release-sync"
+      ],
+      "EIL-073": [
+        "knowledge-gaps",
+        "draft-review"
+      ],
+      "EIL-074": [
+        "turn-state"
+      ],
+      "EIL-075": [
+        "resource-budget",
+        "warm-cache"
+      ],
+      "EIL-076": [
+        "adjacent-paths",
+        "dependency-owner"
+      ],
+      "EIL-077": [
+        "draft-review",
+        "dependency-owner"
+      ],
+      "EIL-078": [
+        "release-sync",
+        "dependency-owner"
+      ],
+      "EIL-079": [
+        "offline-start"
+      ],
+      "EIL-080": [
+        "behavior-proof",
+        "offline-start"
+      ],
+      "EIL-081": [
+        "editorial-focus",
+        "stream-feedback"
+      ],
+      "EIL-082": [
+        "viewport"
+      ],
+      "EIL-083": [
+        "scope-diff"
+      ],
+      "EIL-084": [
+        "scope-diff"
+      ],
+      "EIL-085": [
+        "behavior-proof"
+      ],
+      "EIL-086": [
+        "behavior-proof"
+      ],
+      "EIL-087": [
+        "fresh-gate"
+      ],
+      "EIL-088": [
+        "clean-restore"
+      ],
+      "EIL-089": [
+        "agent-parity",
+        "inventory-first"
+      ],
+      "EIL-090": [
+        "draft-review"
+      ],
+      "EIL-091": [
+        "turn-state"
+      ],
+      "EIL-092": [
+        "fresh-gate"
+      ],
+      "EIL-093": [
+        "editorial-focus"
+      ],
+      "EIL-094": [
+        "compute-authority"
+      ],
+      "EIL-095": [
+        "fresh-gate"
+      ],
+      "EIL-096": [
+        "viewport"
+      ],
+      "EIL-097": [
+        "scope-diff"
+      ],
+      "EIL-098": [
+        "preserve-approved"
+      ],
+      "EIL-099": [
+        "scope-diff"
+      ],
+      "EIL-100": [
+        "editorial-focus"
+      ],
+      "EIL-101": [
+        "clean-restore"
+      ],
+      "EIL-102": [
+        "turn-state"
+      ],
+      "EIL-103": [
+        "scope-diff"
+      ],
+      "EIL-104": [
+        "editorial-focus"
+      ],
+      "EIL-105": [
+        "inventory-first"
+      ],
+      "EIL-106": [
+        "scope-diff",
+        "preserve-approved"
+      ],
+      "EIL-107": [
+        "visual-match"
+      ],
+      "EIL-108": [
+        "clean-restore"
+      ],
+      "EIL-109": [
+        "behavior-proof",
+        "clean-restore"
+      ],
+      "EIL-110": [
+        "knowledge-gaps"
+      ]
+    },
+    "skill": {
+      "skills/eil-adjacent-paths/SKILL.md": [
+        "adjacent-paths"
+      ],
+      "skills/eil-agent-parity/SKILL.md": [
+        "agent-parity"
+      ],
+      "skills/eil-behavior-proof/SKILL.md": [
+        "behavior-proof"
+      ],
+      "skills/eil-clean-restore/SKILL.md": [
+        "clean-restore"
+      ],
+      "skills/eil-compute-authority/SKILL.md": [
+        "compute-authority"
+      ],
+      "skills/eil-dependency-owner/SKILL.md": [
+        "dependency-owner"
+      ],
+      "skills/eil-draft-review/SKILL.md": [
+        "draft-review"
+      ],
+      "skills/eil-editorial-focus/SKILL.md": [
+        "editorial-focus"
+      ],
+      "skills/eil-fresh-gate/SKILL.md": [
+        "fresh-gate"
+      ],
+      "skills/eil-incident-history/SKILL.md": [
+        "incident-history"
+      ],
+      "skills/eil-input-chain/SKILL.md": [
+        "input-chain"
+      ],
+      "skills/eil-inventory-first/SKILL.md": [
+        "inventory-first"
+      ],
+      "skills/eil-knowledge-gaps/SKILL.md": [
+        "knowledge-gaps"
+      ],
+      "skills/eil-offline-start/SKILL.md": [
+        "offline-start"
+      ],
+      "skills/eil-preserve-approved/SKILL.md": [
+        "preserve-approved"
+      ],
+      "skills/eil-progressive-audio/SKILL.md": [
+        "progressive-audio"
+      ],
+      "skills/eil-release-sync/SKILL.md": [
+        "release-sync"
+      ],
+      "skills/eil-resource-budget/SKILL.md": [
+        "resource-budget"
+      ],
+      "skills/eil-scope-diff/SKILL.md": [
+        "scope-diff"
+      ],
+      "skills/eil-stream-feedback/SKILL.md": [
+        "stream-feedback"
+      ],
+      "skills/eil-turn-state/SKILL.md": [
+        "turn-state"
+      ],
+      "skills/eil-viewport/SKILL.md": [
+        "viewport"
+      ],
+      "skills/eil-visual-match/SKILL.md": [
+        "visual-match"
+      ],
+      "skills/eil-warm-cache/SKILL.md": [
+        "warm-cache"
+      ]
+    }
+  }
+}

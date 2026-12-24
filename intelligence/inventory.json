@@ -1,0 +1,532 @@
+{
+  "workspace": "BARROS Engineering Intervention Ledger",
+  "asOf": "1.1.0",
+  "operations": {
+    "visual-match": {
+      "role": "Geometry misses the reference",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not infer hidden geometry from one crop.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "silhouette",
+        "pose",
+        "rider alignment",
+        "prop contact",
+        "proportions",
+        "art mismatch"
+      ],
+      "evidence": {
+        "skills/eil-visual-match/SKILL.md": "51bb174d8a09077b149e301f48241abf385499278388797c313867f771a23f54",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "scope-diff": {
+      "role": "Work exceeds the authorized change",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not extend a task from a historical order alone.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "extra files",
+        "missed assets",
+        "scope creep",
+        "superseded instructions"
+      ],
+      "evidence": {
+        "skills/eil-scope-diff/SKILL.md": "416b8f4eaf804764e5ee6e323e0d51f6b5dfdec5984a151017540d23923fc834",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "viewport": {
+      "role": "Controls disappear during touch input",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "A desktop resize alone cannot establish installed phone acceptance.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "keyboard covers composer",
+        "phone clipping",
+        "safe area",
+        "thumb hides feedback",
+        "installed app"
+      ],
+      "evidence": {
+        "skills/eil-viewport/SKILL.md": "aa83815b4b1c5e76d2c6153d5868056361ebedb50874642bb12012a53fab1b71",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "behavior-proof": {
+      "role": "A status indicator overstates success",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not elevate a recorded demonstration to fresh device evidence.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "ready but idle",
+        "silent microphone",
+        "duplicate counts",
+        "demo mismatch",
+        "inference calls"
+      ],
+      "evidence": {
+        "skills/eil-behavior-proof/SKILL.md": "0bffbc8950246be71bec51950c5c925b266987e1b38ccd51c5d4be5474359298",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "release-sync": {
+      "role": "The public site serves an older build",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not replace a live build without release authority and rollback.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "stale deploy",
+        "wrong revision",
+        "broken link",
+        "old app icon",
+        "tag mismatch"
+      ],
+      "evidence": {
+        "skills/eil-release-sync/SKILL.md": "ae9a22f8677b2202875117c14d8bee554f90f251a7dd0eab2eee6554bcb042f6",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "preserve-approved": {
+      "role": "A local edit damages accepted work",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not freeze a region the operator explicitly reopened.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "heel changed",
+        "adjacent geometry distorted",
+        "approved asset replaced",
+        "rejected rider"
+      ],
+      "evidence": {
+        "skills/eil-preserve-approved/SKILL.md": "c34f7f931908ae1070f290b1710e4f2d1d8a128297f8eb54463c4b7dfdc0b4e5",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "adjacent-paths": {
+      "role": "A feature passes alone and fails in context",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Static captures cannot validate a transition.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "collision",
+        "occlusion",
+        "landing",
+        "replay stuck",
+        "wrong library",
+        "disconnected controls"
+      ],
+      "evidence": {
+        "skills/eil-adjacent-paths/SKILL.md": "05c14a2248bc30aaa8027220a86bea881ec4a46931167b20123b39344ef69083",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "resource-budget": {
+      "role": "Test setup exhausts memory or storage",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not delete originals or assume all large files are disposable.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "disk full",
+        "browser crashes",
+        "slow startup",
+        "temporary media",
+        "repeated downloads"
+      ],
+      "evidence": {
+        "skills/eil-resource-budget/SKILL.md": "9d399f38ff2fb1e4fc05d65d0e78cc29e2ef766a1ff57909142ddac12c50d6dc",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "clean-restore": {
+      "role": "A checkout depends on the author’s machine",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "A snapshot receipt cannot establish public repository visibility.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "missing assets",
+        "recovery bundle",
+        "private clone",
+        "selective restore",
+        "rehydrate"
+      ],
+      "evidence": {
+        "skills/eil-clean-restore/SKILL.md": "ed7d6f0db00175b4162df6442a8585c840aa7ccc9d75b0cd209e3a8243c8d163",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "incident-history": {
+      "role": "A recurring problem loses its history",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Private conversation text is unnecessary for operational receipts.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "same defect returns",
+        "no owner",
+        "service unavailable",
+        "incident forgotten"
+      ],
+      "evidence": {
+        "skills/eil-incident-history/SKILL.md": "ee643362c6935e97ea091715ff0d9acc0f857601781ade6ce0d96feb52f044a6",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "agent-parity": {
+      "role": "The interface can do something its agent cannot",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not use parity to expand access or enable writes in read-only mode.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "discussion mode cannot inspect files",
+        "missing agent tool",
+        "inaccessible operation"
+      ],
+      "evidence": {
+        "skills/eil-agent-parity/SKILL.md": "19b6b80ca2d35d711c04487a44adacfc7a8e38c1588a09a69ca26e682cfc39c8",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "knowledge-gaps": {
+      "role": "Missing evidence becomes a confident answer",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not substitute general model output for institutional approval.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "conflicting sources",
+        "unavailable records",
+        "stale catalog",
+        "invented equivalence",
+        "partial knowledge"
+      ],
+      "evidence": {
+        "skills/eil-knowledge-gaps/SKILL.md": "17004610c4ed5a110d86b9853d5c3c9612d1fdedb47e981385be639e05ed9f83",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "compute-authority": {
+      "role": "Generated text overrides a checkable result",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "An exact operation cannot resolve ambiguous inputs by itself.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "clock wrong",
+        "arithmetic error",
+        "model invents time",
+        "search summary",
+        "product facts"
+      ],
+      "evidence": {
+        "skills/eil-compute-authority/SKILL.md": "6d2795b4eaad365924b0d892bea4116dfa1e1fa331254b5c01bbc7b501579f51",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "turn-state": {
+      "role": "A follow-up loses the active objective",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Never import unrelated sessions or promote casual remarks to durable facts.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "topic change",
+        "short reply",
+        "forgotten correction",
+        "digression",
+        "chat resets",
+        "memory loss"
+      ],
+      "evidence": {
+        "skills/eil-turn-state/SKILL.md": "6a357ed5644de839de41059dcd9ae3f327efc92e20c975170cc7f7ede07960d8",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "warm-cache": {
+      "role": "Each browser test downloads the model again",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not call a warm run a cold qualification or reset shared storage.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "weights downloaded again",
+        "cache miss",
+        "new tab",
+        "warm reload",
+        "offline inference"
+      ],
+      "evidence": {
+        "skills/eil-warm-cache/SKILL.md": "ad2d75e848f0a55e79b465a3ccdceaa29b72d4287aca972171254a95827bdb21",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "inventory-first": {
+      "role": "A new tool duplicates an existing capability",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "A listed tool does not establish live entitlement.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "duplicate implementation",
+        "tool discovery",
+        "wrong approved version",
+        "acquire dependency"
+      ],
+      "evidence": {
+        "skills/eil-inventory-first/SKILL.md": "559a3b0774b22b049349d2268eea60d9b6cb2a5f068669c11e943dd63a853003",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "draft-review": {
+      "role": "An unsupported draft reaches the user",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not impose academic evidence requirements on ordinary greetings.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "contradictory answer",
+        "inaccurate self description",
+        "invalid proposal",
+        "model hallucination"
+      ],
+      "evidence": {
+        "skills/eil-draft-review/SKILL.md": "47a4fc99d70314990381652d9656776399a0e51f9f98963669a3e79d4ac2648d",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "progressive-audio": {
+      "role": "Long answers stay silent or disappear on replay",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not raise a fixed storage limit without a measured budget. A moving indicator cannot establish audibility.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "speech synthesis",
+        "long clip",
+        "late playback",
+        "cache eviction",
+        "silent audio",
+        "recording vanishes"
+      ],
+      "evidence": {
+        "skills/eil-progressive-audio/SKILL.md": "5bdecdf6b1512945bb20013c5e37f0f4d5dc1074984d4680e1f9d5271bd70945",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "fresh-gate": {
+      "role": "A green gate hides broken checks",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "A historical replay is valid as history only. Automated checks cannot grant human acceptance.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "tests green",
+        "stale receipt",
+        "false pass",
+        "aggregate exit code",
+        "failed job",
+        "old results"
+      ],
+      "evidence": {
+        "skills/eil-fresh-gate/SKILL.md": "f13c1ea77b735361335751ce6909aa82a2341c5b00959934c840ac031db15efe",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "offline-start": {
+      "role": "Provider startup blocks the application",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not claim local generation when only the guide is running.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "offline reload",
+        "provider unavailable",
+        "local model initialization",
+        "crash loop"
+      ],
+      "evidence": {
+        "skills/eil-offline-start/SKILL.md": "030e4503415b61ef8d1b9c85aceedc757c2cd4733cfe0fcc479d9010b80974bd",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "editorial-focus": {
+      "role": "Labels obscure the next action",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Preserve required disclosures and evidence attribution.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "confusing button",
+        "model names",
+        "status text",
+        "badges",
+        "technical jargon",
+        "unclear walkthrough"
+      ],
+      "evidence": {
+        "skills/eil-editorial-focus/SKILL.md": "84da596cc65b6e63c18f6ad97ed58b043651fa7fd69263c4a83c226b7113ce27",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "dependency-owner": {
+      "role": "A host silently diverges from its runtime",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not move application-specific data into a shared runtime for convenience.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "package boundary",
+        "vendored copy",
+        "consumer version drift",
+        "stale runtime",
+        "dependency mismatch"
+      ],
+      "evidence": {
+        "skills/eil-dependency-owner/SKILL.md": "8a2877de518958f5cd1ee4c380854ea0c3aaeab1744f37da54c5549438f239e1",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "input-chain": {
+      "role": "A visible control fails to trigger its action",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Do not treat automated playback as proof of human input.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "touch ignored",
+        "gesture blocked",
+        "missing grab",
+        "wrong target",
+        "input timing"
+      ],
+      "evidence": {
+        "skills/eil-input-chain/SKILL.md": "0178589985d51e5feb02f5a24faeb3982328da88e089f73dfdf541f3e04d9e17",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    },
+    "stream-feedback": {
+      "role": "Slow operations appear frozen",
+      "availability": "Local skill and diagnostic record",
+      "access": "See LICENSE. Inspect and evaluate locally.",
+      "observed": "proposed",
+      "limits": "Never present unvalidated partial facts or hidden reasoning as progress.",
+      "cost": "Local processing, no inference required",
+      "version": "1.0.0",
+      "operations": [
+        "blinking dots",
+        "waiting indicator",
+        "sudden text",
+        "no feedback",
+        "streaming reply"
+      ],
+      "evidence": {
+        "skills/eil-stream-feedback/SKILL.md": "9a83443cbe814bdec2b648fede1bdabfc935bf0688cdf03be766a6485f53e937",
+        "intelligence/manifest.json": "e22fd812ae68e823cc31f96eecb49f4c864b4ee2966dfb162624821958ab501d",
+        "data/records.json": "28cdb8e9e3dba04da2b4ff4eb062527d2cfed5b02e034eb27feab99391178ebc",
+        "data/catalog.json": "1c22ab8064d0880a1b6fd0f2274b68fb9f5f14f88b7e9b2666f10ed84dbdb5ea"
+      }
+    }
+  }
+}

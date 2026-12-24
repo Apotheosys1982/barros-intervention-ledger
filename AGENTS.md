@@ -7,3 +7,7 @@ John P. Barros III owns strategic direction and acceptance. Separate attributed 
 - Keep each new data capability available through structured records and local tools as well as human navigation. Maintain direct links, export, schema checks, filters, accessible controls and small-screen navigation.
 - Run npm test, npm run build and the browser checks in docs/RECOVERY.md. Inspect actual renders. Record engine and viewport. Reserve physical acceptance for the operator.
 - Keep version, release links, changelog, docs, BLACKBOX, tag and deploy aligned. Title release notes “What’s new in BARROS Engineering Intervention Ledger [version]”. Explain major changes, controls and technical notes. Verify the public links and production manifest after an authorized release. Never publish a dirty build.
+
+## Operational discovery · BARROS-EIL-002
+
+Begin with [CONTRACT.md](CONTRACT.md). Run `node tools/eil.mjs search "observed deficiency"` from this checkout. Read the matching skill, source entries and limitations before executing within the caller’s authority. No external service required.

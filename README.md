@@ -41,3 +41,7 @@ Open [local preview](http://127.0.0.1:4876/). Use ⌘K or Ctrl+K to search, or o
 The [manifest](https://barros-intervention-ledger.netlify.app/version.json) publishes the deployed revision and SHA-256 digests. Only curated public records are distributed. Original communications and internal logs remain private.
 
 [License](LICENSE) · [Third-party notices](public/THIRD_PARTY.txt) · [ShieldCN badge sources](docs/badges/sources.txt)
+
+## Operational intelligence
+
+Start with [the agent contract](CONTRACT.md). Run `node tools/eil.mjs search "observed problem"` then `node tools/eil.mjs show ID` from the checkout. Follow the skill path and the originating intervention records. [Machine-readable registry](intelligence/manifest.json)
