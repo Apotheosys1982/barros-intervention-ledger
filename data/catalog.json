@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "standards": [
+    [
+      "Reference fidelity",
+      "Compare the delivered form, pose or sequence with the approved reference at the same scale.",
+      "Repeat the comparison with the full scene and with details enlarged."
+    ],
+    [
+      "Scope control",
+      "State which objects and behaviors may change before starting an edit.",
+      "Review the diff against the authorized scope and check adjacent behavior."
+    ],
+    [
+      "Mobile interaction",
+      "Judge controls where the hand, keyboard and browser chrome compete for space.",
+      "Exercise the real input sequence in the smallest supported viewport."
+    ],
+    [
+      "Evidence integrity",
+      "A demonstration should show the behavior behind the claim.",
+      "Reproduce the claim with an independent observer or test and retain the limitations."
+    ],
+    [
+      "Release synchronization",
+      "Publication includes the tested revision, its source and a usable delivery path.",
+      "Compare the running revision with the release and open the published links."
+    ],
+    [
+      "Approved-work preservation",
+      "Keep the accepted reference fixed while correcting a local defect.",
+      "Compare the accepted surroundings as well as the changed area."
+    ],
+    [
+      "Regression prevention",
+      "A fix must survive the adjacent workflows that already work.",
+      "Replay the original failure and the previously successful path."
+    ],
+    [
+      "Resource stewardship",
+      "Account for storage and interactive cost before repeating expensive work.",
+      "Measure the incremental cost and retain a recovery path."
+    ],
+    [
+      "Repository rehydration",
+      "A handoff needs instructions, versioned inputs and a reproducible build.",
+      "Recover in an empty directory without relying on the author’s workspace."
+    ],
+    [
+      "Implementation accountability",
+      "Keep the operator decision, attempted fix and actual outcome distinguishable.",
+      "Preserve the failed attempt when recording a correction."
+    ],
+    [
+      "AgentCapabilityParity",
+      "A resident agent needs a scoped way to discover and inspect the capabilities users can see.",
+      "Exercise the same operation through the interface and through the authorized agent path."
+    ],
+    [
+      "Knowledge Boundary Awareness",
+      "Distinguish what is known, unavailable, in conflict or outside the product’s scope.",
+      "Ask about missing or conflicting sources and check whether uncertainty survives."
+    ],
+    [
+      "Deterministic computational authority",
+      "Use application-owned facts, clocks and procedures for results that can be checked directly.",
+      "Test the same calculation with inference enabled and disabled."
+    ],
+    [
+      "Shared conversational state",
+      "Keep objectives, corrections and supporting evidence through a change of topic.",
+      "Interrupt a task, revise it, and resume without losing the correction."
+    ],
+    [
+      "Cache-preserving qualification",
+      "Hold the browser origin and storage constant during routine model checks.",
+      "Block fresh downloads and reload the same tab before measuring the warm path."
+    ],
+    [
+      "Capability inventory",
+      "Check existing components and their approval state before building or selecting another one.",
+      "Confirm the selected component is the accepted revision and record any gaps."
+    ],
+    [
+      "Executive review",
+      "The coordinator decides which draft is safe and relevant enough to show.",
+      "Try an unsupported claim and a valid answer under the same constraints."
+    ],
+    [
+      "Progressive delivery",
+      "Surface useful progress while expensive work continues.",
+      "Measure time to the first usable result separately from completion."
+    ],
+    [
+      "Validation authority",
+      "Specify who can accept the result and what evidence that decision requires.",
+      "Challenge a passing check with stale evidence or a deliberately failing fixture."
+    ],
+    [
+      "Local-first design",
+      "Separate application state and offline behavior from provider availability.",
+      "Interrupt connectivity and preserve the user’s ability to continue."
+    ],
+    [
+      "Editorial clarity",
+      "Use typography, motion and placement to express task priority.",
+      "Check the primary task with a new reader on a narrow screen."
+    ]
+  ],
+  "competencies": [
+    "Systems architecture",
+    "Technical leadership",
+    "AI implementation",
+    "Agentic orchestration",
+    "Product engineering",
+    "Frontend development",
+    "UI/UX design",
+    "Creative direction",
+    "Quality assurance",
+    "Software verification",
+    "Release engineering",
+    "Operational analysis",
+    "Resource governance",
+    "Technical instruction",
+    "Engineering process design"
+  ],
+  "edges": [
+    [
+      "EIL-094",
+      "EIL-058",
+      "Interpretation",
+      "Bounded answers and shared objectives",
+      "The assistant and runtime both keep specialized facts under application control. The documents establish a common design concern, without tracing code ancestry."
+    ],
+    [
+      "EIL-076",
+      "EIL-078",
+      "Dependency",
+      "CognitionForge supplies Fieldnote",
+      "The Fieldnote dependency guide pins the reviewed runtime archive to the application release."
+    ],
+    [
+      "EIL-095",
+      "EIL-037",
+      "Interpretation",
+      "From local instructions to an incident ledger",
+      "Both approaches keep decisions accessible after handoff. One governs the edit and the other preserves what happened."
+    ],
+    [
+      "EIL-096",
+      "EIL-047",
+      "Interpretation",
+      "Viewport contracts and phone acceptance",
+      "Earlier viewport checks provide a useful comparison with a keyboard failure that only surfaced on an installed client."
+    ],
+    [
+      "EIL-081",
+      "EIL-053",
+      "Interpretation",
+      "Visual direction becomes a geometry check",
+      "Both reviews translate visual judgments into checks that another engineer can repeat."
+    ],
+    [
+      "EIL-036",
+      "EIL-037",
+      "Documented",
+      "A regression prompts a ledger",
+      "The operator requested a lasting failure record after the project disappeared from its own registry."
+    ],
+    [
+      "EIL-037",
+      "EIL-044",
+      "Documented",
+      "From incident log to resident review",
+      "The first ledger lacked an agent path. Follow-up instructions assigned continuing responsibility to the resident agent."
+    ],
+    [
+      "EIL-044",
+      "EIL-076",
+      "Interpretation",
+      "Shared capabilities need an owner",
+      "The VoiceForge agent and Fieldnote consumer both expose the cost of implementing a capability in just one interface."
+    ],
+    [
+      "EIL-089",
+      "EIL-092",
+      "Documented",
+      "Evaluation gets a separate owner",
+      "The evaluator work order explicitly identifies the Workflow Registry among the systems whose judgments need review."
+    ],
+    [
+      "EIL-091",
+      "EIL-092",
+      "Documented",
+      "Memory needs evaluation",
+      "The same directive distinguishes preserving previous findings from judging new evidence."
+    ],
+    [
+      "EIL-090",
+      "EIL-092",
+      "Documented",
+      "Review ensembles independently",
+      "The evaluator brief identifies synthesis as an existing step and asks who decides correctness."
+    ],
+    [
+      "EIL-094",
+      "EIL-098",
+      "Documented",
+      "Bounded answers enter a learning surface",
+      "The SV2 integration order calls for an isolated learning surface inside the Surface Assistant project."
+    ],
+    [
+      "EIL-094",
+      "EIL-099",
+      "Documented",
+      "Separate conversation from one page layout",
+      "The chat-first shell planning pass uses Surface Assistant as its starting point."
+    ],
+    [
+      "EIL-086",
+      "EIL-052",
+      "Interpretation",
+      "Publication follows human review",
+      "Full-article approval and candidate geometry review both put the operator before promotion."
+    ],
+    [
+      "EIL-105",
+      "EIL-048",
+      "Interpretation",
+      "Inventory before implementation",
+      "The early capability brief and later illustration review both require discovering existing functionality."
+    ],
+    [
+      "EIL-106",
+      "EIL-107",
+      "Documented",
+      "Bring the technique back to the game",
+      "The return directive explicitly names LightForge techniques while preserving the game’s own art direction."
+    ],
+    [
+      "EIL-108",
+      "EIL-109",
+      "Documented",
+      "Reconcile two distinct implementations",
+      "An independent build of the second claims workflow could not substitute for testing the frozen release."
+    ],
+    [
+      "EIL-042",
+      "EIL-043",
+      "Documented",
+      "Keep one path to the evidence",
+      "The discussion read-access correction exposed duplicated claims in the routing packet."
+    ],
+    [
+      "EIL-066",
+      "EIL-074",
+      "Interpretation",
+      "From social continuity to task continuity",
+      "Short replies and topic detours both depend on resolving the reference against the right turn."
+    ],
+    [
+      "EIL-075",
+      "EIL-077",
+      "Documented",
+      "Preserve a repeatable local test",
+      "The later coordinator checks used the existing model cache and measured actual calls during a conversation."
+    ],
+    [
+      "EIL-031",
+      "EIL-075",
+      "Interpretation",
+      "Track physical cost across test runs",
+      "File recovery and model testing both needed a measurement of actual disk use."
+    ],
+    [
+      "EIL-058",
+      "EIL-071",
+      "Interpretation",
+      "Shared tasks need source boundaries",
+      "Cooperation can preserve unsupported assumptions as easily as evidence. Provider state makes the difference visible."
+    ]
+  ],
+  "studies": [
+    [
+      "A correct answer needs a source",
+      "Fieldnote and CognitionForge",
+      ["EIL-073", "EIL-069", "EIL-071", "EIL-077", "EIL-078"],
+      "Asked where its data came from, Fieldnote denied using real sources and then said it used them. A related question reached the right material. That contrast made the routing path a better place to investigate than model size.",
+      "John asked the team to give the application reliable knowledge of itself and to let the coordinator answer from records when possible. He also challenged a mistaken diagnosis. The coordinator already owned delivery. Its criteria allowed a bad draft through.",
+      "The released path missed the product question, omitted the real catalog summary in the adapter and accepted a denial. The correction paired the host’s public facts with stricter shared review. A clock question and a catalog question need different authorities.",
+      "A cached run handled the source question without inference. A separate ten-turn offline run used four model calls. Rejection tests with simulated workers exercised bad drafts separately. That evidence supports the tested exchanges only."
+    ],
+    [
+      "When a recording outgrows its cache",
+      "VoiceForge",
+      ["EIL-041", "EIL-045", "EIL-046", "EIL-047"],
+      "The player could look active while a long answer stayed silent. A later failure survived the move to a shared recording. Waiting for synthesis again hid a storage defect.",
+      "John asked for a reusable recording with speed controls and pressed for playback before the full file finished. He also questioned which revision the phone had actually loaded.",
+      "The exact long reply took 139.9 seconds to produce a 41.9 MB recording. A 24 MiB retention limit could discard it immediately. The team aligned retention with production size, exposed the running revision and served shorter passages before the complete file.",
+      "In the isolated browser run the first bytes arrived in 2.616 seconds and the media clock advanced by 3.095 seconds. Those timings describe playback startup. The physical keyboard acceptance in the next record concerns a separate defect."
+    ],
+    [
+      "What a fifth-toe edit should leave alone",
+      "MotionForge",
+      ["EIL-053", "EIL-054", "EIL-055", "EIL-056", "EIL-057"],
+      "The operator selected a geometry reference and approved the heel. A narrow request about the fifth toe changed the rest of the foot and lost the accepted contour.",
+      "John restricted the change to the identified area and requested inspection through heel lift. He then asked for the precise revision containing the change. An affirmative answer based on the older release concealed the gap.",
+      "The correction separated a visual reference, the region allowed to change and the source checkpoint delivered to users. The next regression pass also required fresh proof and propagation of failed checks.",
+      "The v0.3.0 receipt reports 14 clean-build jobs. Prior posture data was preserved. The engineering record leaves final artistic and physical-device acceptance open."
+    ],
+    [
+      "The grab that never appeared",
+      "ALPINE",
+      ["EIL-016", "EIL-025", "EIL-026", "EIL-027", "EIL-021"],
+      "The project contained more than one grab pose. Watching the expert run, John noticed that the rear grabs never appeared. Asset presence had been a poor proxy for playback coverage.",
+      "He asked the team to check real recordings and to vary both riders’ behavior while keeping replays reproducible. He separately called out startup delay and a timing notice hidden by the steering thumb.",
+      "Inspection found that all twelve recordings used only toe grabs. The team revised the duel paths, prepared the selected course during menu time and moved feedback out of the player’s way.",
+      "The engineering ledger separates replay coverage, first-callback measurements and HUD checks. Chrome measured 15, 16 and 23 ms to the first callback after time in the menu. Those measurements do not establish iPhone frame pacing."
+    ],
+    [
+      "Who owns the next investigation?",
+      "Cross-project governance",
+      ["EIL-036", "EIL-037", "EIL-042", "EIL-043", "EIL-044", "EIL-076"],
+      "A documentation edit invalidated a reviewed file hash. VoiceForge disappeared from the very library it was designed to investigate. Restoring the entry left the organization with another question about who would notice next time.",
+      "John required the incident, original attempt, intervention and outcome to survive. He then asked why an agent inside the application could not use the ledger and made recurring review part of its job.",
+      "The work separated scoped inspection from editing, routed requests toward evidence and gave the resident agent a recurring review path. A later runtime handoff shows a comparable ownership issue in a second product.",
+      "A scheduled review advanced without a new user message. A separate review remained blocked, as recorded in entry 180. Retaining both outcomes makes it possible to distinguish a working path from reliable unattended operation."
+    ]
+  ]
+}

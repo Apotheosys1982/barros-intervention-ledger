@@ -1,0 +1,116 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BARROS intervention v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "reasoning",
+    "at",
+    "type",
+    "project",
+    "title",
+    "category",
+    "issue",
+    "decision",
+    "result",
+    "standard",
+    "competencies",
+    "status",
+    "outcome",
+    "source",
+    "checkpoint",
+    "url"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EIL-[0-9]{3,}$"
+    },
+    "reasoning": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}(:[0-9]{2})?-0[78]:00)?$"
+    },
+    "type": {
+      "enum": ["Historical", "Direct", "Review", "Repeat", "Decision"]
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "issue": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "decision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "result": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "standard": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "status": {
+      "enum": ["Documented", "Corroborated", "Verified", "Accepted"]
+    },
+    "outcome": {
+      "enum": [
+        "Recorded",
+        "Partial",
+        "Direction only",
+        "Tested",
+        "Operator accepted"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 900
+    },
+    "checkpoint": {
+      "type": ["string", "null"],
+      "maxLength": 70
+    },
+    "url": {
+      "type": ["string", "null"],
+      "pattern": "^https://github[.]com/Apotheosys1982/[-a-zA-Z0-9_/.]+$"
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 900
+    }
+  }
+}

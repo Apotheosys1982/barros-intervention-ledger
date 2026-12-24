@@ -1,0 +1,9 @@
+# Maintaining BARROS-EIL-001
+
+John P. Barros III owns strategic direction and acceptance. Separate attributed decisions, implementation work, tests and human acceptance. Cite the intervention or source behind each change. Record failures and corrections in LEDGER.md.
+
+- Read docs/SOURCES.md and docs/DATA.md. Keep source projects read-only. Only curated technical summaries enter this repository. Never stage transcripts, secrets, identity records, private infrastructure, correspondence, employment or legal material. Review the full staged diff including binaries and generated artifacts.
+- Preserve stable identifiers and the original 78 identities. Verify dates independently. Leave unavailable details unknown. Require a specific recorded check for Verified and explicit operator confirmation for Accepted.
+- Keep each new data capability available through structured records and local tools as well as human navigation. Maintain direct links, export, schema checks, filters, accessible controls and small-screen navigation.
+- Run npm test, npm run build and the browser checks in docs/RECOVERY.md. Inspect actual renders. Record engine and viewport. Reserve physical acceptance for the operator.
+- Keep version, release links, changelog, docs, BLACKBOX, tag and deploy aligned. Title release notes “What’s new in BARROS Engineering Intervention Ledger [version]”. Explain major changes, controls and technical notes. Verify the public links and production manifest after an authorized release. Never publish a dirty build.

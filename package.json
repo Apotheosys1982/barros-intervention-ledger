@@ -1,0 +1,32 @@
+{
+  "name": "barros-intervention-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "validate": "node scripts/validate.mjs",
+    "build": "npm run validate && vite build && node scripts/finish.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview",
+    "browser": "node scripts/browser.mjs",
+    "import": "node scripts/validate.mjs import",
+    "export": "node scripts/validate.mjs export"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/playfair-display": "5.3.1",
+    "@fontsource-variable/source-serif-4": "5.3.2",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "ajv": "8.20.0",
+    "playwright-core": "1.65.2",
+    "prettier": "3.10.3",
+    "vite": "8.4.6"
+  }
+}
