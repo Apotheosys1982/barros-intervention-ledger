@@ -23,5 +23,9 @@
   "dependency-owner": "consumer resolves stale dependency",
   "input-chain": "touch gesture ignored during rotation",
   "stream-feedback": "waiting dots freeze while streaming",
-  "functional-integrity": "simulated OCR fixture passes standalone capability missing"
+  "functional-integrity": "simulated OCR fixture passes standalone capability missing",
+  "product-coverage": "the report missed ClaimsForge on a shared URL and only tested the host",
+  "workspace-isolation": "the disabled link still opens a stale workspace bookmark in the public sandbox",
+  "independent-reconciliation": "matching fields but wrong price on the contract from same source comparison",
+  "shared-authority": "a shared active selection and global revision cause unrelated reviews to collide"
 }

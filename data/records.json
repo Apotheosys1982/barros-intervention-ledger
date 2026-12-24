@@ -2442,17 +2442,17 @@
     "issue": "Synthetic discrepancies exercised reconciliation while the original intake path supplied the transcription.",
     "decision": "John required a user-supplied scan to pass through actual recognition in the standalone application and public sandbox.",
     "reasoning": "A fixed candidate can exercise a comparison even if the recognizer never runs.",
-    "result": "The Gateway pilot demonstrated browser OCR. Standalone qualification required its own independent challenge.",
+    "result": "ClaimsForge 0.5.0 read a random order and quantity from an image-only PDF. A blank page required review. A static replacement failed. These cases establish participation, with broader accuracy still unmeasured.",
     "standard": "Functional integrity",
     "competencies": [
       "Software verification",
       "Product engineering"
     ],
-    "status": "Documented",
-    "outcome": "Recorded",
-    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot LEDGER.md",
-    "checkpoint": "f36800d",
-    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/LEDGER.md"
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "source": "December 24 review · Gateway pilot f36800d and rc.2 BLACKBOX · Standalone",
+    "checkpoint": "83a49ee",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md"
   },
   {
     "id": "EIL-112",
@@ -2464,17 +2464,17 @@
     "issue": "Recognition, reconciliation and intake were implemented in the access product.",
     "decision": "John required document reading to be reusable and order decisions to belong to ClaimsForge.",
     "reasoning": "An access service must be removable without removing the application workflow.",
-    "result": "The pilot architecture identifies the original file locations. The follow-up requires package parity and isolated execution.",
+    "result": "Gateway rc.2 checked the installed reader against ClaimsForge package bytes and rejected both an ownership change and a copied reader. Standalone scanning ran independently. Lex adoption came later.",
     "standard": "Functional integrity",
     "competencies": [
       "Systems architecture",
       "Technical leadership"
     ],
-    "status": "Documented",
-    "outcome": "Recorded",
-    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot ARCHITECTURE.md",
-    "checkpoint": "f36800d",
-    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/ARCHITECTURE.md"
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "source": "December 24 review · Gateway pilot f36800d and rc.2 BLACKBOX · Ownership",
+    "checkpoint": "83a49ee",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md"
   },
   {
     "id": "EIL-113",
@@ -2486,17 +2486,17 @@
     "issue": "One active review and a ledger revision coupled work on unrelated orders.",
     "decision": "John required independent selections while keeping one organizational transaction history.",
     "reasoning": "A successful race on a single record cannot prove unrelated reviews survive concurrent edits.",
-    "result": "The pilot contract documented interference. Separate different-record and same-record trials are required.",
+    "result": "Two editors worked on separate EDI records. One same-record edit committed in a race. Intake checks separately covered conflicting edits, attribution, replay and reconnection. These were synthetic transactions.",
     "standard": "Functional integrity",
     "competencies": [
       "Operational analysis",
       "Quality assurance"
     ],
-    "status": "Documented",
-    "outcome": "Recorded",
-    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot CONTRACT.md",
-    "checkpoint": "f36800d",
-    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/CONTRACT.md"
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "source": "December 24 review · Gateway pilot f36800d and rc.2 BLACKBOX · Shared records",
+    "checkpoint": "83a49ee",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md"
   },
   {
     "id": "EIL-114",
@@ -2508,16 +2508,369 @@
     "issue": "Passing component tests left ownership and full workflow coverage unresolved.",
     "decision": "John required a machine-checkable link between each requirement, owner, implementation and independent test.",
     "reasoning": "A component pass can conceal a failed customer workflow. The acceptance process itself needs negative controls.",
-    "result": "The intervention established the acceptance requirement. Physical and production approvals remain separate.",
+    "result": "The Ledger 1.2.0 checker ran in the rc.2 qualification. Wrong-owner and static-reader substitutions failed. A reviewer still has to establish that every required workflow is present.",
     "standard": "Functional integrity",
     "competencies": [
       "Engineering process design",
       "Release engineering"
     ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "source": "December 24 review · Gateway pilot f36800d and rc.2 BLACKBOX · Governance",
+    "checkpoint": "83a49ee",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md"
+  },
+  {
+    "id": "EIL-115",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Separate proof of recovery from repository availability",
+    "category": "Delivery",
+    "issue": "A local restore receipt left an evaluator unable to tell whether the source could be fetched from GitHub.",
+    "decision": "John challenged the apparent contradiction and asked for the original work and its revision history to be identified.",
+    "reasoning": "A local snapshot can survive a restore test without having any remote. Repository identity, visibility and recoverability each require evidence.",
+    "result": "The earlier recovery record and the later private repository are separate evidence. The former cannot establish when a remote first existed or who could access it.",
+    "standard": "Repository rehydration",
+    "competencies": [
+      "Release engineering",
+      "Software verification"
+    ],
+    "status": "Corroborated",
+    "outcome": "Partial",
+    "source": "December 24 clarification · EI-REC-001 ClaimsForge release receipt and subsequent repository metadata review",
+    "checkpoint": "abd2fd3",
+    "url": "https://github.com/Apotheosys1982/barros-spatial/blob/main/08_EngineeringKnowledge/EI-REC-001/claimsforge-release.json"
+  },
+  {
+    "id": "EIL-116",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Give the phone a reachable private route",
+    "category": "Delivery",
+    "issue": "A workstation-only launch address could open on the host while the phone had no route to that service.",
+    "decision": "John pointed to VoiceForge’s private mobile access pattern and asked to reuse it.",
+    "reasoning": "A reachable, authenticated route and a running process are separate conditions. Public hosting would change the exposure boundary.",
+    "result": "The pilot checked a private listener alongside the existing route and rejected direct unqualified access. A physical phone trial remains separate.",
+    "standard": "Mobile interaction",
+    "competencies": [
+      "Systems architecture",
+      "Product engineering"
+    ],
+    "status": "Corroborated",
+    "outcome": "Partial",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-117",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Extract delivery from the application",
+    "category": "Architecture",
+    "issue": "A separate mobile bridge for each product would couple the next installation to VoiceForge.",
+    "decision": "John directed that multiple products share one independently installable delivery service.",
+    "reasoning": "Removing one application should leave the others reachable and their business logic intact.",
+    "result": "ClaimsForge ran without VoiceForge installed in the test environment. A separately provisioned VoiceForge bridge stopped and restarted independently. Project lookup was exercised. Full audio and conversation parity remained open.",
+    "standard": "Capability inventory",
+    "competencies": [
+      "Systems architecture",
+      "Technical leadership"
+    ],
+    "status": "Corroborated",
+    "outcome": "Partial",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-118",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Keep one order ledger across employees",
+    "category": "Architecture",
+    "issue": "One ledger and one active selection had been described together as a single-operator limitation.",
+    "decision": "John kept the ledger authoritative for everyone and assigned navigation, drafts and pending choices to individual sessions.",
+    "reasoning": "Making a ledger per employee would replace selection interference with conflicting order histories.",
+    "result": "The pilot exercised independent selections and a reader who refreshed after reconnection. Record-specific EDI conflicts needed the additional correction in EIL-113.",
+    "standard": "Deterministic computational authority",
+    "competencies": [
+      "Systems architecture",
+      "Operational analysis"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-119",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Give the backend final authority over writes",
+    "category": "Architecture",
+    "issue": "An access design explained who could connect without specifying who could establish a fact or commit a change.",
+    "decision": "John separated presentation, local coordination, delivery and authoritative transactions. He required deterministic access with inference disabled.",
+    "reasoning": "A local explanation can be useful while its evidence is stale or its proposed operation unauthorized.",
+    "result": "A coordinator fixture used evidence with zero neural calls. Stale revisions and an invalid proposal were denied. Host investigation remained a read-only fixture.",
+    "standard": "Validation authority",
+    "competencies": [
+      "Systems architecture",
+      "Agentic orchestration"
+    ],
+    "status": "Corroborated",
+    "outcome": "Partial",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-120",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Publish a trial without exposing the operational service",
+    "category": "Delivery",
+    "issue": "Private application delivery and a public evaluation link were being treated as mutually exclusive hosting choices.",
+    "decision": "John reserved private connectivity for operational work and Netlify for a disconnected browser sandbox.",
+    "reasoning": "The public build can perform local computation without reaching organizational records.",
+    "result": "The pilot observed same-origin reads, no test marker in the checked storage areas and loss of the trial order on reload. Private checks ran separately.",
+    "standard": "Local-first design",
+    "competencies": [
+      "Systems architecture",
+      "Release engineering"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-121",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Start the trial with the visitor’s own document",
+    "category": "Experience",
+    "issue": "The seeded order supplied the error and the answer. Proposed manual and structured imports still required someone else to transcribe the source.",
+    "decision": "John required visitors to bring previously unseen test records and follow their own results through review.",
+    "reasoning": "The evaluator controls the input. A broken reader must be able to fail the demonstration.",
+    "result": "A newly rendered image supplied an unfamiliar order number and quantity 57. The live pilot recovered both. A malformed PDF failed without adding an order.",
+    "standard": "Functional integrity",
+    "competencies": [
+      "Product engineering",
+      "UI/UX design"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-122",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Read past the first page of a scan",
+    "category": "Verification",
+    "issue": "A rendered PDF or a recognized first field could pass while subsequent image-only pages went unread.",
+    "decision": "John required whole-document recognition in the browser, including scanned pages.",
+    "reasoning": "Test the last page against an independent value and distinguish transcription from a deliberately altered proposal.",
+    "result": "A two-page raster PDF yielded the order on page one and 72618 on page two. The tester changed 24 to 240 after recognition. The hold tested reconciliation, not an OCR error.",
+    "standard": "Evidence integrity",
+    "competencies": [
+      "Quality assurance",
+      "Software verification"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
+    "checkpoint": "f36800d",
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-123",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Explain the sandbox before document selection",
+    "category": "Experience",
+    "issue": "A sample-data label did not tell visitors how their own files would be handled or which actions had real consequences.",
+    "decision": "John required an upfront distinction between the trial and the private application, including what can actually be tested.",
+    "reasoning": "Visitors must be able to choose suitable redacted material before selecting a file.",
+    "result": "The public intake describes local processing and temporary records, recommends redacted tests and separates order review from a real ERP submission.",
+    "standard": "Editorial clarity",
+    "competencies": [
+      "UI/UX design",
+      "Product engineering"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.4/ui/main.jsx",
+    "checkpoint": "58fcf9d",
+    "source": "December 24 operator disclosure directive · live ClaimsForge intake copy, Gateway rc.4 public entry"
+  },
+  {
+    "id": "EIL-124",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Challenge matching fields with an independent price",
+    "category": "Verification",
+    "issue": "Source and proposal could agree because both came from the same transcription. Agreement alone said nothing about the customer’s contract.",
+    "decision": "John required independent customer, product, price and existing-order checks with explicit limits on external consequences.",
+    "reasoning": "An incorrect source can be copied perfectly. Organizational verification needs a separately maintained reference.",
+    "result": "A synthetic registry blocked a one-cent contract mismatch despite matching input and proposal. The check did not establish supplier identity or connect to a live ERP.",
+    "standard": "Evidence integrity",
+    "competencies": [
+      "Operational analysis",
+      "Software verification"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md",
+    "checkpoint": "83a49ee",
+    "source": "December 24 · sanitized operator review and Gateway rc.2 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-125",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Separate the failure account from the release receipt",
+    "category": "Engineering governance",
+    "issue": "A summary of passing components left the operator reconstructing which promises had been missed and which checks were still pending.",
+    "decision": "John requested a copyable dispute report followed by the standard engineering receipt.",
+    "reasoning": "The failure account preserves the original request and wrong assumption. The release receipt binds measured results and remaining limits to a candidate.",
+    "result": "The private review and public pilot receipt were inspected separately. Only technical findings are included here. No claim of operator acceptance follows.",
+    "standard": "Implementation accountability",
+    "competencies": [
+      "Technical leadership",
+      "Engineering process design"
+    ],
     "status": "Documented",
     "outcome": "Recorded",
-    "source": "Dec 24 operator intervention · sanitized decision and Gateway pilot BLACKBOX.md",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md",
     "checkpoint": "f36800d",
-    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.1/BLACKBOX.md"
+    "source": "December 24 · sanitized operator review and Gateway rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-126",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Keep navigation separate from data transfer",
+    "category": "Architecture",
+    "issue": "Moving from a public trial to a private workspace was being treated as a data migration problem.",
+    "decision": "John specified a configurable navigation-only handoff with new authentication and a fresh document upload.",
+    "reasoning": "Sandbox state, credentials and trial records have no authority in a private session.",
+    "result": "An intercepted rc.2 destination received a root request without sandbox state, opener or referrer. Private access was checked independently. EIL-129 later suspended this handoff.",
+    "standard": "Local-first design",
+    "competencies": [
+      "Systems architecture",
+      "Software verification"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md",
+    "checkpoint": "83a49ee",
+    "source": "December 24 · sanitized operator review and Gateway rc.2 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-127",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Require an individual access key before passkey use",
+    "category": "Operations",
+    "issue": "The original sign-in path reached a passkey without the additional individual prerequisite the operator wanted.",
+    "decision": "John required an access key before the passkey step, while retaining the passkey and application permissions.",
+    "reasoning": "Challenge ordering, credential binding and withdrawal must each be demonstrated independently.",
+    "result": "Virtual-credential tests denied missing, incorrect and retired keys and exercised rotation, reauthentication and withdrawal. These checks confer no independent-factor certification or physical-device acceptance.",
+    "standard": "Validation authority",
+    "competencies": [
+      "Systems architecture",
+      "Quality assurance"
+    ],
+    "status": "Corroborated",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md",
+    "checkpoint": "83a49ee",
+    "source": "December 24 · sanitized operator review and Gateway rc.2 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-128",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Lex 4i",
+    "title": "Reuse the reader without inheriting purchase orders",
+    "category": "Architecture",
+    "issue": "Three products needed recognition. Another local scanner would make fixes and qualification diverge.",
+    "decision": "John directed Lex 4i to consume the ClaimsForge document reader and retain its own evidence and drafting operations.",
+    "reasoning": "A package can be shared while the accuracy and consequences of a new workflow need independent proof.",
+    "result": "The Lex candidate identifies the shared reader and exercised an unseen two-page scan and a native PDF. That coverage does not qualify every legal workflow.",
+    "standard": "Capability inventory",
+    "competencies": [
+      "Systems architecture",
+      "Product engineering"
+    ],
+    "status": "Corroborated",
+    "outcome": "Partial",
+    "url": "https://github.com/Apotheosys1982/lex-4i/blob/v0.2.0-rc.1/BLACKBOX.md",
+    "checkpoint": "c1eeda7",
+    "source": "December 24 · sanitized operator review and Lex 4i 0.2.0-rc.1 · BLACKBOX.md"
+  },
+  {
+    "id": "EIL-129",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "Remote Gateway",
+    "title": "Suspend private access across public workspaces",
+    "category": "Delivery",
+    "issue": "The earlier navigation contract left a route available after the operator changed the public trial policy.",
+    "decision": "John required the access control to remain visible, gray and unusable on each public surface until further notice.",
+    "reasoning": "Changing the appearance alone can leave keyboard, pointer or old bookmark paths active.",
+    "result": "The Ledger browser check found disabled controls on Gateway, ClaimsForge and Lex 4i. It exercised stale bookmarks and checked for destinations, focus and navigation at two widths. Private service access was outside this check.",
+    "standard": "Public workspace suspension",
+    "competencies": [
+      "Frontend development",
+      "Quality assurance"
+    ],
+    "status": "Verified",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.4/ui/WorkspaceLink.jsx",
+    "checkpoint": "58fcf9d",
+    "source": "December 24 · sanitized operator review and Gateway rc.4 · ui/WorkspaceLink.jsx"
+  },
+  {
+    "id": "EIL-130",
+    "at": "2026-12-24",
+    "type": "Decision",
+    "project": "ClaimsForge",
+    "title": "Identify ClaimsForge inside the Gateway deployment",
+    "category": "Verification",
+    "issue": "The release account named the delivery site and missed ClaimsForge, whose document sandbox opens without changing the URL.",
+    "decision": "John identified the missing product and required the earlier corrections to be registered alongside this one.",
+    "reasoning": "A successful overview check leaves the embedded product unvisited. Inventory the product, host and interaction separately.",
+    "result": "The Ledger probe entered Open sandbox, confirmed ClaimsForge, Document sandbox and the file input, then tested the disabled control. A host-only receipt fails coverage even at the same URL.",
+    "standard": "Product coverage",
+    "competencies": [
+      "Release engineering",
+      "Engineering process design",
+      "Software verification"
+    ],
+    "status": "Verified",
+    "outcome": "Tested",
+    "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.4/ui/main.jsx",
+    "checkpoint": "58fcf9d",
+    "source": "December 24 · sanitized operator review and Gateway rc.4 · ui/main.jsx"
   }
 ]

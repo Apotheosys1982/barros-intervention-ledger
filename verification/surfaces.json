@@ -1,0 +1,122 @@
+{
+  "at": "2026-12-24T23:46:37.867Z",
+  "engine": "Chrome 159.0.8154.113",
+  "scope": "a3e32a209e7addd4c146d4750a18276026d1cbe23b6cb963e10745c712fb441d",
+  "runner": "5ce2824a1c9a3caf02bf213070950ec231811b80303cfc0034c3d80564c65155",
+  "results": [
+    {
+      "id": "gateway-overview",
+      "product": "Remote Gateway",
+      "site": "barros-remote-gateway",
+      "enter": null,
+      "landmark": "Overview",
+      "identity": "Open sandbox",
+      "width": 390,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": null
+      }
+    },
+    {
+      "id": "gateway-overview",
+      "product": "Remote Gateway",
+      "site": "barros-remote-gateway",
+      "enter": null,
+      "landmark": "Overview",
+      "identity": "Open sandbox",
+      "width": 1440,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": null
+      }
+    },
+    {
+      "id": "claims-intake",
+      "product": "ClaimsForge",
+      "site": "barros-remote-gateway",
+      "enter": "Open sandbox",
+      "landmark": "Document sandbox",
+      "identity": "ClaimsForge",
+      "width": 390,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": true
+      }
+    },
+    {
+      "id": "claims-intake",
+      "product": "ClaimsForge",
+      "site": "barros-remote-gateway",
+      "enter": "Open sandbox",
+      "landmark": "Document sandbox",
+      "identity": "ClaimsForge",
+      "width": 1440,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": true
+      }
+    },
+    {
+      "id": "lex-overview",
+      "product": "Lex 4i",
+      "site": "barros-lex-4i",
+      "enter": null,
+      "landmark": "Matter overview",
+      "identity": "Lex 4i",
+      "width": 390,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": null
+      }
+    },
+    {
+      "id": "lex-overview",
+      "product": "Lex 4i",
+      "site": "barros-lex-4i",
+      "enter": null,
+      "landmark": "Matter overview",
+      "identity": "Lex 4i",
+      "width": 1440,
+      "checks": {
+        "visible": true,
+        "disabled": true,
+        "gray": true,
+        "noDestination": true,
+        "fragmentCleared": true,
+        "inert": true,
+        "noExternalRequests": true,
+        "upload": null
+      }
+    }
+  ]
+}

@@ -1,3 +1,11 @@
+# December 24, 2026 · Product coverage · v1.3.0
+
+- The operator caught a missing ClaimsForge attribution. The release account followed a deployment name. Entering the embedded workspace does not change the URL. Added product-specific scope, a real entry action and tests for missing and relabeled observations.
+- A second pass against the review found eight decision areas. Four existing records described only part of the history and stopped at pilot evidence. Preserved the original checkpoint, revised EIL-111–114 and registered EIL-115–130, including subsequent decisions. Distinct prior Fieldnote entries remain unchanged.
+- During this edition, the first inventory linked Lex directly to a Gateway record. The product consistency assertion failed. Separated the shared directive from product evidence and reran all six observations. This was an implementation correction found during testing.
+- The larger skill index changed lower search rankings. The first suite gave 85/86. Kept the frozen agent results intact and added an edition-specific ranking snapshot. Replay compares all current rankings, the original top results and scores, all fixture outcomes and historical evidence. The corrected suite passed 86/86.
+- Record details previously described every ClaimsForge link as a rebuild receipt and later decisions as retrospective items. The UI now distinguishes operator decisions and uses the rebuild label only for recovery sources. The six distinct source files for the 20 reviewed entries returned HTTP 200.
+
 # BARROS-GATEWAY-002 · December 24, 2026
 
 John required executable enforcement after the pilot's component checks left a standalone gap. Registered EIL-111–114 from the private review as sanitized decisions, each anchored to a public pilot artifact. The first 110 records remain structurally identical. The reader and order workflow now have separate owner checks. Added [acceptance criteria](docs/ACCEPTANCE.md) and a constant-result regression. A fresh agent trial has not been performed. The existing trial is preserved.

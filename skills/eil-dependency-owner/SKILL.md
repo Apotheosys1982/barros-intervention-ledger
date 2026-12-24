@@ -25,7 +25,7 @@ A fix must survive the adjacent workflows that already work.
 
 ## Validate
 
-Install from a clean artifact, run both suites and inspect the version at the final delivery point.
+Install from a clean artifact, run both suites and inspect the version at the final delivery point. Exercise a downstream consumer without importing the source application’s business rules.
 Replay the original failure and the previously successful path.
 
 - Owner suite passed
@@ -34,11 +34,14 @@ Replay the original failure and the previously successful path.
 
 ## Evidence and receipt
 
-Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.1.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-058](https://barros-intervention-ledger.netlify.app/#record/EIL-058) · Documented
 - [EIL-076](https://barros-intervention-ledger.netlify.app/#record/EIL-076) · Verified
 - [EIL-077](https://barros-intervention-ledger.netlify.app/#record/EIL-077) · Verified
 - [EIL-078](https://barros-intervention-ledger.netlify.app/#record/EIL-078) · Verified
+- [EIL-117](https://barros-intervention-ledger.netlify.app/#record/EIL-117) · Corroborated
+- [EIL-119](https://barros-intervention-ledger.netlify.app/#record/EIL-119) · Corroborated
+- [EIL-128](https://barros-intervention-ledger.netlify.app/#record/EIL-128) · Corroborated
 
 Return the affected revision, symptom, matching IDs, applicability and exclusions, authorized diff, fresh results including failures, limitations and rollback. A recorded precedent does not authorize operations.

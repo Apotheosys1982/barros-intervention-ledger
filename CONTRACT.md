@@ -12,3 +12,7 @@ Use Node 22. From the repository root run `node tools/eil.mjs search "describe t
 Optional `node tools/eil.mjs check ID findings.json` evaluates an object keyed by exact check labels. Each positive assertion requires boolean true. Missing or failed checks return nonzero. This evaluates declared findings only. It cannot substitute for independent execution.
 
 The [functional integrity contract](docs/ACCEPTANCE.md) adds executable candidate checks to checklist discovery.
+
+## Product coverage
+
+For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](docs/WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.

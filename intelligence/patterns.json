@@ -350,7 +350,7 @@
   {
     "id": "clean-restore",
     "name": "A checkout depends on the author’s machine",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-024",
       "EIL-030",
@@ -358,7 +358,8 @@
       "EIL-088",
       "EIL-101",
       "EIL-108",
-      "EIL-109"
+      "EIL-109",
+      "EIL-115"
     ],
     "policies": [
       "Repository rehydration"
@@ -376,7 +377,7 @@
     "evidence": "Source revision, dependency lock, asset manifest and allowed access level",
     "diagnose": "Start in an empty directory using the intended reader permissions. Identify off-repository inputs, sizes and hashes.",
     "correct": "Supply a pinned bootstrap, separately recoverable assets and a minimal path. Keep private dependencies outside publication.",
-    "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope.",
+    "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope. Record remote visibility separately from local restoration.",
     "checks": [
       "Clean checkout works",
       "Artifact set checked"
@@ -386,17 +387,22 @@
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Record remote visibility separately from local restoration."
       }
     ]
   },
   {
     "id": "incident-history",
     "name": "A recurring problem loses its history",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-037",
       "EIL-038",
-      "EIL-044"
+      "EIL-044",
+      "EIL-125"
     ],
     "policies": [
       "Implementation accountability"
@@ -413,7 +419,7 @@
     "evidence": "Incident ID, authorized owner and last observed failure",
     "diagnose": "Find the first failed attempt and last known good run. Distinguish an unresolved dependency from completed repair.",
     "correct": "Append observations, attempted changes, blockers and next owner. Set a bounded follow-up check if authorized.",
-    "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable.",
+    "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable. Separate the failure account from the release receipt and label untested operations.",
     "checks": [
       "Failure retained",
       "Follow-up traceable"
@@ -423,6 +429,10 @@
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Separate the failure account from the release receipt and label untested operations."
       }
     ]
   },
@@ -866,12 +876,15 @@
   {
     "id": "dependency-owner",
     "name": "A host silently diverges from its runtime",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-058",
       "EIL-076",
       "EIL-077",
-      "EIL-078"
+      "EIL-078",
+      "EIL-117",
+      "EIL-119",
+      "EIL-128"
     ],
     "policies": [
       "Regression prevention"
@@ -889,7 +902,7 @@
     "evidence": "Import graph, lock file, package artifact and installed runtime identity",
     "diagnose": "Trace the executable path to its source and compare the public package to the version actually resolved by the consumer.",
     "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision.",
-    "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point.",
+    "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point. Exercise a downstream consumer without importing the source application’s business rules.",
     "checks": [
       "Owner suite passed",
       "Resolved dependency matches",
@@ -900,19 +913,26 @@
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Exercise a downstream consumer without importing the source application’s business rules."
       }
     ]
   },
   {
     "id": "input-chain",
     "name": "A visible control fails to trigger its action",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-005",
       "EIL-013",
       "EIL-021",
       "EIL-025",
-      "EIL-026"
+      "EIL-026",
+      "EIL-121",
+      "EIL-122",
+      "EIL-123"
     ],
     "policies": [
       "Mobile interaction"
@@ -930,7 +950,7 @@
     "evidence": "Touch coordinates, target, event ordering and visible response",
     "diagnose": "Follow touch from hit testing to state change. Vary rotation, timing and overlapping controls one at a time.",
     "correct": "Separate action eligibility from unrelated animation phases and keep acknowledgement visible outside the contact zone.",
-    "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path.",
+    "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path. Inspect disclosures before selection and verify an independent marker on the last page of a scan.",
     "checks": [
       "Gesture registered",
       "Visible result observed"
@@ -940,6 +960,10 @@
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Inspect disclosures before selection and verify an independent marker on the last page of a scan."
       }
     ]
   },
@@ -1021,6 +1045,180 @@
       {
         "version": "1.0.0",
         "change": "Derived from the December 24 functional integrity review."
+      }
+    ]
+  },
+  {
+    "id": "product-coverage",
+    "name": "Audit products sharing a deployment",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-115",
+      "EIL-117",
+      "EIL-125",
+      "EIL-129",
+      "EIL-130"
+    ],
+    "policies": [
+      "Product coverage",
+      "Release synchronization",
+      "Capability inventory"
+    ],
+    "symptoms": [
+      "missed ClaimsForge",
+      "shared URL",
+      "nested product omitted",
+      "host-only receipt",
+      "same deployment",
+      "wrong app name"
+    ],
+    "cause": "A release report is keyed by site name. An in-page product switch keeps the URL unchanged.",
+    "applies": "A release or policy spans products embedded in another application, including a feature shared by multiple public demos.",
+    "avoid": "Do not infer a standalone public deployment from a product name. Never follow an unknown private destination.",
+    "evidence": "Reviewed product inventory, public host mapping, entry actions, unique landmarks, tested viewports, observed receipt and open paths.",
+    "diagnose": "Reconcile user-facing names with repository metadata, deployment targets and application switches. Compare data/surfaces.json with the task before testing. Follow Open sandbox to the ClaimsForge file input.",
+    "correct": "Assign stable IDs to product paths. Require independent receipts per path even when two hosts resolve to the same URL. Run npm run check:surfaces against the approved public inventory.",
+    "verify": "Run npm test. Remove a nested row and try a relabeled overview. Both must fail. Verify the live result for every target. State exactly which paths remain outside the reviewed inventory.",
+    "checks": [
+      "Nested app reached",
+      "Distinct landmark visible",
+      "Incomplete host-only evidence rejected",
+      "Fresh receipt bound to reviewed scope"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from the December 24 delivery and review corrections."
+      }
+    ]
+  },
+  {
+    "id": "workspace-isolation",
+    "name": "Separate trial access from private operation",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-116",
+      "EIL-120",
+      "EIL-123",
+      "EIL-126",
+      "EIL-127",
+      "EIL-129"
+    ],
+    "policies": [
+      "Public workspace suspension",
+      "Local-first design",
+      "Validation authority"
+    ],
+    "symptoms": [
+      "public sandbox private workspace",
+      "disabled link still clickable",
+      "stale workspace bookmark",
+      "access key before passkey",
+      "sandbox transfer"
+    ],
+    "cause": "Trial navigation was treated as a production data channel or a superseded handoff remained active.",
+    "applies": "A demo offers local work and references a separately authorized environment.",
+    "avoid": "Never use a real enrollment link or private record as public test data. A disabled control does not test private authentication.",
+    "evidence": "Current operator directive, public build, synthetic stale link, request observations and separate isolated access results.",
+    "diagnose": "Read the most recent directive first. Inspect disclosure before file choice. Separate public submission, navigation and private authentication in the test plan.",
+    "correct": "Under suspension remove activation, destinations and stored link inputs. Preserve the trial. Any future authorized navigation must start a new, independently authenticated session with fresh uploads.",
+    "verify": "Check visible gray disabled state with keyboard, pointer and touch. Assert no outgoing handoff or retained fragment. Separately test key rejection, passkey sequence and access revocation in an authorized private fixture.",
+    "checks": [
+      "Trial still reachable",
+      "Stale link discarded",
+      "No cross-environment transfer",
+      "Authentication claims separately qualified"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from the December 24 delivery and review corrections."
+      }
+    ]
+  },
+  {
+    "id": "independent-reconciliation",
+    "name": "Verify against an independent registry",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-111",
+      "EIL-121",
+      "EIL-122",
+      "EIL-124"
+    ],
+    "policies": [
+      "Evidence integrity",
+      "Functional integrity"
+    ],
+    "symptoms": [
+      "same source comparison",
+      "one-cent contract mismatch",
+      "matching fields wrong price",
+      "self-confirming order"
+    ],
+    "cause": "Transcription and proposal share a source. A perfect match can reproduce an incorrect price.",
+    "applies": "A review claims to establish business correctness after extraction.",
+    "avoid": "A training registry cannot authenticate a supplier or prove a production submission. Leave missing references unresolved.",
+    "evidence": "Unseen input, separately authored registry, extracted fields, candidate, reviewed values and actual decision receipt.",
+    "diagnose": "Trace both comparison values upstream. Separate OCR confidence, visual confirmation, independent lookup and authorization.",
+    "correct": "Bind checks to a versioned reference independent of the input. Require human review for ambiguity and separate approval for consequential action.",
+    "verify": "Change the reference price by one cent while both submitted values agree. Require a hold. Test an unknown record and a valid correction. Preserve the distinct cause of each hold.",
+    "checks": [
+      "Agreement alone insufficient",
+      "Unknown reference held",
+      "Independent mismatch detected",
+      "Correction separately approved"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from the December 24 delivery and review corrections."
+      }
+    ]
+  },
+  {
+    "id": "shared-authority",
+    "name": "Separate employee selections from shared transactions",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-113",
+      "EIL-117",
+      "EIL-118",
+      "EIL-119",
+      "EIL-127"
+    ],
+    "policies": [
+      "Validation authority",
+      "Deterministic computational authority"
+    ],
+    "symptoms": [
+      "global revision",
+      "unrelated reviews collide",
+      "shared active selection",
+      "employee ledger copies",
+      "stale record write"
+    ],
+    "cause": "Session navigation and authoritative business state use the same mutable scope.",
+    "applies": "Multiple authorized editors share records while independent selections, drafts or permissions must persist.",
+    "avoid": "Use synthetic actors and isolated state. Do not infer every workflow from a single race test.",
+    "evidence": "Record identities, actor permissions, selection state, revisions, operation identities and durable receipts.",
+    "diagnose": "Trace two editors on different records, then on one record. Identify where authorization, conflict checks and attribution occur.",
+    "correct": "Keep selections personal. Commit at the authoritative backend against a record revision and deduplicate operation IDs. Recheck permissions on access.",
+    "verify": "Exercise original and new workflows. Verify unrelated edits succeed, competing writes have one winner, replay is idempotent, unauthorized changes fail and reconnect returns the committed revision.",
+    "checks": [
+      "Independent selections",
+      "Single winning write",
+      "Replay and attribution verified",
+      "Permission withdrawal exercised"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from the December 24 delivery and review corrections."
       }
     ]
   }

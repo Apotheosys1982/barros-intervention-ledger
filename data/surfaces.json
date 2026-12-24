@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "policy": "Public workspace access suspended until operator reinstatement",
+  "widths": [
+    390,
+    1440
+  ],
+  "surfaces": [
+    {
+      "id": "gateway-overview",
+      "product": "Remote Gateway",
+      "site": "barros-remote-gateway",
+      "landmark": "Overview",
+      "identity": "Open sandbox",
+      "enter": null,
+      "record": "EIL-129"
+    },
+    {
+      "id": "claims-intake",
+      "product": "ClaimsForge",
+      "site": "barros-remote-gateway",
+      "landmark": "Document sandbox",
+      "identity": "ClaimsForge",
+      "enter": "Open sandbox",
+      "record": "EIL-130"
+    },
+    {
+      "id": "lex-overview",
+      "product": "Lex 4i",
+      "site": "barros-lex-4i",
+      "landmark": "Matter overview",
+      "identity": "Lex 4i",
+      "enter": null,
+      "record": "EIL-128"
+    }
+  ],
+  "directive": "EIL-129"
+}

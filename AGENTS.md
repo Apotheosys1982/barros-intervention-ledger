@@ -15,3 +15,7 @@ Begin with [CONTRACT.md](CONTRACT.md). Run `node tools/eil.mjs search "observed 
 Read docs/OPERATIONS.md before changes. The patterns and existing standards drive all derivative files. Run npm run registry, npm test, npm run replay and both browser checks before release. Keep the frozen trial intact. A saved replay is not a fresh agent experiment. Do not promote a proposed skill based on search success. Preserve operator ownership and the original license.
 
 Apply [functional integrity](docs/ACCEPTANCE.md) before claiming a workflow. Keep the reviewer policy independent from candidate disclosures.
+
+## Product coverage
+
+For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](docs/WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.

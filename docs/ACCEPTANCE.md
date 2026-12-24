@@ -9,3 +9,7 @@ Import qualify from tools/acceptance.mjs. Supply trusted rules with unique id, o
 Reviewers must independently verify that the policy covers the operator's request, the selected tests use independent inputs, the actual source is built and the receipts describe the intended environment. Protect the rules and runner separately during review. No claim of resistance to a maintainer who can rewrite both. Production and human acceptance require separate decisions.
 
 [Regression fixtures](../tests/acceptance.test.mjs) check protocol failure modes. The Gateway release exercises a real browser, a substituted reader and the actual application owner packages. This adds no inference or application dependency to the Ledger. The skill remains proposed until a separate independent agent trial.
+
+## Product coverage
+
+For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.

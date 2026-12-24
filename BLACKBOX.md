@@ -1,3 +1,18 @@
+# BLACKBOX · v1.3.0 · December 24, 2026
+
+[Release artifacts](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.0) · [Local browser results](verification/browser-130.json) · [Public observations](verification/surfaces.json)
+
+| Scope | Result |
+|---|---|
+| Preservation | 130 records, 32 workstreams, 245 competency mappings, 38 lineage edges, six studies. Original 78 preserved. Four existing decisions updated and 16 added. |
+| Local checks | Node 22.22.3, 86/86. Product checks include a minimum inventory and 12 rejection cases covering omission, wrong identity, missing intake, stale proof and interaction failures. |
+| Agent interface | 29 discovery checks and 24 policies. Original three winners and scores retained. [Expanded rankings](verification/rankings-130.json). Replayed frozen fixtures, no new agent trial. |
+| Public controls | Chrome, 390 and 1440 px. Remote Gateway overview, ClaimsForge via Open sandbox and Lex 4i matter overview. Six distinct observations. Native disabled state, gray text, stale fragment removal, no observed handoff, focus, external request or activation. |
+| Ledger UI | Chrome and WebKit passed five widths each, including the sixth study, product-to-record link and procedure. Widths are simulated. |
+| Limits | The new probes exercised navigation controls only. OCR, price validation, access credentials and concurrent orders rely on earlier cited tests. No fresh production authentication, security audit or physical device acceptance. New skills remain proposed. |
+
+Independent recovery and deployed-byte checks are recorded in the release assets after the source commit.
+
 # BLACKBOX · v1.2.0 · December 24, 2026
 
 69/69 checks passed including the constant-response, wrong-owner, missing-proof and dependency-drift fixtures. Search for simulated OCR returns functional-integrity first. Registry generation verified 114 origins, 25 skills and 22 policies. Baseline digest preserved. Prior trial replay passed against frozen inputs. Chrome and WebKit exercised 320, 390, 768, 1024 and 1536 pixel layouts. See [browser receipt](verification/browser-120.json) and [release assets](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.2.0) for deployment verification. No physical device or new agent trial claimed.

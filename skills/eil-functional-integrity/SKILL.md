@@ -39,9 +39,9 @@ Test independent input and reject simulated substitutes and misplaced ownership.
 
 Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
-- [EIL-111](https://barros-intervention-ledger.netlify.app/#record/EIL-111) · Documented
-- [EIL-112](https://barros-intervention-ledger.netlify.app/#record/EIL-112) · Documented
-- [EIL-113](https://barros-intervention-ledger.netlify.app/#record/EIL-113) · Documented
-- [EIL-114](https://barros-intervention-ledger.netlify.app/#record/EIL-114) · Documented
+- [EIL-111](https://barros-intervention-ledger.netlify.app/#record/EIL-111) · Corroborated
+- [EIL-112](https://barros-intervention-ledger.netlify.app/#record/EIL-112) · Corroborated
+- [EIL-113](https://barros-intervention-ledger.netlify.app/#record/EIL-113) · Corroborated
+- [EIL-114](https://barros-intervention-ledger.netlify.app/#record/EIL-114) · Corroborated
 
 Return the affected revision, symptom, matching IDs, applicability and exclusions, authorized diff, fresh results including failures, limitations and rollback. A recorded precedent does not authorize operations.

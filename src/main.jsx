@@ -38,6 +38,8 @@ import {
   Feather,
   ClipboardCheck,
 } from "lucide-react";
+import inventory from "../data/surfaces.json";
+import proof from "../verification/surfaces.json";
 import rows from "../data/records.json";
 import catalog from "../data/catalog.json";
 import { unique, filterRows, related } from "./queries.js";
@@ -590,7 +592,9 @@ function Record({ r }) {
           <small>
             {r.type === "Historical"
               ? "Dated work order or operator message"
-              : "December 17–24 retrospective"}{" "}
+              : r.type === "Decision"
+                ? "Operator decision and engineering review"
+                : "December 17–24 retrospective"}{" "}
             ·{" "}
             {r.id === "EIL-066"
               ? "Quoted exchange from the screen. Remaining text paraphrased."
@@ -601,7 +605,7 @@ function Record({ r }) {
           {r.checkpoint && <p>Checkpoint · {r.checkpoint}</p>}
           {r.url && (
             <a href={r.url} target="_blank" rel="noreferrer">
-              {r.project === "ClaimsForge"
+              {r.url.includes("/EI-REC-001/")
                 ? "Rebuild receipt"
                 : "Project context"}{" "}
               <ExternalLink />
@@ -611,6 +615,18 @@ function Record({ r }) {
             Evidence guide <ExternalLink />
           </a>
           <hr />
+          {studies.map(([title, , ids], i) =>
+            ids.includes(r.id) ? (
+              <a key={title} href={"#study/" + (i + 1)}>
+                Case study · {title} <ArrowRight />
+              </a>
+            ) : null,
+          )}
+          {inventory.surfaces.some((s) => s.record === r.id) && (
+            <a href="/coverage.json" download>
+              Browser receipt <Download />
+            </a>
+          )}
           <h3>Related procedures</h3>
           {r.historicalOnly && <p>{r.historicalOnly}</p>}
           {manifest.items
@@ -836,6 +852,51 @@ function Lineage() {
     </>
   );
 }
+function Coverage() {
+  const date = new Date(proof.at).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "America/Los_Angeles",
+  });
+  return (
+    <section className="coverage" aria-label="Public workspace checks">
+      <small>Deployment review · {date}</small>
+      <h2>
+        {inventory.surfaces.length} workspaces on{" "}
+        {new Set(inventory.surfaces.map((s) => s.site)).size} sites
+      </h2>
+      <p>
+        Private access is suspended. Each public entry was checked separately in
+        Chrome at {inventory.widths.join(" and ")} px. Select a product to read
+        the decision.
+      </p>
+      {inventory.surfaces.map((s) => (
+        <a className="surface" key={s.id} href={"#record/" + s.record}>
+          <span>
+            <strong>{s.product}</strong>
+            <small>{s.site}.netlify.app</small>
+          </span>
+          <span>
+            {s.enter && <>{s.enter} → </>}
+            {s.landmark}
+          </span>
+          <span>
+            Disabled <ArrowUpRight />
+          </span>
+        </a>
+      ))}
+      <div>
+        <a href="#procedure/product-coverage">
+          Testing procedure <ArrowRight />
+        </a>
+        <a href="/coverage.json" download>
+          Browser receipt <Download />
+        </a>
+      </div>
+    </section>
+  );
+}
 function StudyList() {
   return (
     <div className="studies">
@@ -878,6 +939,7 @@ function Study({ index }) {
           </section>
         ))}
       </article>
+      {ids.includes(inventory.directive) && <Coverage />}
       <Section title="Supporting records" />
       <List list={ids.map((n) => byId[n])} />
     </>

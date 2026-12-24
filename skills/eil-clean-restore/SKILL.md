@@ -25,7 +25,7 @@ A handoff needs instructions, versioned inputs and a reproducible build.
 
 ## Validate
 
-Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope.
+Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope. Record remote visibility separately from local restoration.
 Recover in an empty directory without relying on the author’s workspace.
 
 - Clean checkout works
@@ -33,7 +33,7 @@ Recover in an empty directory without relying on the author’s workspace.
 
 ## Evidence and receipt
 
-Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.1.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-024](https://barros-intervention-ledger.netlify.app/#record/EIL-024) · Documented
 - [EIL-030](https://barros-intervention-ledger.netlify.app/#record/EIL-030) · Documented
@@ -42,5 +42,6 @@ Version 1.0.0 · proposed. Check each precedent against the current revision. Pr
 - [EIL-101](https://barros-intervention-ledger.netlify.app/#record/EIL-101) · Corroborated
 - [EIL-108](https://barros-intervention-ledger.netlify.app/#record/EIL-108) · Verified
 - [EIL-109](https://barros-intervention-ledger.netlify.app/#record/EIL-109) · Verified
+- [EIL-115](https://barros-intervention-ledger.netlify.app/#record/EIL-115) · Corroborated
 
 Return the affected revision, symptom, matching IDs, applicability and exclusions, authorized diff, fresh results including failures, limitations and rollback. A recorded precedent does not authorize operations.

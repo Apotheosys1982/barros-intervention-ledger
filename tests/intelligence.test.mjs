@@ -64,7 +64,22 @@ test("replay frozen trials and compare both arms", () => {
   const x = JSON.parse(
     execFileSync(process.execPath, ["regressions/replay.mjs"]),
   );
-  assert.deepEqual(x, read("verification/experiment.json"));
+  const frozen = read("verification/experiment.json");
+  const rankings = read("verification/rankings-130.json");
+  assert.deepEqual(
+    x.cases.map((c) => c.ranking),
+    rankings,
+  );
+  // Compare the original execution evidence verbatim. The expanded catalog
+  // has a new ranking tail but must preserve each winning ID and score.
+  assert.deepEqual(
+    x.cases.map((c) => c.ranking[0]),
+    frozen.cases.map((c) => c.ranking[0]),
+  );
+  assert.deepEqual(x, {
+    ...frozen,
+    cases: frozen.cases.map((c, i) => ({ ...c, ranking: rankings[i] })),
+  });
 });
 test("new records require classification and source, prior revisions are preserved", () => {
   const r = {

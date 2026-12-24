@@ -110,6 +110,16 @@
       "Functional integrity",
       "Require the named capability to participate in its owner's workflow.",
       "Test independent input and reject simulated substitutes and misplaced ownership."
+    ],
+    [
+      "Product coverage",
+      "Identify each product, delivery site and entry path. Require a distinctive in-product observation for each public claim.",
+      "Omit the nested product, reuse the host result or remove one viewport. Each incomplete receipt must fail."
+    ],
+    [
+      "Public workspace suspension",
+      "Keep public handoffs visibly disabled until the operator changes the instruction. Remove destinations and discard legacy activation data.",
+      "Try a stale bookmark, keyboard activation and pointer or touch at every registered entry. Check for unintended navigation and requests."
     ]
   ],
   "competencies": [
@@ -304,6 +314,97 @@
       "Documented",
       "Challenge the right scope",
       "Test unrelated and competing edits separately."
+    ],
+    [
+      "EIL-108",
+      "EIL-115",
+      "Documented",
+      "Restoration and publication",
+      "A verified local artifact left remote availability to be established separately."
+    ],
+    [
+      "EIL-116",
+      "EIL-117",
+      "Documented",
+      "From phone access to shared delivery",
+      "The VoiceForge access pattern informed an independently operated Gateway."
+    ],
+    [
+      "EIL-117",
+      "EIL-119",
+      "Documented",
+      "Delivery and authority",
+      "The backend amendment assigned transaction validation to each application."
+    ],
+    [
+      "EIL-118",
+      "EIL-113",
+      "Documented",
+      "One ledger, independent reviews",
+      "The record-level correction applies the shared authority decision to EDI and document intake."
+    ],
+    [
+      "EIL-120",
+      "EIL-121",
+      "Documented",
+      "Isolation with usable input",
+      "The disconnected demo expanded from seeded orders to independent files."
+    ],
+    [
+      "EIL-121",
+      "EIL-111",
+      "Documented",
+      "Start with an original",
+      "The document requirement exposed the inherited simulated transcription."
+    ],
+    [
+      "EIL-111",
+      "EIL-122",
+      "Documented",
+      "Prove page coverage",
+      "A scanned second page challenged partial PDF handling."
+    ],
+    [
+      "EIL-122",
+      "EIL-124",
+      "Interpretation",
+      "Recognition versus verification",
+      "An independent reference can contradict perfectly transcribed text."
+    ],
+    [
+      "EIL-112",
+      "EIL-128",
+      "Dependency",
+      "One reader across applications",
+      "Lex 4i adopted the ClaimsForge reader while retaining evidence operations."
+    ],
+    [
+      "EIL-125",
+      "EIL-114",
+      "Interpretation",
+      "From reporting to enforcement",
+      "Reviewing missing work motivates checks at the workflow boundary."
+    ],
+    [
+      "EIL-126",
+      "EIL-129",
+      "Documented",
+      "A superseding instruction",
+      "Suspension overrides the earlier navigation-only handoff until reinstatement."
+    ],
+    [
+      "EIL-129",
+      "EIL-130",
+      "Documented",
+      "One host, two tested paths",
+      "The operator identified the embedded ClaimsForge experience missing from the account."
+    ],
+    [
+      "EIL-114",
+      "EIL-130",
+      "Interpretation",
+      "Scope the evidence before execution",
+      "A test can only reject omissions if the intended product list exists independently."
     ]
   ],
   "studies": [
@@ -381,6 +482,36 @@
       "John required the incident, original attempt, intervention and outcome to survive. He then asked why an agent inside the application could not use the ledger and made recurring review part of its job.",
       "The work separated scoped inspection from editing, routed requests toward evidence and gave the resident agent a recurring review path. A later runtime handoff shows a comparable ownership issue in a second product.",
       "A scheduled review advanced without a new user message. A separate review remained blocked, as recorded in entry 180. Retaining both outcomes makes it possible to distinguish a working path from reliable unattended operation."
+    ],
+    [
+      "The app behind the same URL",
+      "ClaimsForge & Remote Gateway",
+      [
+        "EIL-130",
+        "EIL-129",
+        "EIL-126",
+        "EIL-120",
+        "EIL-121",
+        "EIL-123",
+        "EIL-111",
+        "EIL-122",
+        "EIL-124",
+        "EIL-112",
+        "EIL-128",
+        "EIL-118",
+        "EIL-113",
+        "EIL-119",
+        "EIL-127",
+        "EIL-117",
+        "EIL-116",
+        "EIL-115",
+        "EIL-114",
+        "EIL-125"
+      ],
+      "A visitor opens the Remote Gateway overview and chooses Open sandbox. The address stays the same. Now the visitor is reviewing a purchase order in ClaimsForge. A report that counted websites missed the second product. The earliest order trial had a similar blind spot. It could flag 100 units against 10 without reading a single pixel.",
+      "John asked for a trial that begins with a visitor’s own document. He kept one shared operational ledger, gave each employee a separate selection and required an independent price check. Later he suspended every public route to a private workspace, including the one inside ClaimsForge.",
+      "ClaimsForge took ownership of recognition and order review. Gateway controls access. The Ledger now records the entry action and distinctive evidence for each product. Its browser check opens the document sandbox and locates its file input before testing the private control.",
+      "The pilot read a second-page marker. In a separate test, matching order fields still failed a one-cent contract check. Those tests come from the release records. The new live check covers access controls only. It does not repeat recognition, ERP integration or private authentication."
     ]
   ]
 }

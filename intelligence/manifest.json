@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.2.0",
+  "version": "1.3.0",
   "records": "data/records.json",
   "policies": [
     {
@@ -135,6 +135,18 @@
       "name": "Functional integrity",
       "rule": "Require the named capability to participate in its owner's workflow.",
       "regression": "Test independent input and reject simulated substitutes and misplaced ownership."
+    },
+    {
+      "id": "product-coverage",
+      "name": "Product coverage",
+      "rule": "Identify each product, delivery site and entry path. Require a distinctive in-product observation for each public claim.",
+      "regression": "Omit the nested product, reuse the host result or remove one viewport. Each incomplete receipt must fail."
+    },
+    {
+      "id": "public-workspace-suspension",
+      "name": "Public workspace suspension",
+      "rule": "Keep public handoffs visibly disabled until the operator changes the instruction. Remove destinations and discard legacy activation data.",
+      "regression": "Try a stale bookmark, keyboard activation and pointer or touch at every registered entry. Check for unintended navigation and requests."
     }
   ],
   "items": [
@@ -674,7 +686,7 @@
     {
       "id": "clean-restore",
       "name": "A checkout depends on the author’s machine",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "origins": [
         "EIL-024",
         "EIL-030",
@@ -682,7 +694,8 @@
         "EIL-088",
         "EIL-101",
         "EIL-108",
-        "EIL-109"
+        "EIL-109",
+        "EIL-115"
       ],
       "policies": [
         "Repository rehydration"
@@ -700,7 +713,7 @@
       "evidence": "Source revision, dependency lock, asset manifest and allowed access level",
       "diagnose": "Start in an empty directory using the intended reader permissions. Identify off-repository inputs, sizes and hashes.",
       "correct": "Supply a pinned bootstrap, separately recoverable assets and a minimal path. Keep private dependencies outside publication.",
-      "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope.",
+      "verify": "Recover from a second source and run the documented entry point. Report missing inputs and full versus selective scope. Record remote visibility separately from local restoration.",
       "checks": [
         "Clean checkout works",
         "Artifact set checked"
@@ -710,6 +723,10 @@
         {
           "version": "1.0.0",
           "change": "Extracted from the cited interventions."
+        },
+        {
+          "version": "1.1.0",
+          "change": "Record remote visibility separately from local restoration."
         }
       ],
       "projects": [
@@ -726,7 +743,8 @@
         "EIL-088": "Documented",
         "EIL-101": "Corroborated",
         "EIL-108": "Verified",
-        "EIL-109": "Verified"
+        "EIL-109": "Verified",
+        "EIL-115": "Corroborated"
       },
       "policyIds": [
         "repository-rehydration"
@@ -737,11 +755,12 @@
     {
       "id": "incident-history",
       "name": "A recurring problem loses its history",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "origins": [
         "EIL-037",
         "EIL-038",
-        "EIL-044"
+        "EIL-044",
+        "EIL-125"
       ],
       "policies": [
         "Implementation accountability"
@@ -758,7 +777,7 @@
       "evidence": "Incident ID, authorized owner and last observed failure",
       "diagnose": "Find the first failed attempt and last known good run. Distinguish an unresolved dependency from completed repair.",
       "correct": "Append observations, attempted changes, blockers and next owner. Set a bounded follow-up check if authorized.",
-      "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable.",
+      "verify": "Reopen the incident in a fresh session and verify that both failed and successful evidence remain discoverable. Separate the failure account from the release receipt and label untested operations.",
       "checks": [
         "Failure retained",
         "Follow-up traceable"
@@ -768,15 +787,21 @@
         {
           "version": "1.0.0",
           "change": "Extracted from the cited interventions."
+        },
+        {
+          "version": "1.1.0",
+          "change": "Separate the failure account from the release receipt and label untested operations."
         }
       ],
       "projects": [
+        "Remote Gateway",
         "VoiceForge"
       ],
       "evidenceStatus": {
         "EIL-037": "Corroborated",
         "EIL-038": "Corroborated",
-        "EIL-044": "Corroborated"
+        "EIL-044": "Corroborated",
+        "EIL-125": "Documented"
       },
       "policyIds": [
         "implementation-accountability"
@@ -1407,12 +1432,15 @@
     {
       "id": "dependency-owner",
       "name": "A host silently diverges from its runtime",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "origins": [
         "EIL-058",
         "EIL-076",
         "EIL-077",
-        "EIL-078"
+        "EIL-078",
+        "EIL-117",
+        "EIL-119",
+        "EIL-128"
       ],
       "policies": [
         "Regression prevention"
@@ -1430,7 +1458,7 @@
       "evidence": "Import graph, lock file, package artifact and installed runtime identity",
       "diagnose": "Trace the executable path to its source and compare the public package to the version actually resolved by the consumer.",
       "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision.",
-      "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point.",
+      "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point. Exercise a downstream consumer without importing the source application’s business rules.",
       "checks": [
         "Owner suite passed",
         "Resolved dependency matches",
@@ -1441,17 +1469,26 @@
         {
           "version": "1.0.0",
           "change": "Extracted from the cited interventions."
+        },
+        {
+          "version": "1.1.0",
+          "change": "Exercise a downstream consumer without importing the source application’s business rules."
         }
       ],
       "projects": [
         "CognitionForge",
-        "Fieldnote"
+        "Fieldnote",
+        "Lex 4i",
+        "Remote Gateway"
       ],
       "evidenceStatus": {
         "EIL-058": "Documented",
         "EIL-076": "Verified",
         "EIL-077": "Verified",
-        "EIL-078": "Verified"
+        "EIL-078": "Verified",
+        "EIL-117": "Corroborated",
+        "EIL-119": "Corroborated",
+        "EIL-128": "Corroborated"
       },
       "policyIds": [
         "regression-prevention"
@@ -1462,13 +1499,16 @@
     {
       "id": "input-chain",
       "name": "A visible control fails to trigger its action",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "origins": [
         "EIL-005",
         "EIL-013",
         "EIL-021",
         "EIL-025",
-        "EIL-026"
+        "EIL-026",
+        "EIL-121",
+        "EIL-122",
+        "EIL-123"
       ],
       "policies": [
         "Mobile interaction"
@@ -1486,7 +1526,7 @@
       "evidence": "Touch coordinates, target, event ordering and visible response",
       "diagnose": "Follow touch from hit testing to state change. Vary rotation, timing and overlapping controls one at a time.",
       "correct": "Separate action eligibility from unrelated animation phases and keep acknowledgement visible outside the contact zone.",
-      "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path.",
+      "verify": "Test both valid and invalid targets, tap versus hold and the preceding control path. Inspect disclosures before selection and verify an independent marker on the last page of a scan.",
       "checks": [
         "Gesture registered",
         "Visible result observed"
@@ -1496,10 +1536,15 @@
         {
           "version": "1.0.0",
           "change": "Extracted from the cited interventions."
+        },
+        {
+          "version": "1.1.0",
+          "change": "Inspect disclosures before selection and verify an independent marker on the last page of a scan."
         }
       ],
       "projects": [
         "ALPINE",
+        "ClaimsForge",
         "Lanternwood",
         "WHITEOUT"
       ],
@@ -1508,7 +1553,10 @@
         "EIL-013": "Documented",
         "EIL-021": "Corroborated",
         "EIL-025": "Documented",
-        "EIL-026": "Verified"
+        "EIL-026": "Verified",
+        "EIL-121": "Corroborated",
+        "EIL-122": "Corroborated",
+        "EIL-123": "Corroborated"
       },
       "policyIds": [
         "mobile-interaction"
@@ -1615,10 +1663,10 @@
         "Remote Gateway"
       ],
       "evidenceStatus": {
-        "EIL-111": "Documented",
-        "EIL-112": "Documented",
-        "EIL-113": "Documented",
-        "EIL-114": "Documented"
+        "EIL-111": "Corroborated",
+        "EIL-112": "Corroborated",
+        "EIL-113": "Corroborated",
+        "EIL-114": "Corroborated"
       },
       "policyIds": [
         "functional-integrity",
@@ -1626,6 +1674,249 @@
       ],
       "skill": "skills/eil-functional-integrity/SKILL.md",
       "regression": "check:functional-integrity"
+    },
+    {
+      "id": "product-coverage",
+      "name": "Audit products sharing a deployment",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-115",
+        "EIL-117",
+        "EIL-125",
+        "EIL-129",
+        "EIL-130"
+      ],
+      "policies": [
+        "Product coverage",
+        "Release synchronization",
+        "Capability inventory"
+      ],
+      "symptoms": [
+        "missed ClaimsForge",
+        "shared URL",
+        "nested product omitted",
+        "host-only receipt",
+        "same deployment",
+        "wrong app name"
+      ],
+      "cause": "A release report is keyed by site name. An in-page product switch keeps the URL unchanged.",
+      "applies": "A release or policy spans products embedded in another application, including a feature shared by multiple public demos.",
+      "avoid": "Do not infer a standalone public deployment from a product name. Never follow an unknown private destination.",
+      "evidence": "Reviewed product inventory, public host mapping, entry actions, unique landmarks, tested viewports, observed receipt and open paths.",
+      "diagnose": "Reconcile user-facing names with repository metadata, deployment targets and application switches. Compare data/surfaces.json with the task before testing. Follow Open sandbox to the ClaimsForge file input.",
+      "correct": "Assign stable IDs to product paths. Require independent receipts per path even when two hosts resolve to the same URL. Run npm run check:surfaces against the approved public inventory.",
+      "verify": "Run npm test. Remove a nested row and try a relabeled overview. Both must fail. Verify the live result for every target. State exactly which paths remain outside the reviewed inventory.",
+      "checks": [
+        "Nested app reached",
+        "Distinct landmark visible",
+        "Incomplete host-only evidence rejected",
+        "Fresh receipt bound to reviewed scope"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from the December 24 delivery and review corrections."
+        }
+      ],
+      "projects": [
+        "ClaimsForge",
+        "Remote Gateway"
+      ],
+      "evidenceStatus": {
+        "EIL-115": "Corroborated",
+        "EIL-117": "Corroborated",
+        "EIL-125": "Documented",
+        "EIL-129": "Verified",
+        "EIL-130": "Verified"
+      },
+      "policyIds": [
+        "product-coverage",
+        "release-synchronization",
+        "capability-inventory"
+      ],
+      "skill": "skills/eil-product-coverage/SKILL.md",
+      "regression": "check:product-coverage"
+    },
+    {
+      "id": "workspace-isolation",
+      "name": "Separate trial access from private operation",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-116",
+        "EIL-120",
+        "EIL-123",
+        "EIL-126",
+        "EIL-127",
+        "EIL-129"
+      ],
+      "policies": [
+        "Public workspace suspension",
+        "Local-first design",
+        "Validation authority"
+      ],
+      "symptoms": [
+        "public sandbox private workspace",
+        "disabled link still clickable",
+        "stale workspace bookmark",
+        "access key before passkey",
+        "sandbox transfer"
+      ],
+      "cause": "Trial navigation was treated as a production data channel or a superseded handoff remained active.",
+      "applies": "A demo offers local work and references a separately authorized environment.",
+      "avoid": "Never use a real enrollment link or private record as public test data. A disabled control does not test private authentication.",
+      "evidence": "Current operator directive, public build, synthetic stale link, request observations and separate isolated access results.",
+      "diagnose": "Read the most recent directive first. Inspect disclosure before file choice. Separate public submission, navigation and private authentication in the test plan.",
+      "correct": "Under suspension remove activation, destinations and stored link inputs. Preserve the trial. Any future authorized navigation must start a new, independently authenticated session with fresh uploads.",
+      "verify": "Check visible gray disabled state with keyboard, pointer and touch. Assert no outgoing handoff or retained fragment. Separately test key rejection, passkey sequence and access revocation in an authorized private fixture.",
+      "checks": [
+        "Trial still reachable",
+        "Stale link discarded",
+        "No cross-environment transfer",
+        "Authentication claims separately qualified"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from the December 24 delivery and review corrections."
+        }
+      ],
+      "projects": [
+        "ClaimsForge",
+        "Remote Gateway"
+      ],
+      "evidenceStatus": {
+        "EIL-116": "Corroborated",
+        "EIL-120": "Corroborated",
+        "EIL-123": "Corroborated",
+        "EIL-126": "Corroborated",
+        "EIL-127": "Corroborated",
+        "EIL-129": "Verified"
+      },
+      "policyIds": [
+        "public-workspace-suspension",
+        "local-first-design",
+        "validation-authority"
+      ],
+      "skill": "skills/eil-workspace-isolation/SKILL.md",
+      "regression": "check:workspace-isolation"
+    },
+    {
+      "id": "independent-reconciliation",
+      "name": "Verify against an independent registry",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-111",
+        "EIL-121",
+        "EIL-122",
+        "EIL-124"
+      ],
+      "policies": [
+        "Evidence integrity",
+        "Functional integrity"
+      ],
+      "symptoms": [
+        "same source comparison",
+        "one-cent contract mismatch",
+        "matching fields wrong price",
+        "self-confirming order"
+      ],
+      "cause": "Transcription and proposal share a source. A perfect match can reproduce an incorrect price.",
+      "applies": "A review claims to establish business correctness after extraction.",
+      "avoid": "A training registry cannot authenticate a supplier or prove a production submission. Leave missing references unresolved.",
+      "evidence": "Unseen input, separately authored registry, extracted fields, candidate, reviewed values and actual decision receipt.",
+      "diagnose": "Trace both comparison values upstream. Separate OCR confidence, visual confirmation, independent lookup and authorization.",
+      "correct": "Bind checks to a versioned reference independent of the input. Require human review for ambiguity and separate approval for consequential action.",
+      "verify": "Change the reference price by one cent while both submitted values agree. Require a hold. Test an unknown record and a valid correction. Preserve the distinct cause of each hold.",
+      "checks": [
+        "Agreement alone insufficient",
+        "Unknown reference held",
+        "Independent mismatch detected",
+        "Correction separately approved"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from the December 24 delivery and review corrections."
+        }
+      ],
+      "projects": [
+        "ClaimsForge"
+      ],
+      "evidenceStatus": {
+        "EIL-111": "Corroborated",
+        "EIL-121": "Corroborated",
+        "EIL-122": "Corroborated",
+        "EIL-124": "Corroborated"
+      },
+      "policyIds": [
+        "evidence-integrity",
+        "functional-integrity"
+      ],
+      "skill": "skills/eil-independent-reconciliation/SKILL.md",
+      "regression": "check:independent-reconciliation"
+    },
+    {
+      "id": "shared-authority",
+      "name": "Separate employee selections from shared transactions",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-113",
+        "EIL-117",
+        "EIL-118",
+        "EIL-119",
+        "EIL-127"
+      ],
+      "policies": [
+        "Validation authority",
+        "Deterministic computational authority"
+      ],
+      "symptoms": [
+        "global revision",
+        "unrelated reviews collide",
+        "shared active selection",
+        "employee ledger copies",
+        "stale record write"
+      ],
+      "cause": "Session navigation and authoritative business state use the same mutable scope.",
+      "applies": "Multiple authorized editors share records while independent selections, drafts or permissions must persist.",
+      "avoid": "Use synthetic actors and isolated state. Do not infer every workflow from a single race test.",
+      "evidence": "Record identities, actor permissions, selection state, revisions, operation identities and durable receipts.",
+      "diagnose": "Trace two editors on different records, then on one record. Identify where authorization, conflict checks and attribution occur.",
+      "correct": "Keep selections personal. Commit at the authoritative backend against a record revision and deduplicate operation IDs. Recheck permissions on access.",
+      "verify": "Exercise original and new workflows. Verify unrelated edits succeed, competing writes have one winner, replay is idempotent, unauthorized changes fail and reconnect returns the committed revision.",
+      "checks": [
+        "Independent selections",
+        "Single winning write",
+        "Replay and attribution verified",
+        "Permission withdrawal exercised"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from the December 24 delivery and review corrections."
+        }
+      ],
+      "projects": [
+        "ClaimsForge",
+        "Remote Gateway"
+      ],
+      "evidenceStatus": {
+        "EIL-113": "Corroborated",
+        "EIL-117": "Corroborated",
+        "EIL-118": "Corroborated",
+        "EIL-119": "Corroborated",
+        "EIL-127": "Corroborated"
+      },
+      "policyIds": [
+        "validation-authority",
+        "deterministic-computational-authority"
+      ],
+      "skill": "skills/eil-shared-authority/SKILL.md",
+      "regression": "check:shared-authority"
     }
   ],
   "indexes": {
@@ -1662,7 +1953,12 @@
       "ClaimsForge": [
         "behavior-proof",
         "clean-restore",
-        "functional-integrity"
+        "input-chain",
+        "functional-integrity",
+        "product-coverage",
+        "workspace-isolation",
+        "independent-reconciliation",
+        "shared-authority"
       ],
       "CognitionForge": [
         "scope-diff",
@@ -1723,7 +2019,8 @@
       ],
       "Lex 4i": [
         "clean-restore",
-        "editorial-focus"
+        "editorial-focus",
+        "dependency-owner"
       ],
       "LightForge": [
         "scope-diff",
@@ -1745,7 +2042,12 @@
         "fresh-gate"
       ],
       "Remote Gateway": [
-        "functional-integrity"
+        "incident-history",
+        "dependency-owner",
+        "functional-integrity",
+        "product-coverage",
+        "workspace-isolation",
+        "shared-authority"
       ],
       "RenderForge": [
         "visual-match"
@@ -1793,6 +2095,9 @@
       ]
     },
     "symptom": {
+      "access key before passkey": [
+        "workspace-isolation"
+      ],
       "acquire dependency": [
         "inventory-first"
       ],
@@ -1862,6 +2167,9 @@
       "digression": [
         "turn-state"
       ],
+      "disabled link still clickable": [
+        "workspace-isolation"
+      ],
       "disconnected controls": [
         "adjacent-paths"
       ],
@@ -1876,6 +2184,9 @@
       ],
       "duplicate implementation": [
         "inventory-first"
+      ],
+      "employee ledger copies": [
+        "shared-authority"
       ],
       "extra files": [
         "scope-diff"
@@ -1895,8 +2206,14 @@
       "gesture blocked": [
         "input-chain"
       ],
+      "global revision": [
+        "shared-authority"
+      ],
       "heel changed": [
         "preserve-approved"
+      ],
+      "host-only receipt": [
+        "product-coverage"
       ],
       "inaccessible operation": [
         "agent-parity"
@@ -1937,8 +2254,14 @@
       "long clip": [
         "progressive-audio"
       ],
+      "matching fields wrong price": [
+        "independent-reconciliation"
+      ],
       "memory loss": [
         "turn-state"
+      ],
+      "missed ClaimsForge": [
+        "product-coverage"
       ],
       "missed assets": [
         "scope-diff"
@@ -1960,6 +2283,9 @@
       ],
       "model names": [
         "editorial-focus"
+      ],
+      "nested product omitted": [
+        "product-coverage"
       ],
       "new tab": [
         "warm-cache"
@@ -1984,6 +2310,9 @@
       ],
       "old results": [
         "fresh-gate"
+      ],
+      "one-cent contract mismatch": [
+        "independent-reconciliation"
       ],
       "package boundary": [
         "dependency-owner"
@@ -2011,6 +2340,9 @@
       ],
       "provider unavailable": [
         "offline-start"
+      ],
+      "public sandbox private workspace": [
+        "workspace-isolation"
       ],
       "ready but idle": [
         "behavior-proof"
@@ -2042,8 +2374,17 @@
       "same defect returns": [
         "incident-history"
       ],
+      "same deployment": [
+        "product-coverage"
+      ],
+      "same source comparison": [
+        "independent-reconciliation"
+      ],
       "same source verification": [
         "functional-integrity"
+      ],
+      "sandbox transfer": [
+        "workspace-isolation"
       ],
       "scope creep": [
         "scope-diff"
@@ -2054,8 +2395,17 @@
       "selective restore": [
         "clean-restore"
       ],
+      "self-confirming order": [
+        "independent-reconciliation"
+      ],
       "service unavailable": [
         "incident-history"
+      ],
+      "shared URL": [
+        "product-coverage"
+      ],
+      "shared active selection": [
+        "shared-authority"
       ],
       "shared review invalidated": [
         "functional-integrity"
@@ -2090,8 +2440,14 @@
       "stale receipt": [
         "fresh-gate"
       ],
+      "stale record write": [
+        "shared-authority"
+      ],
       "stale runtime": [
         "dependency-owner"
+      ],
+      "stale workspace bookmark": [
+        "workspace-isolation"
       ],
       "standalone capability missing": [
         "functional-integrity"
@@ -2138,6 +2494,9 @@
       "unclear walkthrough": [
         "editorial-focus"
       ],
+      "unrelated reviews collide": [
+        "shared-authority"
+      ],
       "vendored copy": [
         "dependency-owner"
       ],
@@ -2149,6 +2508,9 @@
       ],
       "weights downloaded again": [
         "warm-cache"
+      ],
+      "wrong app name": [
+        "product-coverage"
       ],
       "wrong approved version": [
         "inventory-first"
@@ -2200,6 +2562,9 @@
       "An unsupported draft reaches the user": [
         "draft-review"
       ],
+      "Audit products sharing a deployment": [
+        "product-coverage"
+      ],
       "Controls disappear during touch input": [
         "viewport"
       ],
@@ -2227,6 +2592,12 @@
       "Provider startup blocks the application": [
         "offline-start"
       ],
+      "Separate employee selections from shared transactions": [
+        "shared-authority"
+      ],
+      "Separate trial access from private operation": [
+        "workspace-isolation"
+      ],
       "Slow operations appear frozen": [
         "stream-feedback"
       ],
@@ -2238,6 +2609,9 @@
       ],
       "The public site serves an older build": [
         "release-sync"
+      ],
+      "Verify against an independent registry": [
+        "independent-reconciliation"
       ],
       "Work exceeds the authorized change": [
         "scope-diff"
@@ -2254,23 +2628,27 @@
         "warm-cache"
       ],
       "capability-inventory": [
-        "inventory-first"
+        "inventory-first",
+        "product-coverage"
       ],
       "deterministic-computational-authority": [
-        "compute-authority"
+        "compute-authority",
+        "shared-authority"
       ],
       "editorial-clarity": [
         "editorial-focus"
       ],
       "evidence-integrity": [
         "behavior-proof",
-        "functional-integrity"
+        "functional-integrity",
+        "independent-reconciliation"
       ],
       "executive-review": [
         "draft-review"
       ],
       "functional-integrity": [
-        "functional-integrity"
+        "functional-integrity",
+        "independent-reconciliation"
       ],
       "implementation-accountability": [
         "incident-history"
@@ -2279,15 +2657,22 @@
         "knowledge-gaps"
       ],
       "local-first-design": [
-        "offline-start"
+        "offline-start",
+        "workspace-isolation"
       ],
       "mobile-interaction": [
         "viewport",
         "input-chain"
       ],
+      "product-coverage": [
+        "product-coverage"
+      ],
       "progressive-delivery": [
         "progressive-audio",
         "stream-feedback"
+      ],
+      "public-workspace-suspension": [
+        "workspace-isolation"
       ],
       "reference-fidelity": [
         "visual-match"
@@ -2297,7 +2682,8 @@
         "dependency-owner"
       ],
       "release-synchronization": [
-        "release-sync"
+        "release-sync",
+        "product-coverage"
       ],
       "repository-rehydration": [
         "clean-restore"
@@ -2312,7 +2698,9 @@
         "turn-state"
       ],
       "validation-authority": [
-        "fresh-gate"
+        "fresh-gate",
+        "workspace-isolation",
+        "shared-authority"
       ]
     },
     "intervention": {
@@ -2674,16 +3062,76 @@
         "knowledge-gaps"
       ],
       "EIL-111": [
-        "functional-integrity"
+        "functional-integrity",
+        "independent-reconciliation"
       ],
       "EIL-112": [
         "functional-integrity"
       ],
       "EIL-113": [
-        "functional-integrity"
+        "functional-integrity",
+        "shared-authority"
       ],
       "EIL-114": [
         "functional-integrity"
+      ],
+      "EIL-115": [
+        "clean-restore",
+        "product-coverage"
+      ],
+      "EIL-116": [
+        "workspace-isolation"
+      ],
+      "EIL-117": [
+        "dependency-owner",
+        "product-coverage",
+        "shared-authority"
+      ],
+      "EIL-118": [
+        "shared-authority"
+      ],
+      "EIL-119": [
+        "dependency-owner",
+        "shared-authority"
+      ],
+      "EIL-120": [
+        "workspace-isolation"
+      ],
+      "EIL-121": [
+        "input-chain",
+        "independent-reconciliation"
+      ],
+      "EIL-122": [
+        "input-chain",
+        "independent-reconciliation"
+      ],
+      "EIL-123": [
+        "input-chain",
+        "workspace-isolation"
+      ],
+      "EIL-124": [
+        "independent-reconciliation"
+      ],
+      "EIL-125": [
+        "incident-history",
+        "product-coverage"
+      ],
+      "EIL-126": [
+        "workspace-isolation"
+      ],
+      "EIL-127": [
+        "workspace-isolation",
+        "shared-authority"
+      ],
+      "EIL-128": [
+        "dependency-owner"
+      ],
+      "EIL-129": [
+        "product-coverage",
+        "workspace-isolation"
+      ],
+      "EIL-130": [
+        "product-coverage"
       ]
     },
     "skill": {
@@ -2720,6 +3168,9 @@
       "skills/eil-incident-history/SKILL.md": [
         "incident-history"
       ],
+      "skills/eil-independent-reconciliation/SKILL.md": [
+        "independent-reconciliation"
+      ],
       "skills/eil-input-chain/SKILL.md": [
         "input-chain"
       ],
@@ -2735,6 +3186,9 @@
       "skills/eil-preserve-approved/SKILL.md": [
         "preserve-approved"
       ],
+      "skills/eil-product-coverage/SKILL.md": [
+        "product-coverage"
+      ],
       "skills/eil-progressive-audio/SKILL.md": [
         "progressive-audio"
       ],
@@ -2746,6 +3200,9 @@
       ],
       "skills/eil-scope-diff/SKILL.md": [
         "scope-diff"
+      ],
+      "skills/eil-shared-authority/SKILL.md": [
+        "shared-authority"
       ],
       "skills/eil-stream-feedback/SKILL.md": [
         "stream-feedback"
@@ -2761,6 +3218,9 @@
       ],
       "skills/eil-warm-cache/SKILL.md": [
         "warm-cache"
+      ],
+      "skills/eil-workspace-isolation/SKILL.md": [
+        "workspace-isolation"
       ]
     }
   }

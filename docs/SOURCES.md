@@ -29,4 +29,22 @@ Use [records.json](../data/records.json) or [Evidence](https://barros-interventi
 - Dated entries occur in May, June, July and December. Other months may contain work beyond this edition. No independent dated correction was recovered for EPUB.py. OmniWatch and the proposed professional origin of ClaimsForge lack a publishable evidence chain. Those leads remain outside the counts.
 - Access restrictions prevent full public replay of private historical investigations. This release tests the ledger itself. Historical verification remains scoped to the cited receipts.
 
-EIL-111–114 summarize the operator’s December 24 functional review. Each links to its public Gateway pilot evidence. Private correspondence and private source material are excluded.
+EIL-111–114 summarize the operator’s December 24 functional review. The v1.2.0 tag preserves the pilot references. The revised records cite the [rc.2 review](https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/BLACKBOX.md). Private correspondence and private source material are excluded.
+
+## December 24 crosswalk
+
+These are paraphrased decisions and reviewed outcomes, not a count of individual complaints. The date identifies the review day. Sequence within the edition groups related findings and implies no precise time. The private report remains outside the publication.
+
+| Source concern | Records | Evidence boundary |
+|---|---|---|
+| Recoverable source versus remote visibility | 108, 109, 115 | Original local reconstruction, later repository metadata. No inferred publication date. |
+| Phone access and portable delivery | 116, 117 | Gateway pilot, independent ClaimsForge and limited VoiceForge bridge. |
+| Shared records, sessions, decision authority | 118, 119, 113 | Separate selections, read-only investigation fixture and subsequent record-level race checks. |
+| Public evaluation and visitor-supplied documents | 120, 121, 123 | Public pilot isolation checks and inspected intake copy. |
+| Simulated recognition, whole PDF, independent verification | 111, 122, 124 | Unseen input, second-page value, injected proposal error and separate training registry disagreement. |
+| Ownership through a second consumer | 112, 128 | Package integrity and Lex 4i evaluation candidate. |
+| Accountability and enforceable scope | 125, 114 | Failure review and publication receipt serve different purposes. |
+| Navigation, layered authentication and suspension | 126, 127, 129 | Historical rc.2 handoff and virtual authentication. Suspension supersedes the handoff. |
+| Missed ClaimsForge attribution | 130 | Direct operator correction and fresh [public surface checks](WORKSPACES.md). The omission was in coverage reporting. No claim that a live link still worked. |
+
+The report’s earlier warnings already appear under readiness and continuity (059, 066, 069, 077), cache reuse (075) and release alignment (072, 078). They remain the same records. The pilot deliberately changed a proposed quantity after OCR. The actual reader produced the correct quantity. A later private ClaimsForge 0.5.0 receipt corroborates standalone checks. The public Gateway evidence is the distributable reference. Public technical summaries exclude private messages, source and operational identifiers.

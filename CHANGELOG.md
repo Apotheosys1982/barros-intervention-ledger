@@ -1,3 +1,15 @@
+# What’s new in BARROS Engineering Intervention Ledger v1.3.0
+
+[Read the new case study](https://barros-intervention-ledger.netlify.app/#study/6) · [ClaimsForge correction](https://barros-intervention-ledger.netlify.app/#record/EIL-130) · [Browser evidence](https://barros-intervention-ledger.netlify.app/coverage.json)
+
+A visit to Remote Gateway can miss ClaimsForge entirely. The two share an address. John identified the missing application in the review, and the Ledger now tests both entry paths separately.
+
+- Added 16 December 24 decisions and revisited four existing records with later evidence. The original 78 identities remain intact.
+- Traced mobile access, application ownership, shared authority, real document intake, independent reconciliation, layered sign-in, trial disclosures and suspended handoffs.
+- Added procedures for product coverage, workspace isolation, independent reconciliation and shared authority. The four new procedures remain proposed pending independent agent trials.
+- Published a product inventory and six Chrome observations for three public workspaces on two sites. The coverage checks reject host-only, stale and misidentified evidence. Private sign-in and OCR results come from prior releases.
+- 86 local checks passed. The Ledger ran in Chrome and WebKit at five viewport widths. No physical phone or production security acceptance is implied.
+
 # What’s new in BARROS Engineering Intervention Ledger v1.2.0
 
 [Open operational intelligence](https://barros-intervention-ledger.netlify.app/#operations) and search for **simulated OCR**. Four decisions connect workflow completeness, architectural ownership, independent evidence and per-record concurrency. The new functional integrity procedure adds a local acceptance runner, review contract and regression fixtures.

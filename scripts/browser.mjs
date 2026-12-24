@@ -113,6 +113,8 @@ try {
       "standards",
       "studies",
       "study/1",
+      "study/6",
+      "record/EIL-130",
       "projects",
       "evidence",
       "record/EIL-108",
@@ -120,6 +122,19 @@ try {
       await p.goto(base + "/#" + route);
       await check(route.replace("/", "_"));
       assert((await p.locator("main a").count()) > 0);
+      if (route === "study/6") {
+        const map = p.locator(".coverage");
+        await map.scrollIntoViewIfNeeded();
+        await map.evaluate((el) => el.scrollIntoView({ block: "center" }));
+        await check("workspaces");
+        assert.equal(await map.locator(".surface").count(), 3);
+        await map.getByRole("link", { name: /ClaimsForge/ }).click();
+        await p.waitForSelector('.split a[href="#procedure/product-coverage"]');
+        assert.equal(new URL(p.url()).hash, "#record/EIL-130");
+        await click('.split a[href="#procedure/product-coverage"]');
+        await p.getByRole("heading", { name: /Audit products/ }).waitFor();
+        await check("procedureCoverage");
+      }
       if (route === "lineage") {
         await click(".tabs button:nth-child(2)");
         assert.equal(

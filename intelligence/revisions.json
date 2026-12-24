@@ -19,5 +19,72 @@
       "Functional integrity"
     ],
     "parent": "928b43d9d70b8b97175ac4e5b42a962d8f67a6cb"
+  },
+  {
+    "reason": "Reconcile delivery, workflow, evidence and product scope across the December 24 interventions.",
+    "source": "Sanitized operator decisions, tagged Gateway and Lex evidence and distinct live public entry checks",
+    "add": [
+      "EIL-115",
+      "EIL-116",
+      "EIL-117",
+      "EIL-118",
+      "EIL-119",
+      "EIL-120",
+      "EIL-121",
+      "EIL-122",
+      "EIL-123",
+      "EIL-124",
+      "EIL-125",
+      "EIL-126",
+      "EIL-127",
+      "EIL-128",
+      "EIL-129",
+      "EIL-130"
+    ],
+    "revise": [
+      "EIL-111",
+      "EIL-112",
+      "EIL-113",
+      "EIL-114"
+    ],
+    "procedures": [
+      [
+        "product-coverage",
+        "1.0.0"
+      ],
+      [
+        "workspace-isolation",
+        "1.0.0"
+      ],
+      [
+        "independent-reconciliation",
+        "1.0.0"
+      ],
+      [
+        "shared-authority",
+        "1.0.0"
+      ],
+      [
+        "clean-restore",
+        "1.1.0"
+      ],
+      [
+        "dependency-owner",
+        "1.1.0"
+      ],
+      [
+        "incident-history",
+        "1.1.0"
+      ],
+      [
+        "input-chain",
+        "1.1.0"
+      ]
+    ],
+    "policies": [
+      "Product coverage",
+      "Public workspace suspension"
+    ],
+    "parent": "8f14caba3cc777fd3973ec1ef242bc2565f37c0e"
   }
 ]

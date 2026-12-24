@@ -2,21 +2,25 @@
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.2.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.2.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
 ![Engineering Intervention Ledger](public/share.png)
 
+## One URL can hide a second product
+
+[The app behind the same URL](https://barros-intervention-ledger.netlify.app/#study/6) follows John’s corrections from the original ClaimsForge trial through the missed deployment coverage. The latest edition adds 16 decisions, updates four evidence records and checks Remote Gateway, the embedded ClaimsForge sandbox and Lex 4i separately. Inspect the [coverage contract](docs/WORKSPACES.md) and [browser observations](verification/surfaces.json).
+
 ## Functional integrity
 
 When a demo succeeds but the standalone application cannot process a new input, start with the [functional integrity skill](skills/eil-functional-integrity/SKILL.md) and [acceptance contract](docs/ACCEPTANCE.md). The [Gateway test harness](https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/tools/qualify.mjs) consumes this interface.
 
-## Operational intelligence · v1.2.0
+## Operational intelligence · v1.3.0
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-25 diagnostic procedures and 25 agent skills connect the 114 source records to 22 prevention policies. Search a checkout without installing anything beyond Node 22.
+29 diagnostic procedures and 29 agent skills connect the 130 source records to 24 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -34,9 +38,9 @@ Read the matched skill and its source evidence before acting. Two independently 
 
 ## Coverage · December 24, 2026
 
-114 entries across 32 project and workstream labels. Dated evidence runs from May 4 to December 24, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 36 entries expand coverage.
+130 entries across 32 project and workstream labels. Dated evidence runs from May 4 to December 24, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 52 entries expand coverage.
 
-The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 212 record associations. The [22 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [25 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, a dependency and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
+The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 245 record associations. The [24 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [38 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
 ## Run locally
 

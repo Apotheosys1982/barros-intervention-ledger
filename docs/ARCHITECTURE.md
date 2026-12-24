@@ -24,3 +24,7 @@ Review counts and payload cost before scaling beyond a client-side collection. A
 The versioned [registry](OPERATIONS.md) compiles many-to-many mappings from the original records into one read model. Both the website and Node interface use the same manifest and ranking implementation. Policy rules come directly from standards. A diagnostic links to its preventive check, evidence and standalone agent package. The checkout is the complete distribution. Netlify serves the public manifest under /intelligence/manifest.json and links to version-pinned repository skills. No app can write to the ledger at runtime.
 
 The [acceptance runner](ACCEPTANCE.md) is a local Node API. Reviewed callers supply test functions. Website content cannot execute tests.
+
+## Product identity across a shared host
+
+The [coverage contract](WORKSPACES.md) extends workflow acceptance with a separate product-to-entry inventory. A reviewed policy governs multiple workspaces. A host can deliver multiple products. The tuple of stable entry ID and viewport identifies an observation. The runner resolves the entry action, confirms the product and then probes the control. The verification module rejects incomplete or misattributed sets. A static case study consumes those same records. The existing acceptance API and application dependencies remain unchanged.

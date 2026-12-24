@@ -40,3 +40,7 @@ The dry run checks the combined set and reports related candidates. The writer r
 CapabilityForge's MeshForge athlete packaging uses the name and description frontmatter adopted here. The existing EI-ACQ-001 inventory verifier can call `verify(inventory["operations"], Path(ledger_root))` with parsed intelligence/inventory.json. The verifier checks evidence hashes, without implying runtime access, installation or redistribution permission.
 
 An authorized CognitionForge host can import ledgerProvider from tools/provider.mjs and call `engine.register(ledgerProvider(manifest))`. Query `{provider:"eil",capability:"diagnostic",key:"fresh-gate"}` offline. A reviewed manifest supplies allowed IDs. Source URLs are attribution only. Retrieval time marks the local read of a pinned edition. It says nothing about the currency of historical claims. Use `node tools/compat.mjs /path/to/authorized/src/provider.js` for a separate compatibility check. The host supplies its own approved runtime. No third-party source or external consumer installation ships here.
+
+## Product coverage
+
+For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.

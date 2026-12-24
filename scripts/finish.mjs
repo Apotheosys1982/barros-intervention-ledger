@@ -2,8 +2,15 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { records, validate } from "./validate.mjs";
-for (let name of ["records", "catalog", "record.schema", "baseline"])
+for (let name of [
+  "records",
+  "catalog",
+  "record.schema",
+  "baseline",
+  "surfaces",
+])
   fs.copyFileSync("data/" + name + ".json", "dist/" + name + ".json");
+fs.copyFileSync("verification/surfaces.json", "dist/coverage.json");
 const reg = JSON.parse(fs.readFileSync("intelligence/manifest.json"));
 fs.mkdirSync("dist/intelligence", { recursive: true });
 for (const file of ["manifest", "patterns"])
