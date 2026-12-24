@@ -34,7 +34,7 @@ Measure time to the first usable result separately from completion.
 
 ## Evidence and receipt
 
-Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.0.0 · fixture-tested. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-041](https://barros-intervention-ledger.netlify.app/#record/EIL-041) · Corroborated
 - [EIL-045](https://barros-intervention-ledger.netlify.app/#record/EIL-045) · Corroborated

@@ -4,6 +4,13 @@ import { createHash } from "node:crypto";
 import { records, validate } from "./validate.mjs";
 for (let name of ["records", "catalog", "record.schema", "baseline"])
   fs.copyFileSync("data/" + name + ".json", "dist/" + name + ".json");
+const reg = JSON.parse(fs.readFileSync("intelligence/manifest.json"));
+fs.mkdirSync("dist/intelligence", { recursive: true });
+for (const file of ["manifest", "patterns"])
+  fs.copyFileSync(
+    "intelligence/" + file + ".json",
+    "dist/intelligence/" + file + ".json",
+  );
 let commit = "local";
 try {
   commit = execFileSync("git", ["rev-parse", "HEAD"], {
@@ -15,6 +22,9 @@ let manifest = {
   version: JSON.parse(fs.readFileSync("package.json")).version,
   commit,
   ...validate(records),
+  procedures: reg.items.length,
+  skills: Object.keys(reg.indexes.skill).length,
+  policies: reg.policies.length,
   files: {},
 };
 for (let path of fs.readdirSync("dist", { recursive: true }).sort())

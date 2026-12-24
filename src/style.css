@@ -1396,3 +1396,129 @@ input.emptydate:not(:focus)::-webkit-datetime-edit {
 input.emptydate:not(:focus)::-webkit-date-and-time-value {
   color: transparent;
 }
+.fly {
+  min-width: 15em;
+}
+.mobileMenu,
+.fly {
+  max-height: 78dvh;
+  overflow: auto;
+}
+.opentry,
+.oplist > a,
+.opcount,
+.opfilter,
+.oplist span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.opentry {
+  border-block: 1px solid var(--rule);
+  margin: 3rem 0;
+  padding: 1.8rem 0;
+  color: var(--paper);
+}
+.opentry h2 {
+  margin: 0.25em 0;
+}
+.opentry svg,
+.oplist svg {
+  color: var(--mint);
+  flex: none;
+}
+.opentry svg {
+  width: 2em;
+  height: 2em;
+}
+.opfilter select {
+  padding: 0 0.8rem;
+  width: 30%;
+  max-width: 100%;
+}
+.opcount {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 1.25em 0;
+}
+.opcount button,
+.opcount a {
+  color: var(--mint);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.oplist > a {
+  padding: 1.28rem 0;
+  border-top: 1px solid var(--rule);
+  color: var(--paper);
+}
+.oplist small,
+.opentry small,
+.opdetail article > small {
+  color: var(--mint);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+.oplist h3 {
+  font: 600 1.55em/1.22 var(--serif);
+  margin: 0.22em 0;
+}
+.oplist p,
+.opentry p,
+.oplist span {
+  font-size: 0.92em;
+  color: var(--muted);
+}
+.oplist span {
+  flex: none;
+}
+.oplist a:hover h3,
+.opentry:hover h2 {
+  color: var(--mint);
+}
+.opref {
+  display: grid;
+  border-top: 1px solid var(--rule);
+  padding: 0.8rem 0;
+  gap: 0.25em;
+  color: var(--mint);
+}
+.opdetail article,
+.opdetail aside {
+  min-width: 0;
+}
+@media (max-width: 720px) {
+  .opfilter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+  .opfilter select {
+    width: 100%;
+  }
+  .oplist > a {
+    display: grid;
+    gap: 0.45em;
+  }
+  .oplist span {
+    justify-content: start;
+    gap: 0.4em;
+  }
+  .oplist svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .opentry svg {
+    width: 1.25em;
+    height: 1.25em;
+  }
+  .opentry {
+    padding: 1.5rem 0;
+  }
+  .opentry h2 {
+    font-size: 1.8rem;
+  }
+}

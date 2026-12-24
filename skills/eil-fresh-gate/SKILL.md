@@ -34,7 +34,7 @@ Challenge a passing check with stale evidence or a deliberately failing fixture.
 
 ## Evidence and receipt
 
-Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.0.0 · fixture-tested. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-052](https://barros-intervention-ledger.netlify.app/#record/EIL-052) · Documented
 - [EIL-057](https://barros-intervention-ledger.netlify.app/#record/EIL-057) · Verified

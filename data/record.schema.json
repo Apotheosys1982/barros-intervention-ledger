@@ -111,6 +111,11 @@
       "type": "string",
       "minLength": 15,
       "maxLength": 900
+    },
+    "historicalOnly": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 400
     }
   }
 }

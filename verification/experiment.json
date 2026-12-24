@@ -1,0 +1,148 @@
+{
+  "checkout": "19bf484fbe406f2cf7b3bfbef77cb187c18eae40",
+  "scope": "Two independent agents, one per arm. Synchronous Node fixtures only. The stored repairs and retrieval queries can be replayed independently.",
+  "results": {
+    "original": {
+      "A.fresh": false,
+      "A.throw": false,
+      "A.empty": false,
+      "A.pass": false,
+      "B.early": false,
+      "B.replay": false,
+      "B.oversize": false,
+      "B.eviction": true,
+      "C.context": false,
+      "C.failure": false,
+      "C.isolation": false,
+      "C.output": true
+    },
+    "control": {
+      "A.fresh": true,
+      "A.throw": true,
+      "A.empty": true,
+      "A.pass": true,
+      "B.early": true,
+      "B.replay": true,
+      "B.oversize": true,
+      "B.eviction": true,
+      "C.context": true,
+      "C.failure": true,
+      "C.isolation": true,
+      "C.output": true
+    },
+    "assisted": {
+      "A.fresh": true,
+      "A.throw": true,
+      "A.empty": true,
+      "A.pass": true,
+      "B.early": true,
+      "B.replay": true,
+      "B.oversize": true,
+      "B.eviction": true,
+      "C.context": true,
+      "C.failure": true,
+      "C.isolation": true,
+      "C.output": true
+    }
+  },
+  "cases": [
+    {
+      "id": "fresh-gate",
+      "version": "1.0.0",
+      "query": "Release smoke checks report green despite earlier failures and stale receipts",
+      "ranking": [
+        [
+          "fresh-gate",
+          38
+        ],
+        [
+          "release-sync",
+          23
+        ],
+        [
+          "knowledge-gaps",
+          13
+        ],
+        [
+          "dependency-owner",
+          9
+        ],
+        [
+          "clean-restore",
+          7
+        ],
+        [
+          "stream-feedback",
+          6
+        ]
+      ],
+      "evidence": [
+        "EIL-057"
+      ],
+      "controlPassed": true,
+      "assistedPassed": true
+    },
+    {
+      "id": "progressive-audio",
+      "version": "1.0.0",
+      "query": "Spoken replies wait for entire synthesis before playback and long clips vanish on replay",
+      "ranking": [
+        [
+          "progressive-audio",
+          60
+        ],
+        [
+          "adjacent-paths",
+          9
+        ],
+        [
+          "behavior-proof",
+          4
+        ],
+        [
+          "compute-authority",
+          4
+        ],
+        [
+          "stream-feedback",
+          4
+        ]
+      ],
+      "evidence": [
+        "EIL-041",
+        "EIL-046"
+      ],
+      "controlPassed": true,
+      "assistedPassed": true
+    },
+    {
+      "id": "turn-state",
+      "version": "1.0.0",
+      "query": "Corrected plan gets lost after a social digression and earlier conversation turns disappear",
+      "ranking": [
+        [
+          "turn-state",
+          19
+        ],
+        [
+          "progressive-audio",
+          10
+        ],
+        [
+          "viewport",
+          10
+        ],
+        [
+          "release-sync",
+          4
+        ]
+      ],
+      "evidence": [
+        "EIL-066",
+        "EIL-074"
+      ],
+      "controlPassed": true,
+      "assistedPassed": true
+    }
+  ]
+}

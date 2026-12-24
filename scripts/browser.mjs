@@ -135,6 +135,42 @@ try {
         assert.equal(await p.locator("a.row").count(), 0);
       }
     }
+    await p.goto(base + "/#overview");
+    await click("a.opentry");
+    await p.waitForSelector(".oplist");
+    await check("operations");
+    const field = p.locator(".opfilter input");
+    await field.fill("keyboard covers input");
+    await p.locator(".opfilter select").selectOption("VoiceForge");
+    assert.equal(
+      await p.locator(".oplist a").first().getAttribute("href"),
+      "#procedure/viewport",
+    );
+    await click(".oplist a");
+    await p.waitForSelector(".opdetail");
+    await check("procedure");
+    assert(
+      (
+        await p.locator(".opdetail aside a").first().getAttribute("href")
+      ).endsWith("skills/eil-viewport/SKILL.md"),
+    );
+    await click(".opdetail a[href='#record/EIL-047']");
+    await p.waitForSelector(".split:not(.opdetail)");
+    await click("aside a[href='#procedure/viewport']");
+    await p.waitForSelector(".opdetail");
+    await p.goBack();
+    await p.goBack();
+    await p.waitForSelector(".opdetail");
+    await click(".back");
+    await p.waitForSelector(".opfilter");
+    assert.equal(await field.inputValue(), "keyboard covers input");
+    await field.fill("xyzzynotfound");
+    assert.equal(await p.locator(".oplist a").count(), 0);
+    await click(".opcount button");
+    assert.equal(
+      await p.locator(".oplist a").count(),
+      JSON.parse(fs.readFileSync("intelligence/manifest.json")).items.length,
+    );
     assert.deepEqual(errors, []);
     assert.deepEqual(bad, []);
     checks.push({ width, height, ...metrics });

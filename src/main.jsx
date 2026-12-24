@@ -1,3 +1,6 @@
+import { Operations, Procedure } from "./Operations.jsx";
+import manifest from "../intelligence/manifest.json";
+import baseline from "../data/baseline.json";
 import React, { useState, useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import {
@@ -51,12 +54,13 @@ const pages = {
   interventions: "Interventions",
   timeline: "Timeline",
   lineage: "Lineage",
+  operations: "Operational intelligence",
   standards: "Standards",
   competencies: "Competencies",
   evidence: "Evidence",
   studies: "Case studies",
 };
-const registry = ["standards", "competencies", "evidence"];
+const registry = ["operations", "standards", "competencies", "evidence"];
 const short = (k, v) => "#interventions?" + new URLSearchParams({ [k]: v });
 const urlFor = (r) => "#record/" + r.id;
 function Logo() {
@@ -278,6 +282,17 @@ function Home() {
       </div>
       <Section title="Recent interventions" link="#interventions" />
       <List list={all.slice(0, 5)} />
+      <a href="#operations" className="opentry">
+        <div>
+          <small>Operational intelligence</small>
+          <h2>Diagnose a recurring problem</h2>
+          <p>
+            Search {manifest.items.length} procedures by symptom and follow each
+            one back to the evidence.
+          </p>
+        </div>
+        <ArrowRight />
+      </a>
       <Section title="Case studies" link="#studies" />
       <StudyList />
       <div className="note">
@@ -285,12 +300,14 @@ function Home() {
         <div>
           <h3>The original review</h3>
           <p>
-            December 17–24, 2026 · 60 direct or repeated interventions and 18
+            December 17–24, 2026 · {baseline.directOrRepeated} direct or
+            repeated interventions and {baseline.review}
             design or quality reviews. The expanded ledger also includes earlier
             work orders and technical decisions.
           </p>
           <a href={short("baseline", "1")}>
-            Read the original 78 records <ArrowRight />
+            Read the original {baseline.directOrRepeated + baseline.review}{" "}
+            records <ArrowRight />
           </a>
         </div>
       </div>
@@ -594,6 +611,16 @@ function Record({ r }) {
             Evidence guide <ExternalLink />
           </a>
           <hr />
+          <h3>Related procedures</h3>
+          {r.historicalOnly && <p>{r.historicalOnly}</p>}
+          {manifest.items
+            .filter((x) => x.origins.includes(r.id))
+            .map((x) => (
+              <a key={x.id} href={"#procedure/" + x.id}>
+                {x.name} ↗
+              </a>
+            ))}
+          <hr />
           <h3>Competencies</h3>
           {r.competencies.map((c) => (
             <a key={c} href={short("skill", c)}>
@@ -876,7 +903,14 @@ function App() {
   useEffect(() => {
     function onHash(e) {
       if (e.newURL === location.href && !history.state)
-        history.replaceState({ inside: !!e.oldURL }, "", location.href);
+        history.replaceState(
+          {
+            inside: !!e.oldURL,
+            fromOperations: new URL(e.oldURL).hash.startsWith("#operations"),
+          },
+          "",
+          location.href,
+        );
       go(location.hash);
       set(false);
       window.scrollTo(0, 0);
@@ -899,10 +933,20 @@ function App() {
     document.title =
       (page === "overview"
         ? "Engineering Intervention Ledger"
-        : byId[id]?.title || pages[page] || "Intervention Ledger") +
-      " · BARROS";
+        : byId[id]?.title ||
+          manifest.items.find((x) => x.id === id)?.name ||
+          pages[page] ||
+          "Intervention Ledger") + " · BARROS";
   }, [hash]);
+  const procedure = manifest.items.find((x) => x.id === id);
   let views = {
+    operations: <Operations key={hash} params={new URLSearchParams(q)} />,
+    procedure: procedure ? (
+      <Procedure entry={procedure} repo={repo} byId={byId} />
+    ) : (
+      <Missing />
+    ),
+
     overview: <Home />,
     record: <Record key={id} r={byId[id]} />,
     interventions: (
@@ -981,11 +1025,13 @@ function App() {
       </a>
       <Header
         page={
-          page === "record"
-            ? "interventions"
-            : page === "study"
-              ? "studies"
-              : page
+          page === "procedure"
+            ? "operations"
+            : page === "record"
+              ? "interventions"
+              : page === "study"
+                ? "studies"
+                : page
         }
         onSearch={() => set(true)}
       />
@@ -1001,8 +1047,8 @@ function App() {
       <footer className="shell">
         <Logo />
         <a href="#evidence">Evidence guide</a>
-        <a href={repo + "/releases/tag/v1.0.1"}>
-          v1.0.1 <ExternalLink />
+        <a href={repo + "/releases/tag/v" + manifest.version}>
+          v{manifest.version} <ExternalLink />
         </a>
         <a href="/records.json" download>
           Dataset <Download />

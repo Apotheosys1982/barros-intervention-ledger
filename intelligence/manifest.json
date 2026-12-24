@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "historicalOnly": {},
   "version": "1.1.0",
   "records": "data/records.json",
   "policies": [
@@ -976,7 +977,7 @@
         "Correction retained",
         "Failure isolated"
       ],
-      "qualification": "proposed",
+      "qualification": "fixture-tested",
       "history": [
         {
           "version": "1.0.0",
@@ -1198,7 +1199,7 @@
         "Replay reused",
         "Retention bounded"
       ],
-      "qualification": "proposed",
+      "qualification": "fixture-tested",
       "history": [
         {
           "version": "1.0.0",
@@ -1253,7 +1254,7 @@
         "Complete coverage",
         "Failure propagated"
       ],
-      "qualification": "proposed",
+      "qualification": "fixture-tested",
       "history": [
         {
           "version": "1.0.0",
