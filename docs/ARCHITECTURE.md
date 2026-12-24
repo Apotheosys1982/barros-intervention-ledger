@@ -18,3 +18,7 @@ On phones the menu, collapsed filters and stacked records replace the wide navig
 Human navigation and programmatic readers share stable record IDs, JSON filters via src/queries.js, catalog relationships, schema, full export and version metadata. A new view must use those same source files. Curated writes belong to maintainers outside the public application. No ingestion of raw logs or model retrieval is enabled.
 
 Review counts and payload cost before scaling beyond a client-side collection. A future split index must preserve stable fragment links, local-day filters, coverage and evidence boundaries. Released editions remain accessible by tag.
+
+## Operational extension · v1.1.0
+
+The versioned [registry](OPERATIONS.md) compiles many-to-many mappings from the original records into one read model. Both the website and Node interface use the same manifest and ranking implementation. Policy rules come directly from standards. A diagnostic links to its preventive check, evidence and standalone agent package. The checkout is the complete distribution. Netlify serves the public manifest under /intelligence/manifest.json and links to version-pinned repository skills. No app can write to the ledger at runtime.

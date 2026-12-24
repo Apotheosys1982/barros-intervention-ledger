@@ -22,3 +22,20 @@
 - The original public tag 7c11163 restored independently from GitHub and a Git bundle. The public clone rebuilt identically, rejected duplicate input and round-tripped a disposable test entry. The test entry stayed outside the release.
 - The first Netlify comparison failed for HTML. The host inserted a comment and a public HUD script. The site settings were changed to disable the HUD and badge. The residual hosting comment has a pinned SHA-256 digest. The corrected verifier accepted the first deployment after this change and matched all 19 files. Scripts and other changes still cause the check to fail.
 - The patch updates release links and the verifier. Check production.json and the browser results attached to the latest release for final publication evidence.
+
+## BARROS-EIL-002 · December 24, 2026
+
+**Direction from John P. Barros III.** Preserve the historical website, make experience operational across applications and require independent use against real executable defects. Retain BARROS publication and licensing boundaries.
+
+**Implementation by Codex.** Verified main and Netlify at f39c2f4 before extending the existing repository. Classified all interventions using the original standards and explicit cross-links. The trial checkpoint 19bf484 contains retrieval and standalone skills before either solution entered history. The application, interoperability checks and saved experiment followed at 5ac9770.
+
+| Finding | Action | Result |
+|---|---|---|
+| Skills could drift from their source interventions. | Generate skills, indexes, policy links and evidence hashes from reviewed inputs. | Registry validation and CapabilityForge checks passed. |
+| Default Python lacked PyYAML for the external skill validator. | Used a temporary uv environment for that validator. | All 24 skills validated. No runtime dependency added. |
+| The unmodified fixtures masked release failures, delayed delivery and lost task state. | Preserved the broken fixtures and gave separate agents identical inputs. | 2/12 initially. Each repair passed 12/12. See both receipts and the frozen grader. |
+| Secondary matches included unrelated alternatives. | Preserve ranks and require source inspection before selecting a remedy. | The assisted agent selected the correct first match in each case. No observed repair gain. |
+| A procedure could be inferred without adequate history. | Added an explicit historical-only disposition and separate qualification status. | Unknown or unclassified inputs fail validation. |
+| The project dropdown was shorter than the adjacent search field. | Aligned controls and repeated desktop and mobile checks. | Both engines passed at five widths. |
+
+Public evidence includes synthetic fixture code and technical receipts. Actual operator conversations, credentials, foreign implementations and private working files are excluded. Interface interoperability does not authorize changes to other products.

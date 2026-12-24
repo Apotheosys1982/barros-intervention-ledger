@@ -15,6 +15,8 @@ The unit of publication is a curated JSON object conforming to [the schema](../d
 
 ## Ingest from a receipt
 
+For release work use [reviewed intake](OPERATIONS.md). The older records-only import below is a staging tool. New entries must also be linked to a procedure or carry a historicalOnly explanation before regenerating and testing the registry. The standalone import cannot update skill history. Do not combine a staged import and the change writer on the same uncommitted branch.
+
 1. Keep intake outside the checkout. Inspect the primary directive, observed implementation, later corrective record and verification evidence separately. Preserve the exact supported scope. Review for personal, legal, employment, third-party or operational details. Omit unsafe items.
 2. Prepare an array of new public records. Search by project, date and subject to catch semantic overlaps. Assign unused IDs. Add classifications atomically with references in the catalog if necessary.
 3. Dry run, inspect, then import. The writer validates the combined set and replaces the data file via a temporary sibling. Export requires a new destination.
@@ -24,6 +26,8 @@ npm run import -- ../reviewed.json
 npm run import -- ../reviewed.json --write
 npx --no-install prettier --write data/records.json
 npm run export -- ../edition.json
+# After procedure classification
+npm run registry
 npm test
 npm run build
 ```

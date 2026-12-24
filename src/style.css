@@ -1522,3 +1522,10 @@ input.emptydate:not(:focus)::-webkit-date-and-time-value {
     font-size: 1.8rem;
   }
 }
+
+.opfilter {
+  align-items: stretch;
+}
+.opfilter select {
+  min-height: 2.8em;
+}

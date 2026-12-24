@@ -1,3 +1,24 @@
+# BLACKBOX · BARROS-EIL-002 · v1.1.0
+
+December 24, 2026. [Release receipts](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.1.0) contain the post-publication results and recovery artifacts. [Production manifest](https://barros-intervention-ledger.netlify.app/version.json).
+
+| Boundary | Observed result |
+|---|---|
+| Preservation | records.json, baseline.json and catalog.json unchanged from f39c2f4. 110 records, 31 workstreams, 204 competency links, 22 directed relationships and five case studies. |
+| Operational coverage | 110/110 linked. 24 patterns, 24 SKILL.md packages, 21 policies. Three procedures used by a fresh agent on fixtures, 21 proposed. |
+| Independent agents | Original 2/12. Control 12/12. Assisted 12/12. Three correct top-ranked choices. No unsupported recommendation observed. Lower ranks included irrelevant options. [Protocol](docs/EXPERIMENT.md) and [machine results](verification/experiment.json). |
+| Node 22.22.3 | 65 tests passed including the eight original tests, 24 discovery and receipt checks, six registry and replay tests, 11 control and 16 assisted tests. The 12 comparative assertions are shared across arms and reported separately. |
+| Compatibility | Skill creator validated 24 packages. CapabilityForge EI inventory.verify verified 27 unique files under the ledger root. The recovered CognitionForge rc.10 KnowledgeProviderInterface returned exact matches for all 24 registered keys offline and denied an unknown key. No external repositories edited. |
+| Maintenance | Disposable clone at 5ac9770 validated a dry run, write, parent checkpoint, record addition and revision, policy change and skill consolidation. Repeated input rejected. The test record never entered public data. |
+| Local browser | [Observations](verification/browser-002.json). Chrome 159 and WebKit 27.2 passed 320, 390, 768, 1024 and 1536 px. Single-run local first contentful paint ranged from 88–176 ms and 56–216 ms respectively. Navigation bytes excluded from resource transfers. |
+| Browser scope | Existing browser checks plus overview to symptom search, project filter, procedure, evidence, reverse link, preserved return, no match and reset. DOM, HTTP and horizontal overflow checks. Manual screenshot inspection of desktop and emulated phone flows. |
+| Limits | No physical iPhone acceptance, external auto-installation or autonomous production fixes. Retrieval uses deterministic word matching. History remains subject to the [source limits](docs/SOURCES.md). The experiment demonstrates use on isolated contracts only. |
+
+---
+
+## Preserved previous receipt
+
+
 # BLACKBOX · BARROS-EIL-001 · v1.0.1
 
 December 24, 2026 · Application qualification. [Production evidence and recovery assets](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.1) accompany the release. The receipt here covers the prepublication run. The deployed commit belongs in the separate [manifest](https://barros-intervention-ledger.netlify.app/version.json).

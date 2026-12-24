@@ -1,3 +1,21 @@
+# What’s new in BARROS Engineering Intervention Ledger v1.1.0
+
+December 24, 2026 · Operational intelligence
+
+## Major changes
+
+[Search by problem](https://barros-intervention-ledger.netlify.app/#operations) to find a diagnostic procedure, its policy, the skill an agent can read and the decisions behind it. All 110 records connect to 24 procedures, 24 standalone skills and 21 existing engineering standards used as prevention policies.
+
+## Controls
+
+Use Registry → Operational intelligence or the overview link. Enter a symptom, narrow by project and open an intervention from the procedure. Use the back link to return to your results. Agents can run `node tools/eil.mjs search "keyboard covers input"` followed by `node tools/eil.mjs show viewport` in a clean checkout.
+
+## Technical notes
+
+The site and CLI share one generated [manifest](https://barros-intervention-ledger.netlify.app/intelligence/manifest.json). Reviewed changes carry revision provenance. Optional local adapters support CapabilityForge inventory verification and CognitionForge provider registration. Neither is required for ordinary use.
+
+Two independent agents repaired three fixtures. Both passed 12/12 shared checks. The assisted agent retrieved all three relevant procedures first. This establishes successful use with no observed repair accuracy gain. [Read the experiment](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.1.0/docs/EXPERIMENT.md) and [qualification receipt](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.1.0/BLACKBOX.md).
+
 # What’s new in BARROS Engineering Intervention Ledger v1.0.1
 
 December 24, 2026 · First independent release

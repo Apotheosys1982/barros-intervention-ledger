@@ -2,11 +2,24 @@
 
 [![Start here](docs/badges/start.svg)](https://barros-intervention-ledger.netlify.app/) [![Read architecture](docs/badges/design.svg)](docs/ARCHITECTURE.md) [![Verify recovery](docs/badges/restore.svg)](docs/RECOVERY.md)
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.0.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.1.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.1.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
 ![Engineering Intervention Ledger](public/share.png)
+
+## Operational intelligence · v1.1.0
+
+[Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
+
+24 diagnostic procedures and 24 agent skills connect the 110 source records to 21 prevention policies. Search a checkout without installing anything beyond Node 22.
+
+```sh
+node tools/eil.mjs search "the release gate is green despite a failed job"
+node tools/eil.mjs show fresh-gate
+```
+
+Read the matched skill and its source evidence before acting. Two independently tasked agents, one with the registry and one without it, each passed all 12 shared fixture checks. The assisted agent traced all three solutions to their origins. The comparison found no accuracy advantage.
 
 ## Read a decision in context
 
@@ -41,7 +54,3 @@ Open [local preview](http://127.0.0.1:4876/). Use ⌘K or Ctrl+K to search, or o
 The [manifest](https://barros-intervention-ledger.netlify.app/version.json) publishes the deployed revision and SHA-256 digests. Only curated public records are distributed. Original communications and internal logs remain private.
 
 [License](LICENSE) · [Third-party notices](public/THIRD_PARTY.txt) · [ShieldCN badge sources](docs/badges/sources.txt)
-
-## Operational intelligence
-
-Start with [the agent contract](CONTRACT.md). Run `node tools/eil.mjs search "observed problem"` then `node tools/eil.mjs show ID` from the checkout. Follow the skill path and the originating intervention records. [Machine-readable registry](intelligence/manifest.json)
