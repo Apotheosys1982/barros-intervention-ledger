@@ -16,3 +16,9 @@
 | Lucide generated build-time client directive warnings. | Retained the packaged library and checked the client-only output. | Both engines rendered controls and completed interaction checks. |
 
 **Acceptance.** Automated browser checks and historical acceptance of another product do not establish device acceptance for the ledger. Human review remains independent.
+
+## Production reconciliation · v1.0.1
+
+- The original public tag 7c11163 restored independently from GitHub and a Git bundle. The public clone rebuilt identically, rejected duplicate input and round-tripped a disposable test entry. The test entry stayed outside the release.
+- The first Netlify comparison failed for HTML. The host inserted a comment and a public HUD script. The site settings were changed to disable the HUD and badge. The residual hosting comment has a pinned SHA-256 digest. The corrected verifier accepted the first deployment after this change and matched all 19 files. Scripts and other changes still cause the check to fail.
+- The patch updates release links and the verifier. Check production.json and the browser results attached to the latest release for final publication evidence.

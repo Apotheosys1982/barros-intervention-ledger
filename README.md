@@ -2,7 +2,7 @@
 
 [![Start here](docs/badges/start.svg)](https://barros-intervention-ledger.netlify.app/) [![Read architecture](docs/badges/design.svg)](docs/ARCHITECTURE.md) [![Verify recovery](docs/badges/restore.svg)](docs/RECOVERY.md)
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.0.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.0.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 

@@ -23,15 +23,42 @@ async function get(path) {
 const live = JSON.parse((await get("version.json")).toString());
 assert.deepEqual(live, expected);
 const checked = [];
+const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");
+const transport = { hostingCommentRemoved: false };
 for (const [file, digest] of Object.entries(expected.files)) {
   const bytes = await get(file === "index.html" ? "/" : file);
-  const hash = createHash("sha256").update(bytes).digest("hex");
+  let hash = sha(bytes);
+  if (file === "index.html") {
+    transport.receivedHTML = hash;
+    if (hash !== digest) {
+      // Only the exact three host-inserted comment lines at this position.
+      const lines = bytes.toString("latin1").split("\n");
+      const comment = Buffer.from(
+        lines.splice(4, 3).join("\n") + "\n",
+        "latin1",
+      );
+      transport.commentSHA256 = sha(comment);
+      assert.equal(
+        transport.commentSHA256,
+        "0f41bdbb740efb03c93df0c79ca87319c75587c3f4e8e54444e18bae4fb81982",
+        "Unexpected HTML transformation",
+      );
+      transport.hostingCommentRemoved = true;
+      hash = sha(Buffer.from(lines.join("\n"), "latin1"));
+    }
+  }
   assert.equal(hash, digest, file);
   checked.push(file);
 }
 console.log(
   JSON.stringify(
-    { site: base.href, checkedAt: new Date().toISOString(), ...live, checked },
+    {
+      site: base.href,
+      checkedAt: new Date().toISOString(),
+      ...live,
+      transport,
+      checked,
+    },
     null,
     2,
   ),

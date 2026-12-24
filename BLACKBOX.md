@@ -1,6 +1,6 @@
-# BLACKBOX · BARROS-EIL-001 · v1.0.0
+# BLACKBOX · BARROS-EIL-001 · v1.0.1
 
-December 24, 2026 · Application qualification. [Production evidence and recovery assets](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.0) accompany the release. The receipt here covers the prepublication run. The deployed commit belongs in the separate [manifest](https://barros-intervention-ledger.netlify.app/version.json).
+December 24, 2026 · Application qualification. [Production evidence and recovery assets](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.1) accompany the release. The receipt here covers the prepublication run. The deployed commit belongs in the separate [manifest](https://barros-intervention-ledger.netlify.app/version.json).
 
 | Check | Result |
 |---|---|
@@ -14,3 +14,7 @@ December 24, 2026 · Application qualification. [Production evidence and recover
 | Performance | [Raw observations](verification/browser.json). Local preview, fresh contexts, single runs. First contentful paint 80–140 ms in Chrome and 54–159 ms in WebKit. Resource transfer about 756 kB excluding navigation. Results depend on the computer, engine and network. |
 
 The editorial and credential screens reduce publication risk. They cannot prove the accuracy of every private source. Historical product tests were not rerun. Phone dimensions and touch were emulated. Physical iPhone, installed app behavior and third-party social preview caches remain unconfirmed. See [method](docs/SOURCES.md), [ledger](LEDGER.md) and [reproduction steps](docs/RECOVERY.md).
+
+## Publication check
+
+The table and local timings describe the initial application build at 7c11163. On first deployment an HTML mismatch led to the v1.0.1 verifier correction described in [the ledger](LEDGER.md). Data, tests, layout and controls are unchanged. The site verifier records the raw HTML digest separately and only normalizes the exact pinned Netlify comment. Other files require byte equality. The v1.0.1 release assets contain the final recovery and live runs.

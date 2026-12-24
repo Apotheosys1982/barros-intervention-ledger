@@ -1,14 +1,14 @@
 # Recovery and publication
 
-Use Node 22.22, npm 10 and Git. The tag and release artifacts are available on [GitHub](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.0). Clone the repository, or verify SHA256SUMS for the release assets and use the self-contained Git bundle.
+Use Node 22.22, npm 10 and Git. The tag and release artifacts are available on [GitHub](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.0.1). Clone the repository, or verify SHA256SUMS for the release assets and use the self-contained Git bundle.
 
 ```sh
 git clone https://github.com/Apotheosys1982/barros-intervention-ledger.git ledger
 # Alternative in a fresh directory after downloading the assets
 # shasum -a 256 -c SHA256SUMS
-# git clone barros-intervention-ledger-v1.0.0.bundle ledger
+# git clone barros-intervention-ledger-v1.0.1.bundle ledger
 cd ledger
-git checkout --detach v1.0.0
+git checkout --detach v1.0.1
 npm ci
 npm test
 npm run build
@@ -31,3 +31,5 @@ For local screenshots set SHOTS to a directory outside the repository. A source 
 2. For an authorized release only, use the existing barros-intervention-ledger site. Keep the previous deploy ID and tagged build. Authenticate outside the repository. Verify the linked project, then deploy only dist with the Netlify CLI using `netlify deploy --site barros-intervention-ledger --prod --dir=dist --no-build`. No automatic Git publishing is assumed.
 3. From the tagged build run `node scripts/verify-site.mjs`, then `npm run browser -- https://barros-intervention-ledger.netlify.app` and repeat with ENGINE=webkit. Confirm the public GitHub tag, main revision, release links and [manifest](https://barros-intervention-ledger.netlify.app/version.json) agree. Attach the production receipt, checksums and recovery bundle to the release.
 4. On failure stop promotion. Restore the previous good deploy via Netlify’s deploy history or rebuild and deploy its verified tag. On a first deployment without a previous build, withdraw the broken deploy or ship a verified corrective revision. Keep a ledger entry, preserve prior tags and repeat verification.
+
+Leave the public HUD and badge disabled. The production verifier accommodates one pinned three-line Netlify HTML comment. If this changes, inspect the actual bytes and the site settings before considering any change to the pinned digest. Do not strip arbitrary markup.

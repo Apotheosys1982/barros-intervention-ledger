@@ -1001,8 +1001,8 @@ function App() {
       <footer className="shell">
         <Logo />
         <a href="#evidence">Evidence guide</a>
-        <a href={repo + "/releases/tag/v1.0.0"}>
-          v1.0.0 <ExternalLink />
+        <a href={repo + "/releases/tag/v1.0.1"}>
+          v1.0.1 <ExternalLink />
         </a>
         <a href="/records.json" download>
           Dataset <Download />
