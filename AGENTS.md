@@ -1,3 +1,7 @@
+## Surface edition · v1.3.2
+
+Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Published engineering records only. A procedure entry does not certify an application. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
+
 # Maintaining the BARROS Engineering Intervention Ledger
 
 John P. Barros III owns strategic direction and acceptance. Separate attributed decisions, implementation work, tests and human acceptance. Cite the intervention or source behind each change. Record failures and corrections in LEDGER.md.

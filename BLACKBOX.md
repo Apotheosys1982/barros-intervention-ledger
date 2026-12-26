@@ -1,3 +1,9 @@
+## Engineering Intervention Ledger v1.3.2 · Surface verification
+
+[Open the verification record](docs/surface/BLACKBOX.json). Registry validation and browser checks for intervention navigation, record links and layouts. Published engineering records only. A procedure entry does not certify an application.
+
+The earlier records below retain their original scope.
+
 # BLACKBOX · v1.3.1 · December 25, 2026
 
 - EIL-131 records a session-only stop, automatic restart and subsequent authorized pause. The [follow-up](verification/service-lifecycle.json) checked the effective override and unloaded job, with 29 process and port samples over 16 seconds. VPN disconnect and reboot were outside scope.

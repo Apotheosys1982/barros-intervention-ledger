@@ -1,0 +1,39 @@
+{
+  "work": "BRS-SURFACE-ROLLOUT-002",
+  "product": "Engineering Intervention Ledger",
+  "version": "v1.3.2",
+  "upstream": "24433fa9c29d22a7587a485d354c980695f2f256",
+  "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
+  "url": "https://barros-intervention-ledger.netlify.app/",
+  "netlify": "6b30460c25ac81618c7b59f1",
+  "verifiedFiles": 24,
+  "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
+  "publicChecks": {
+    "desktop": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "registry and deep-linked record"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "e623dd6a50a0c0ac97396a16628f0091cb1d7198420d1d4d23541990a8b94b4c"
+    },
+    "mobile": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "registry and deep-linked record"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "7c2854e242576a54faa220a3d42b9b5589a86f7067f5f44494e69185e132034a"
+    }
+  },
+  "local": "Registry validation and browser checks for intervention navigation, record links and layouts.",
+  "boundaries": "Published engineering records only. A procedure entry does not certify an application.",
+  "notExercised": [
+    "Physical iPhone",
+    "Existing device cache migration",
+    "Screen reader"
+  ],
+  "buildCommit": "4c415e8ddd393b051b80532aa222285185f8e0d1"
+}

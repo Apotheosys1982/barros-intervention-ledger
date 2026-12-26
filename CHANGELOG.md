@@ -1,3 +1,9 @@
+## What’s new in Engineering Intervention Ledger v1.3.2
+
+Find an intervention and open its permanent record. The updated navigation and theme controls preserve record identifiers and the procedure registry.
+
+Published engineering records only. A procedure entry does not certify an application.
+
 # What’s new in BARROS Engineering Intervention Ledger v1.3.1
 
 [VoiceForge intervention EIL-131](https://barros-intervention-ledger.netlify.app/#record/EIL-131) · [Service lifecycle procedure](https://barros-intervention-ledger.netlify.app/#procedure/service-lifecycle) · [Sanitized observation](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.3.1/verification/service-lifecycle.json)

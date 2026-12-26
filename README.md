@@ -1,8 +1,16 @@
 # BARROS Engineering Intervention Ledger
 
+[![Engineering Intervention Ledger v1.3.2](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.2) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+
+Find an intervention and open its permanent record. The updated navigation and theme controls preserve record identifiers and the procedure registry.
+
+![Engineering Intervention Ledger public view](docs/surface/desktop.webp)
+
+Published engineering records only. A procedure entry does not certify an application.
+
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.2](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.2) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
