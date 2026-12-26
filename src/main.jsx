@@ -150,6 +150,7 @@ function Header({ page, onSearch }) {
               <Command size={15} /> K
             </span>
           </button>
+          <input type="checkbox" role="switch" class="sf-mode" title="Toggle color theme" aria-label="Alternate color theme" />
           <Github />
           <button
             aria-label="Menu"
