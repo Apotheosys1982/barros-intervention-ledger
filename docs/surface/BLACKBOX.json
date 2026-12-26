@@ -5,7 +5,7 @@
   "upstream": "24433fa9c29d22a7587a485d354c980695f2f256",
   "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
   "url": "https://barros-intervention-ledger.netlify.app/",
-  "netlify": "6b30460c25ac81618c7b59f1",
+  "netlify": "6b3049a3cf6a4e7e88059b5f",
   "verifiedFiles": 24,
   "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
   "publicChecks": {
@@ -35,5 +35,19 @@
     "Existing device cache migration",
     "Screen reader"
   ],
-  "buildCommit": "4c415e8ddd393b051b80532aa222285185f8e0d1"
+  "buildCommit": "4c415e8ddd393b051b80532aa222285185f8e0d1",
+  "initialDeployment": "6b30460c25ac81618c7b59f1",
+  "checkedProductionHeaders": {
+    "/*": {
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "no-referrer",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+    },
+    "/assets/*": {
+      "Cache-Control": "public,max-age=31536000,immutable"
+    }
+  },
+  "tag": "d5ce046fd4155e2f95c86de7af9ef004ee055cc1",
+  "correction": "The initial static upload omitted the project content security and immutable asset cache rules. Republished from the project with its Netlify configuration.",
+  "recovery": "Deploy from the tagged project root using the reviewed build, Netlify configuration and applicable functions. Check launch, behavioral endpoints and headers in addition to the file list. Verify the policy on the root and the cache lifetime on a hashed stylesheet."
 }

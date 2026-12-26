@@ -1,3 +1,7 @@
+## Verified Netlify deployment
+
+The initial static upload omitted the project content security and immutable asset cache rules. Republished from the project with its Netlify configuration. All 24 application files remained byte-identical. Fresh desktop and mobile checks passed. The live root policy and the hashed stylesheet cache directive match the project configuration.
+
 ## Engineering Intervention Ledger v1.3.2 · Surface verification
 
 [Open the verification record](docs/surface/BLACKBOX.json). Registry validation and browser checks for intervention navigation, record links and layouts. Published engineering records only. A procedure entry does not certify an application.
