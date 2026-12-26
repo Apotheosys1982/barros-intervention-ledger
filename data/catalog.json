@@ -120,6 +120,11 @@
       "Public workspace suspension",
       "Keep public handoffs visibly disabled until the operator changes the instruction. Remove destinations and discard legacy activation data.",
       "Try a stale bookmark, keyboard activation and pointer or touch at every registered entry. Check for unintended navigation and requests."
+    ],
+    [
+      "Service lifecycle control",
+      "Distinguish a one-time shutdown from a reversible startup change. Preserve the operator’s chosen duration and restoration path.",
+      "Challenge a stopped service with startup still enabled. Verify the override separately from closed listeners, then recheck after a real login before claiming persistence."
     ]
   ],
   "competencies": [
@@ -405,6 +410,13 @@
       "Interpretation",
       "Scope the evidence before execution",
       "A test can only reject omissions if the intended product list exists independently."
+    ],
+    [
+      "EIL-038",
+      "EIL-131",
+      "Interpretation",
+      "Recovery and intentional shutdown",
+      "Supervision can restore an unavailable service. It must also respect an operator’s decision to leave that service off."
     ]
   ],
   "studies": [

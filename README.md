@@ -2,25 +2,29 @@
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
 ![Engineering Intervention Ledger](public/share.png)
 
+## Why a stopped service came back
+
+[VoiceForge · EIL-131](https://barros-intervention-ledger.netlify.app/#record/EIL-131) documents a login job that resumed Tailscale status checks after a restart. The [service lifecycle procedure](skills/eil-service-lifecycle/SKILL.md) checks both startup policy and observed activity. [View the sanitized receipt](verification/service-lifecycle.json).
+
 ## One URL can hide a second product
 
-[The app behind the same URL](https://barros-intervention-ledger.netlify.app/#study/6) follows John’s corrections from the original ClaimsForge trial through the missed deployment coverage. The latest edition adds 16 decisions, updates four evidence records and checks Remote Gateway, the embedded ClaimsForge sandbox and Lex 4i separately. Inspect the [coverage contract](docs/WORKSPACES.md) and [browser observations](verification/surfaces.json).
+[The app behind the same URL](https://barros-intervention-ledger.netlify.app/#study/6) follows John’s corrections from the original ClaimsForge trial through the missed deployment coverage. The December 24 edition added 16 decisions, updated four evidence records and checked Remote Gateway, the embedded ClaimsForge sandbox and Lex 4i separately. Inspect the [coverage contract](docs/WORKSPACES.md) and [browser observations](verification/surfaces.json).
 
 ## Functional integrity
 
 When a demo succeeds but the standalone application cannot process a new input, start with the [functional integrity skill](skills/eil-functional-integrity/SKILL.md) and [acceptance contract](docs/ACCEPTANCE.md). The [Gateway test harness](https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/tools/qualify.mjs) consumes this interface.
 
-## Operational intelligence · v1.3.0
+## Operational intelligence · v1.3.1
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-29 diagnostic procedures and 29 agent skills connect the 130 source records to 24 prevention policies. Search a checkout without installing anything beyond Node 22.
+30 diagnostic procedures and 30 agent skills connect the 131 source records to 25 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -34,13 +38,13 @@ Read the matched skill and its source evidence before acting. Two independently 
 - [Fieldnote and CognitionForge](https://barros-intervention-ledger.netlify.app/#record/EIL-077) · Who decides whether a generated answer reaches the user?
 - [VoiceForge](https://barros-intervention-ledger.netlify.app/#record/EIL-047) · What changed when the keyboard opened on a real phone?
 - [ClaimsForge](https://barros-intervention-ledger.netlify.app/#record/EIL-108) · What does a recovery receipt actually prove?
-- [Five case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
+- [Six case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
 
-## Coverage · December 24, 2026
+## Coverage · December 25, 2026
 
-130 entries across 32 project and workstream labels. Dated evidence runs from May 4 to December 24, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 52 entries expand coverage.
+131 entries across 32 project and workstream labels. Dated evidence runs from May 4 to December 25, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
 
-The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 245 record associations. The [24 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [38 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
+The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 248 record associations. The [25 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [39 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
 ## Run locally
 

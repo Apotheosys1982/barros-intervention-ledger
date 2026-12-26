@@ -607,7 +607,9 @@ function Record({ r }) {
             <a href={r.url} target="_blank" rel="noreferrer">
               {r.url.includes("/EI-REC-001/")
                 ? "Rebuild receipt"
-                : "Project context"}{" "}
+                : r.url.endsWith("/service-lifecycle.json")
+                  ? "Service check receipt"
+                  : "Project context"}{" "}
               <ExternalLink />
             </a>
           )}

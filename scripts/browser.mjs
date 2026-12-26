@@ -115,6 +115,7 @@ try {
       "study/1",
       "study/6",
       "record/EIL-130",
+      "record/EIL-131",
       "projects",
       "evidence",
       "record/EIL-108",
@@ -122,6 +123,17 @@ try {
       await p.goto(base + "/#" + route);
       await check(route.replace("/", "_"));
       assert((await p.locator("main a").count()) > 0);
+      if (route === "record/EIL-131") {
+        assert.match(
+          await p.locator(".split").innerText(),
+          /Reboot behavior remains untested/,
+        );
+        await click('.split a[href="#procedure/service-lifecycle"]');
+        await p
+          .getByRole("heading", { name: /Check why a stopped service/ })
+          .waitFor();
+        await check("lifecycle");
+      }
       if (route === "study/6") {
         const map = p.locator(".coverage");
         await map.scrollIntoViewIfNeeded();

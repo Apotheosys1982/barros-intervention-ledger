@@ -1,3 +1,13 @@
+# What’s new in BARROS Engineering Intervention Ledger v1.3.1
+
+[VoiceForge intervention EIL-131](https://barros-intervention-ledger.netlify.app/#record/EIL-131) · [Service lifecycle procedure](https://barros-intervention-ledger.netlify.app/#procedure/service-lifecycle) · [Sanitized observation](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.3.1/verification/service-lifecycle.json)
+
+An earlier shutdown stopped VoiceForge for the session. The next login launched its supervisor again. John requested a reversible pause while the service is unused. The new procedure asks how long the shutdown should last and checks startup policy separately from process state.
+
+- The public record covers the Tailscale status calls and the independent VPN reconnect setting. No private network identifiers or raw logs are included.
+- A negative control rejects a quiet service with startup still enabled. The check also rejects missing or insufficient observations.
+- The pause was verified in the current session. Persistence through a subsequent login or reboot remains untested. The new agent skill is proposed pending an independent trial.
+
 # What’s new in BARROS Engineering Intervention Ledger v1.3.0
 
 [Read the new case study](https://barros-intervention-ledger.netlify.app/#study/6) · [ClaimsForge correction](https://barros-intervention-ledger.netlify.app/#record/EIL-130) · [Browser evidence](https://barros-intervention-ledger.netlify.app/coverage.json)

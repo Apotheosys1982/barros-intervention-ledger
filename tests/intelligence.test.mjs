@@ -65,7 +65,7 @@ test("replay frozen trials and compare both arms", () => {
     execFileSync(process.execPath, ["regressions/replay.mjs"]),
   );
   const frozen = read("verification/experiment.json");
-  const rankings = read("verification/rankings-130.json");
+  const rankings = read("verification/rankings-131.json");
   assert.deepEqual(
     x.cases.map((c) => c.ranking),
     rankings,

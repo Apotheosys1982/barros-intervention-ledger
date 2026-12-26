@@ -6,7 +6,7 @@ The Intervention Ledger owns the reviewed interventions, standards, diagnostic p
 
 | Source | Role |
 |---|---|
-| [records](../data/records.json) and [catalog](../data/catalog.json) | Source evidence and 21 standards. Each standard supplies a policy and preventive regression check. |
+| [records](../data/records.json) and [catalog](../data/catalog.json) | Source evidence and registered standards. Each standard supplies a policy and preventive regression check. |
 | [patterns](../intelligence/patterns.json) and [schema](../schemas/pattern.schema.json) | Versioned problem statements, symptoms, candidate mechanisms, applicability, exclusions, source needs, diagnostic and corrective procedures, verification, check labels and history. |
 | [compiler](../tools/registry.mjs) | Resolves origins, project scope, evidence levels, policy IDs and skill paths. Requires coverage or a reason to retain evidence only. |
 | [manifest](../intelligence/manifest.json) and [inventory](../intelligence/inventory.json) | Generated records and indexes by problem, symptom, project, skill, policy and intervention. The inventory pins supporting file hashes. Paths resolve from the checkout root. |
@@ -44,3 +44,9 @@ An authorized CognitionForge host can import ledgerProvider from tools/provider.
 ## Product coverage
 
 For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.
+
+## Service lifecycle
+
+Start with `node tools/eil.mjs search "Tailscale keeps reopening after a shutdown"`. The [procedure](../skills/eil-service-lifecycle/SKILL.md) distinguishes a session stop, a reversible pause and a later restart check. Never infer permission to disable automatic startup from a one-time stop.
+
+The read-only [assessor](../tools/service-lifecycle.mjs) takes a sanitized observation and a positive minimum duration in seconds. Select the window to span multiple expected polling intervals. The [historical receipt](../verification/service-lifecycle.json) is a worked example. A quiet interval and a disabled override are both required for pauseVerified. This evaluates supplied observations only. It does not execute a service change, establish sole causation, measure resource savings or certify post-login behavior.

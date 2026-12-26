@@ -1,0 +1,12 @@
+{
+  "record": "EIL-131",
+  "observedAt": "2026-12-25T20:00:04-08:00",
+  "durationSeconds": 16,
+  "samples": 29,
+  "disabledOverride": true,
+  "jobLoaded": false,
+  "supervisorSeen": false,
+  "listenerSeen": false,
+  "statusPollSeen": false,
+  "scope": "Read-only macOS spot checks. Process snapshots can miss short-lived calls. No reboot or VPN disconnect performed."
+}

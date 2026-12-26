@@ -86,5 +86,23 @@
       "Public workspace suspension"
     ],
     "parent": "8f14caba3cc777fd3973ec1ef242bc2565f37c0e"
+  },
+  {
+    "reason": "Record the VoiceForge restart after a session shutdown and the subsequent temporary startup override.",
+    "source": "December 25, 2026 · operator correction and sanitized macOS observations",
+    "add": [
+      "EIL-131"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "service-lifecycle",
+        "1.0.0"
+      ]
+    ],
+    "policies": [
+      "Service lifecycle control"
+    ],
+    "parent": "2cb5c050589c86a784718ac07053f4bc7e5b1a65"
   }
 ]

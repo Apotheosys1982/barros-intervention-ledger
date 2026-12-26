@@ -1,14 +1,14 @@
 # Recovery and publication
 
-Use Node 22.22, npm 10 and Git. The tag and release artifacts are available on [GitHub](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.0). Clone the repository, or verify SHA256SUMS for the release assets and use the self-contained Git bundle.
+Use Node 22.22, npm 10 and Git. The tag and release artifacts are available on [GitHub](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.1). Clone the repository, or verify SHA256SUMS for the release assets and use the self-contained Git bundle.
 
 ```sh
 git clone https://github.com/Apotheosys1982/barros-intervention-ledger.git ledger
 # Alternative in a fresh directory after downloading the assets
 # shasum -a 256 -c SHA256SUMS
-# git clone barros-intervention-ledger-v1.3.0.bundle ledger
+# git clone barros-intervention-ledger-v1.3.1.bundle ledger
 cd ledger
-git checkout --detach v1.3.0
+git checkout --detach v1.3.1
 node tools/eil.mjs search "long speech synthesis"
 npm ci
 npm run registry

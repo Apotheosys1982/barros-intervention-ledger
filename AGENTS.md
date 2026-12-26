@@ -19,3 +19,7 @@ Apply [functional integrity](docs/ACCEPTANCE.md) before claiming a workflow. Kee
 ## Product coverage
 
 For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](docs/WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.
+
+## Service lifecycle
+
+For a service that returns after shutdown, consult [EIL-131](skills/eil-service-lifecycle/SKILL.md). Record the requested duration, active supervisor and effective startup settings separately. Preserve unrelated network access and user work. A reversible pause and a later reboot test are distinct claims.

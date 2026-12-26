@@ -2872,5 +2872,29 @@
     "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.4/ui/main.jsx",
     "checkpoint": "58fcf9d",
     "source": "December 24 · sanitized operator review and Gateway rc.4 · ui/main.jsx"
+  },
+  {
+    "id": "EIL-131",
+    "at": "2026-12-25",
+    "type": "Decision",
+    "project": "VoiceForge",
+    "title": "Why VoiceForge returned after shutdown",
+    "category": "Operations",
+    "issue": "The December 24 shutdown closed VoiceForge’s servers for that session. After the Mac restarted, its login job launched the supervisor again. John reported that Tailscale would not stay closed.",
+    "decision": "John was comfortable with automatic startup once it was explained. He asked for a temporary pause to conserve resources on an 8 GB MacBook Neo while VoiceForge was idle.",
+    "reasoning": "The shutdown check covered running processes and open ports but omitted the policy that starts them at login. The supervisor repeatedly invoked Tailscale. A separate VPN reconnect policy was also enabled, so the observations do not establish a single cause for every reconnection.",
+    "result": "The login job was disabled with a reversible override and unloaded without deleting its configuration. Both listeners closed. The initial 15-second observation found no further calls. A later check confirmed the override and found no activity in 29 samples over 16 seconds. Reboot behavior remains untested.",
+    "standard": "Service lifecycle control",
+    "competencies": [
+      "Resource governance",
+      "Operational analysis",
+      "Software verification"
+    ],
+    "status": "Verified",
+    "outcome": "Tested",
+    "source": "December 25 operator decision · service manager, process and listener checks · sanitized EIL-131 receipt",
+    "checkpoint": null,
+    "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.3.1/verification/service-lifecycle.json",
+    "observation": "A user-initiated VPN disconnect was followed by a start request about 1.5 seconds later. Three observed status processes had the VoiceForge supervisor as their parent. Tailscale remained connected after the service stopped. No VPN settings were changed in this correction."
   }
 ]

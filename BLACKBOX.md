@@ -1,3 +1,10 @@
+# BLACKBOX · v1.3.1 · December 25, 2026
+
+- EIL-131 records a session-only stop, automatic restart and subsequent authorized pause. The [follow-up](verification/service-lifecycle.json) checked the effective override and unloaded job, with 29 process and port samples over 16 seconds. VPN disconnect and reboot were outside scope.
+- 91/91 local checks passed. The assessor rejected a quiet job with startup enabled, outstanding activity, missing observations and insufficient sampling. All 30 procedure discovery checks passed. [Replay rankings](verification/rankings-131.json) preserve the three original winners. No new independent agent trial.
+- [Local browser results](verification/browser-131.json) cover Chrome and WebKit at five widths including the record and procedure. Six public workspace observations were repeated. These are browser checks, without physical-device qualification.
+- The [release](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.1) carries the recovery and deployed-build receipts.
+
 # BLACKBOX · v1.3.0 · December 24, 2026
 
 [Release artifacts](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.0) · [Local browser results](verification/browser-130.json) · [Public observations](verification/surfaces.json)

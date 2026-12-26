@@ -1,4 +1,4 @@
-# Evidence guide · December 24, 2026
+# Evidence guide · December 25, 2026
 
 The unit of analysis is a dated decision, correction or review finding. An operator instruction establishes what John requested. It cannot establish implementation or acceptance by itself. An entry may summarize events after its representative date. Dates are Pacific local time and retain source precision. The record count includes repeat requests, reviews and historical directions. It is unsuitable as a defect rate or a score of personal ability.
 
@@ -48,3 +48,7 @@ These are paraphrased decisions and reviewed outcomes, not a count of individual
 | Missed ClaimsForge attribution | 130 | Direct operator correction and fresh [public surface checks](WORKSPACES.md). The omission was in coverage reporting. No claim that a live link still worked. |
 
 The report’s earlier warnings already appear under readiness and continuity (059, 066, 069, 077), cache reuse (075) and release alignment (072, 078). They remain the same records. The pilot deliberately changed a proposed quantity after OCR. The actual reader produced the correct quantity. A later private ClaimsForge 0.5.0 receipt corroborates standalone checks. The public Gateway evidence is the distributable reference. Public technical summaries exclude private messages, source and operational identifiers.
+
+## December 25 · VoiceForge
+
+EIL-131 uses the operator’s clarification, private service definition, supervisor code inspection, process ancestry, the service manager’s effective override, listener checks and the [sanitized observation](../verification/service-lifecycle.json). The reporting date is the correction day. The first shutdown was the preceding day. The private records stay outside the repository. The public receipt covers a later observation of the current session. A status call is insufficient to prove the cause of a VPN reconnect, and a configured override is insufficient to prove what will happen at the next login.

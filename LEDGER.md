@@ -1,3 +1,11 @@
+# December 25, 2026 · VoiceForge service lifecycle · EIL-131
+
+The earlier stop was verified at process and socket level. I left the automatic login policy in place and did not explain the scope of the stop. John questioned why VoiceForge was active again, confirmed that automatic startup was acceptable in principle and requested a reversible pause for resource conservation.
+
+The supervisor had started after reboot and was observed repeatedly calling Tailscale. VPN On Demand was independently enabled. Another daemon needed login. The evidence supports identifying the caller but cannot assign every tunnel restart to it. The authorized correction disabled the service-manager job and unloaded it while retaining its definition. Private connectivity was left alone.
+
+The Ledger now rejects a current-session stop as proof of an ongoing pause when the startup override is missing. Recheck after a natural login or restart. No restart was requested or performed for qualification. This edition changed the lower ranks of one saved search. The original three winning procedures and scores, historical agent receipt and earlier ranking snapshot are unchanged.
+
 # December 24, 2026 · Product coverage · v1.3.0
 
 - The operator caught a missing ClaimsForge attribution. The release account followed a deployment name. Entering the embedded workspace does not change the URL. Added product-specific scope, a real entry action and tests for missing and relabeled observations.
