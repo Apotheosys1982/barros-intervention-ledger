@@ -1,3 +1,9 @@
+## BRS-VIS-002 · Open · December 26, 2026
+
+**The operator rejected the result even after the build could be reproduced.** EIL-133 records the original rendering deviation, EIL-134 the repeated failure to carry forward the entire production process, and EIL-135 the public delivery failure. Keep all three identities. Read the [full engineering account](docs/VIS-002.md) and [reviewer contract](docs/INHERITANCE.md).
+
+A restored build did not resolve the visual complaint. The owner had to repeat the objective after receiving build, navigation and deployment reports. Future projects must recover the production inputs, verify their contribution to the assembled result, compare the delivered experience with its historical floor and declared quality target, and record a separate human decision. The new diagnostic revision is proposed. No production promotion or acceptance has been recorded.
+
 ## What’s new in BARROS Engineering Intervention Ledger v1.4.1
 
 [EIL-135](https://barros-intervention-ledger.netlify.app/#record/EIL-135) connects the Residence 001 public launch failure to EIL-132 and EIL-134. Recover the delivery behavior along with the engine. The release and inheritance procedures now require an anonymous launch, recovery from interruption, actual interaction and downloaded release agreement for public demos.

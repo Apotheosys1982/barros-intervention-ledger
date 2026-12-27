@@ -194,5 +194,23 @@
     ],
     "policies": [],
     "parent": "b9428d80c25518cc5af705d0434f9346e286243e"
+  },
+  {
+    "reason": "Document recurrence across source recovery, production inheritance, visual criticism, operator oversight and direct delivery.",
+    "source": "BRS-VIS-002 · engineering comparison and operator rejection after first recovery",
+    "add": [],
+    "revise": [
+      "EIL-133",
+      "EIL-134",
+      "EIL-135"
+    ],
+    "procedures": [
+      [
+        "architectural-inheritance",
+        "1.3.0"
+      ]
+    ],
+    "policies": [],
+    "parent": "5911a1ef01328725f4faccfab8465f8cc9813e10"
   }
 ]

@@ -638,12 +638,13 @@
         "EIL-111",
         "EIL-112",
         "EIL-114",
-        "EIL-128"
+        "EIL-128",
+        "EIL-135"
       ],
-      "The team developed lighting, materials and optics across successive Spatial releases. Solace Arroyo brought them together in a house. John P. Barros III asked Codex to change the property and retain the accumulated rendering capability.",
-      "Codex reported that scene assumptions were embedded in the renderer. It built a separate shader, lighting path and furniture generator for Residence 001. The implementation account acknowledged missing systems. John rejected the result in visual review and directed the team to separate engine ownership from scene content across BARROS.",
-      "The earlier rules asked teams to find the owner and exercise a workflow. They left a gap between those checks. A second project could acknowledge the owner and still compute the result elsewhere. John required one versioned capability, independent consumers and evidence that each result actually depends on the shared implementation.",
-      "BRS-ARCH-001 reported no pixel changes across fourteen matched Arroyo comparisons. Local Residence recovery covered three views. These controls establish preservation and repeatability. BRS-ARCH-002 still requires cumulative integration, physical comparisons and executive visual review. The incident remains open."
+      "John P. Barros III asked for a different house built with the full Solace Arroyo production process, then refined beyond it. Codex initially replaced important parts of the workflow. The operator reported a suspended shrub, weak surface relief and unconvincing light, furniture and planting. The mobile link also opened to a review gate and later stalled.",
+      "John rejected both the original presentation and the claim that sharing an engine was enough. He required the same working production template for future properties, preservation of the original, and photographic comparison against Backyard POV. He had to repeat those instructions after technical checks succeeded.",
+      "The release adapter and profile existed outside both recovery repositories. A generated plan masked a filename mismatch. The recovery branch rebuilt the exact offline file from 26 cold stages. Direct inspection then found flat cabinetry where the control contained appliances, tile and joinery. The revised kit centralizes assembly, renderer selection and geometry-bound illumination. Its first assembled review revealed a duplicate appliance despite a passing build.",
+      "Open. The user rejected the earlier visual result. The review branch is distinct from production. The external film was path traced offline. New captures and a low-sample physical comparison support criticism only. Independent visual review, a third unrelated property, physical phone verification and operator acceptance remain outstanding."
     ]
   ]
 }

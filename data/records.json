@@ -2930,7 +2930,7 @@
     "issue": "A new property used a separate shader and simplified furnishings. Shared texture inputs and portions of the tracing code did not preserve the Arroyo rendering pipeline.",
     "decision": "Require consumers to resolve canonical engines by version and digest, isolate project data and verify actual runtime use in both the baseline and a second project.",
     "reasoning": "Scene calibration, resource rules and material bindings lived with the original demonstration. No release gate detected substitution before visual review.",
-    "result": "The first presentation was rejected. Extraction produced identical pixels across seven matched Arroyo cameras with existing light fields. This alone does not qualify a second property, native recomputation or visual acceptance.",
+    "result": "The first presentation was rejected. Extraction produced identical pixels across seven matched Arroyo cameras with existing light fields. This alone does not qualify a second property, native recomputation or visual acceptance. After the first recovery the operator still rated the result below Arroyo. Build reproducibility and a reusable production workflow are separate requirements. See EIL-134 for the subsequent investigation.",
     "standard": "Regression prevention",
     "competencies": [
       "Release engineering",
@@ -2941,7 +2941,8 @@
     "outcome": "Recorded",
     "source": "BRS-ESTATE-001, RF-CORE-013 and BRS-ARCH-001",
     "checkpoint": null,
-    "url": "https://github.com/Apotheosys1982/barros-spatial"
+    "url": "https://github.com/Apotheosys1982/barros-spatial",
+    "observation": "The operator reported a suspended shrub, weak plaster relief, repeated vegetation and rigid interiors. A later direct comparison found a bare work wall and simplified cabinetry where the control had separate doors, appliances, fixtures, tile and trim. These are review observations. The precise cause of each reported frame was not independently isolated."
   },
   {
     "id": "EIL-134",
@@ -2950,11 +2951,11 @@
     "project": "BARROS Spatial",
     "category": "Operations",
     "title": "When a Demonstration Is Mistaken for the Capability: Failure of Cumulative Architectural Inheritance",
-    "issue": "Critical systemic failure. Reuse of source fragments could pass for inheritance while a second project bypassed the qualified engine. Residence 001 exposed this gap during visual review.",
-    "decision": "John P. Barros III requires reusable production capabilities with independent consumers. Recover, resolve, consume, extend, verify and propagate. Require a fresh behavioral challenge before releasing an inheritance claim.",
-    "reasoning": "Earlier checks covered discovery, portability and executable evidence separately. No mandatory test connected an approved source to the output of two different consumers under changed inputs.",
-    "result": "Open. The Spatial campaign recorded matched Arroyo output and local Residence recovery. Executive review of the corrected property, wider consumer adoption and independent qualification remain outstanding. BRS-VIS-002 requires the same source entry, controls, asset treatment and delivery contract across properties, with independent photographic criticism. Visual acceptance remains open.",
-    "observation": "EIL-133 records the property incident. This follow-up establishes a cross-system prevention requirement. The rejection and implementation decisions are attributed to the operator review and engineering account. The follow-up review found that an engine import and changed pixels still allowed a separate player, packaging path and unreviewed visual result. The operator required direct reuse of the Solace Arroyo production template.",
+    "issue": "Critical recurrence. The owner requested every applicable Arroyo production capability by default in each new property, then improvements beyond that baseline. Codex substituted a separate path, recovered the engine, then concentrated on proof of execution while content, lighting and visual quality remained incomplete. The operator had to restate the same requirement across successive deliveries.",
+    "decision": "John P. Barros III directed Codex to leave the original Arroyo unchanged. Extend shared tooling first. Carry forward the production template, asset quality, lighting, movement, optics and delivery. Apply Backyard POV as an output benchmark. Exclude simulated blinking. Reject inferior assemblies and withhold promotion until independent visual review and operator approval.",
+    "reasoning": "A successful demonstration hid missing release adapters and a plan filename mismatch. The generic project could supply its own renderer. Matching a historical binary checked preservation. Pixel changes, navigation counts, hashes and a working link could all succeed while the new scene looked worse. A broad assembly label also cannot prove equivalent detail. The team lacked an enforced comparison of the assembled result against both the historical floor and the photographic target.",
+    "result": "Open. The operator rejected the earlier Residence result. Review changes recover the historical build, move the rendering and fitting logic into shared authorities and require geometry-bound lighting. The physical comparison, capability migration, full third-property demonstration, independent criticism, physical phone and operator decisions remain separate. No approval, main update or production deployment under this review.",
+    "observation": "Offline recovery required a consumer build file and profile absent from both public source trees. The compact compiler wrote Arroyo-compact.json while the consumer expected Arroyo.json. An old generated plan masked the dependency. A clean run reproduced all 26 compiler stages with zero hits and matched the released offline hash using existing npm dependencies. A later build rejected old twilight lighting for changed geometry. See the linked technical record for steps, branch scope, limitations and rejected shortcuts.",
     "standard": "Cumulative Architectural Inheritance",
     "competencies": [
       "Systems architecture",
@@ -2964,9 +2965,9 @@
     ],
     "status": "Documented",
     "outcome": "Partial",
-    "source": "BARROS-EIL-003 · EIL-133 · BRS-ARCH-001 · RF-CORE-013",
-    "checkpoint": "67ed32958232c146f5187dfbdb31eef335f10333",
-    "url": "https://github.com/Apotheosys1982/barros-spatial/blob/67ed32958232c146f5187dfbdb31eef335f10333/ARCH-001.md"
+    "source": "BRS-ESTATE-001, RF-CORE-013, BRS-ARCH-001/002, BRS-VIS-001/002 and operator follow-up · EIL-133/135",
+    "checkpoint": "1bc8911d8c6cbfb2bc5bee536694804d1cfee207",
+    "url": "https://github.com/Apotheosys1982/barros-spatial/blob/1bc8911d8c6cbfb2bc5bee536694804d1cfee207/VIS-002.json"
   },
   {
     "id": "EIL-135",
@@ -2979,7 +2980,7 @@
     "decision": "John P. Barros III required direct public access and reuse of the established Solace Arroyo delivery process. Retain explicit access boundaries for other products. Require a fresh browser action and matched GitHub recovery before closure.",
     "reasoning": "Engine checks covered scene output. They did not bind the public entry route, delivery loader, asset budget and real interaction to the same release. A correct renderer could still be unreachable. The exact cause on the reported phone is unknown.",
     "result": "Partial. Fresh emulated WebKit and desktop Chrome traversed the public terrace. Throttled Chrome recovered from a failed part. All seven production parts matched, and an anonymous GitHub download reproduced the hosted release files. Physical iPhone and photographic acceptance remain open.",
-    "observation": "The original document was 36,374,793 bytes before transfer encoding. The Arroyo site uses one verified scene file. Its packer also supports multiple parts. Residence adopted the pinned packer, adapted its loader and selected seven compressed parts totaling 9,225,988 bytes. The mobile profile reduces texture, shadow and display resolution.",
+    "observation": "The original document was 36,374,793 bytes before transfer encoding. The Arroyo site uses one verified scene file. Its packer also supports multiple parts. Residence adopted the pinned packer, adapted its loader and selected seven compressed parts totaling 9,225,988 bytes. The mobile profile reduces texture, shadow and display resolution. The operator rejected an unauthorized review gate on the public demo. The later hold on new production changes is a separate decision. An unfinished preview must never silently replace a previously public route.",
     "standard": "Public delivery inheritance",
     "competencies": [
       "Systems architecture",
