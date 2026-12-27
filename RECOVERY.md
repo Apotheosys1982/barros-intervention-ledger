@@ -1,3 +1,7 @@
+## v1.3.3
+
+Recover v1.3.3 in a fresh checkout, follow the existing locked build and browser procedure, and verify [EIL-132](https://barros-intervention-ledger.netlify.app/#record/EIL-132). Preserve Netlify header policies.
+
 ## Verified Netlify deployment
 
 Deploy from the tagged project root using the reviewed build, Netlify configuration and applicable functions. Check launch, behavioral endpoints and headers in addition to the file list. Verify the policy on the root and the cache lifetime on a hashed stylesheet.

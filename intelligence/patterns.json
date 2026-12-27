@@ -180,7 +180,7 @@
   {
     "id": "release-sync",
     "name": "The public site serves an older build",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-008",
       "EIL-011",
@@ -190,10 +190,12 @@
       "EIL-056",
       "EIL-070",
       "EIL-072",
-      "EIL-078"
+      "EIL-078",
+      "EIL-132"
     ],
     "policies": [
-      "Release synchronization"
+      "Release synchronization",
+      "Public application identity"
     ],
     "symptoms": [
       "stale deploy",
@@ -208,17 +210,22 @@
     "evidence": "Tag commit, dependency lock, build manifest and live entry URL",
     "diagnose": "Resolve the tag and final public URL. Compare served version and hashes to a clean build, including workers, sharing images and icons.",
     "correct": "Correct the first stale link or cache identity. Promote the qualified artifact once and preserve the prior deploy.",
-    "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection.",
+    "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection. Start at GitHub. Check desktop and mobile behavior, installed identity and social artwork against the initial response. Run the Surface negative controls.",
     "checks": [
       "Revision matches",
       "Asset checksums verified",
-      "Rollback available"
+      "Rollback available",
+      "Linked demo, mobile layout, install icons, launch path and link preview match the release"
     ],
     "qualification": "proposed",
     "history": [
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Check the five public presentation surfaces before release closure."
       }
     ]
   },

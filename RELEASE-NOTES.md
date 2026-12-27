@@ -1,3 +1,7 @@
+## What’s new in BARROS Engineering Intervention Ledger v1.3.3
+
+[Public identity and release checks](presentation/RELEASE.md) · EIL-132 adds mandatory icon, install, preview and repository verification to release synchronization. Historical trials are preserved.
+
 ## What’s new in Engineering Intervention Ledger v1.3.2
 
 Find an intervention and open its permanent record. The updated navigation and theme controls preserve record identifiers and the procedure registry.

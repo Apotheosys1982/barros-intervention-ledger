@@ -1,0 +1,30 @@
+{
+  "name": "BARROS Engineering Intervention Ledger",
+  "short_name": "Ledger",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-intervention-ledger.netlify.app/barros-192-4247f5082f.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-intervention-ledger.netlify.app/barros-512-7e745bdc2c.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-intervention-ledger.netlify.app/barros-512-7e745bdc2c.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

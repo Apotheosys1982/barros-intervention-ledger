@@ -1,3 +1,7 @@
+## What’s new in BARROS Engineering Intervention Ledger v1.3.3
+
+[Public identity and release checks](presentation/RELEASE.md) · EIL-132 adds mandatory icon, install, preview and repository verification to release synchronization. Historical trials are preserved.
+
 # December 25, 2026 · VoiceForge service lifecycle · EIL-131
 
 The earlier stop was verified at process and socket level. I left the automatic login policy in place and did not explain the scope of the stop. John questioned why VoiceForge was active again, confirmed that automatic startup was acceptable in principle and requested a reversible pause for resource conservation.

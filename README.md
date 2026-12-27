@@ -1,6 +1,6 @@
 # BARROS Engineering Intervention Ledger
 
-[![Engineering Intervention Ledger v1.3.2](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.2) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+[![Engineering Intervention Ledger v1.3.3](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.3) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
 
 Find an intervention and open its permanent record. The updated navigation and theme controls preserve record identifiers and the procedure registry.
 
@@ -10,7 +10,7 @@ Published engineering records only. A procedure entry does not certify an applic
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.2](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.2) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.3](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.3) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
@@ -32,7 +32,7 @@ When a demo succeeds but the standalone application cannot process a new input, 
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-30 diagnostic procedures and 30 agent skills connect the 131 source records to 25 prevention policies. Search a checkout without installing anything beyond Node 22.
+30 diagnostic procedures and 30 agent skills connect the 132 source records to 26 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -50,7 +50,7 @@ Read the matched skill and its source evidence before acting. Two independently 
 
 ## Coverage · December 25, 2026
 
-131 entries across 32 project and workstream labels. Dated evidence runs from May 4 to December 25, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
+132 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
 
 The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 248 record associations. The [25 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [39 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
@@ -74,3 +74,9 @@ Open [local preview](http://127.0.0.1:4876/). Use ⌘K or Ctrl+K to search, or o
 The [manifest](https://barros-intervention-ledger.netlify.app/version.json) publishes the deployed revision and SHA-256 digests. Only curated public records are distributed. Original communications and internal logs remain private.
 
 [License](LICENSE) · [Third-party notices](public/THIRD_PARTY.txt) · [ShieldCN badge sources](docs/badges/sources.txt)
+
+## Public presentation
+
+[Open Intervention Ledger](https://barros-intervention-ledger.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for Intervention Ledger](presentation/files/barros-card-2e8031054c.jpg)](https://barros-intervention-ledger.netlify.app/)

@@ -1,4 +1,4 @@
-## Surface edition · v1.3.2
+## Surface edition · v1.3.3
 
 Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Published engineering records only. A procedure entry does not certify an application. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
 
@@ -27,3 +27,7 @@ For shared deployments, reconcile products, hosts and entry actions before testi
 ## Service lifecycle
 
 For a service that returns after shutdown, consult [EIL-131](skills/eil-service-lifecycle/SKILL.md). Record the requested duration, active supervisor and effective startup settings separately. Preserve unrelated network access and user work. A reversible pause and a later reboot test are distinct claims.
+
+## Public presentation
+
+Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md) before closing any public release. Verify the linked demo, desktop and mobile task, installed identity, server-delivered social preview and GitHub presentation. Run the Surface negative controls and compare live bytes against the approved build. Preserve runtime ownership and private boundaries.

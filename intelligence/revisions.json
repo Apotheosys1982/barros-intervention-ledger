@@ -104,5 +104,23 @@
       "Service lifecycle control"
     ],
     "parent": "2cb5c050589c86a784718ac07053f4bc7e5b1a65"
+  },
+  {
+    "reason": "Record omitted public identity validation during the Surface rollout",
+    "source": "https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md",
+    "add": [
+      "EIL-132"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "release-sync",
+        "1.1.0"
+      ]
+    ],
+    "policies": [
+      "Public application identity"
+    ],
+    "parent": "799e7b646328513000080628e71a5d93449d07a8"
   }
 ]

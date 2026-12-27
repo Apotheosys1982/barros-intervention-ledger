@@ -125,6 +125,11 @@
       "Service lifecycle control",
       "Distinguish a one-time shutdown from a reversible startup change. Preserve the operator’s chosen duration and restoration path.",
       "Challenge a stopped service with startup still enabled. Verify the override separately from closed listeners, then recheck after a real login before claiming persistence."
+    ],
+    [
+      "Public application identity",
+      "Review the application, mobile view, installed identity, sharing card and repository together before closing a release.",
+      "Reject a missing tag, broken card URL, wrong icon dimensions or invalid manifest. Test the actual linked destination with a fresh browser."
     ]
   ],
   "competencies": [

@@ -1,3 +1,7 @@
+## v1.3.3 • BRS-SURFACE-PRESENTATION-003
+
+91 tests passed on the expanded registry. Replay confirmed the winning procedures and scores. The 131-record ranking remains archived. See verification/rankings-132.json and presentation/RELEASE.md.
+
 ## Verified Netlify deployment
 
 The initial static upload omitted the project content security and immutable asset cache rules. Republished from the project with its Netlify configuration. All 24 application files remained byte-identical. Fresh desktop and mobile checks passed. The live root policy and the hashed stylesheet cache directive match the project configuration.

@@ -1,3 +1,5 @@
+import present from "../presentation/install.mjs";
+present("dist");
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";

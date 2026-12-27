@@ -2896,5 +2896,28 @@
     "checkpoint": null,
     "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.3.1/verification/service-lifecycle.json",
     "observation": "A user-initiated VPN disconnect was followed by a start request about 1.5 seconds later. Three observed status processes had the VoiceForge supervisor as their parent. Tailscale remained connected after the service stopped. No VPN settings were changed in this correction."
+  },
+  {
+    "id": "EIL-132",
+    "at": "2026-12-26",
+    "type": "Decision",
+    "project": "BARROS Surface",
+    "title": "A working interface can still ship without a public identity",
+    "category": "Operations",
+    "issue": "BRS-SURFACE-ROLLOUT-002 qualified interface behavior without consistently checking what visitors see after sharing a link or adding the application to their home screen.",
+    "decision": "Require five presentation checks for every applicable public release. Follow the project link from GitHub and confirm the destination still represents that product before making changes.",
+    "reasoning": "A successful build and a visible page can hide incomplete initial HTML, stale previews and a shortcut that opens the wrong route. Counting hosts also includes obsolete links and shared consumers.",
+    "result": "BRS-SURFACE-PRESENTATION-003 adds a reusable release check and four negative controls. Device acceptance and third-party preview caches require separate observations.",
+    "standard": "Public application identity",
+    "competencies": [
+      "Release engineering",
+      "Software verification",
+      "UI/UX design"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "BRS-SURFACE-ROLLOUT-002 and BRS-SURFACE-PRESENTATION-003 · Surface presentation contract",
+    "checkpoint": null,
+    "url": "https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md"
   }
 ]
