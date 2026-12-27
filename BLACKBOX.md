@@ -83,3 +83,11 @@ The table and local timings describe the initial application build at 7c11163. O
 ## 1.3.4 · BRS-ARCH-001
 
 EIL-133 extends dependency-owner to 1.2.0. Local registry compiled. 91 tests passed, replay and build succeeded. Chrome and WebKit checked 1536, 390, 320, 768 and 1024 CSS pixels. The record describes a rejected visualization and a bounded renderer comparison, not completed portfolio acceptance.
+
+## 1.4.0 · BARROS-EIL-003
+
+Baseline f4a2edc had 133 records and passed 91 tests. Reviewed intake appended the governance decision with prior history preserved. The first replay detected one additional lower-ranked result. All earlier rankings remain in order and all original winners and scores are checked. The first WebKit pass exposed 30 pixels of procedure overflow at 320 pixels. Wrapping the long source address fixed the failure. Chrome and WebKit then exercised nine widths from 320 through 1536 and the original deep links.
+
+98 tests include discovery and six inheritance tests. The synthetic two-band kernel demonstrates the review protocol. No production rendering, independent agent trial, physical iPhone check, executive acceptance or ecosystem-wide enforcement follows from that result. See [limitations](docs/INHERITANCE.md) and the separate release receipt for production hashes. Gateway access remains suspended.
+
+The first live coverage run rejected Lex4I’s tinted disabled text on both viewports. A disabled-state color correction at bf2611d restored the original threshold. The same release check then passed with access still suspended. No threshold changes.

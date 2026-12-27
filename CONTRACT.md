@@ -16,3 +16,6 @@ The [functional integrity contract](docs/ACCEPTANCE.md) adds executable candidat
 ## Product coverage
 
 For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](docs/WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.
+
+## EIL-134
+[The inheritance contract](docs/INHERITANCE.md) governs reusable capabilities. Qualification requires independent runtime and propagation evidence. The CLI checklist records declared findings only.

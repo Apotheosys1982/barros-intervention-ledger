@@ -1,6 +1,10 @@
 # BARROS Engineering Intervention Ledger
 
-[![Engineering Intervention Ledger v1.3.4](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.4) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+[![Engineering Intervention Ledger v1.4.0](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.0) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+
+## Featured case · [When a Demonstration Is Mistaken for the Capability](https://barros-intervention-ledger.netlify.app/#study/7)
+
+John P. Barros III rejected the Residence 001 regression and required the engineering team to prove shared engine use across projects. [EIL-134](docs/INHERITANCE.md) connects ten precedents to a [diagnostic skill](skills/eil-architectural-inheritance/SKILL.md) and [executable controls](tests/inheritance.test.mjs). **Critical · Open.** Rendering integration and executive review remain separate.
 
 Find an intervention and open its permanent record. The updated navigation and theme controls preserve record identifiers and the procedure registry.
 
@@ -10,7 +14,7 @@ Published engineering records only. A procedure entry does not certify an applic
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.3.4](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.3.4) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.4.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
@@ -28,11 +32,11 @@ John P. Barros III directed the work documented here. This edition reconstructs 
 
 When a demo succeeds but the standalone application cannot process a new input, start with the [functional integrity skill](skills/eil-functional-integrity/SKILL.md) and [acceptance contract](docs/ACCEPTANCE.md). The [Gateway test harness](https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/tools/qualify.mjs) consumes this interface.
 
-## Operational intelligence · v1.3.1
+## Operational intelligence · v1.4.0
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-30 diagnostic procedures and 30 agent skills connect the 133 source records to 26 prevention policies. Search a checkout without installing anything beyond Node 22.
+31 diagnostic procedures and 31 agent skills connect the 134 source records to 27 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -46,13 +50,13 @@ Read the matched skill and its source evidence before acting. Two independently 
 - [Fieldnote and CognitionForge](https://barros-intervention-ledger.netlify.app/#record/EIL-077) · Who decides whether a generated answer reaches the user?
 - [VoiceForge](https://barros-intervention-ledger.netlify.app/#record/EIL-047) · What changed when the keyboard opened on a real phone?
 - [ClaimsForge](https://barros-intervention-ledger.netlify.app/#record/EIL-108) · What does a recovery receipt actually prove?
-- [Six case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
+- [Seven case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
 
-## Coverage · December 25, 2026
+## Coverage · December 26, 2026
 
-133 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
+134 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
 
-The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 248 record associations. The [25 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [39 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
+The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 258 record associations. The [27 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [49 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
 ## Run locally
 

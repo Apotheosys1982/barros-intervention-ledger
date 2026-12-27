@@ -13,3 +13,5 @@ Reviewers must independently verify that the policy covers the operator's reques
 ## Product coverage
 
 For shared deployments, reconcile products, hosts and entry actions before testing. Consult the [coverage contract](WORKSPACES.md). Run npm run qualify:release for live scope. Inventory changes require independent review. Report missed applications explicitly. A checked-in receipt proves a past observation only. The public handoff remains suspended until the operator changes that instruction.
+
+Apply [the independent inheritance gate](INHERITANCE.md) in addition to workflow acceptance. Require a reviewer-controlled comparison in each consumer.

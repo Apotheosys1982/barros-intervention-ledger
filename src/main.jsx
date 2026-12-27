@@ -150,7 +150,13 @@ function Header({ page, onSearch }) {
               <Command size={15} /> K
             </span>
           </button>
-          <input type="checkbox" role="switch" class="sf-mode" title="Toggle color theme" aria-label="Alternate color theme" />
+          <input
+            type="checkbox"
+            role="switch"
+            class="sf-mode"
+            title="Toggle color theme"
+            aria-label="Alternate color theme"
+          />
           <Github />
           <button
             aria-label="Menu"
@@ -267,6 +273,16 @@ function Home() {
           alt="An isometric wireframe landscape over two technical drawing layers"
         />
       </section>
+      <a className="inherit-feature" href="#study/7">
+        <div>
+          <small>Flagship case study &nbsp; / &nbsp; EIL-134</small>
+          <h2>When a demonstration is mistaken for the capability</h2>
+          <p>How a second house exposed a break in rendering inheritance.</p>
+        </div>
+        <strong>
+          Critical · Open <ArrowRight />
+        </strong>
+      </a>
       <div className="metrics">
         {[
           [Layers, all.length, "Interventions", "interventions"],
@@ -903,14 +919,22 @@ function Coverage() {
 function StudyList() {
   return (
     <div className="studies">
-      {studies.map(([title, p, ids], i) => (
-        <a key={p} href={"#study/" + (i + 1)}>
-          <small>0{i + 1}</small>
-          <span>{p}</span>
-          <h3>{title}</h3>
-          <ArrowUpRight />
-        </a>
-      ))}
+      {[...studies]
+        .sort(
+          (a, b) =>
+            Number(b[2].includes("EIL-134")) - Number(a[2].includes("EIL-134")),
+        )
+        .map(([title, p, ids]) => (
+          <a
+            key={p}
+            href={"#study/" + (studies.findIndex((s) => s[0] === title) + 1)}
+          >
+            <small>0{studies.findIndex((s) => s[0] === title) + 1}</small>
+            <span>{p}</span>
+            <h3>{title}</h3>
+            <ArrowUpRight />
+          </a>
+        ))}
     </div>
   );
 }
@@ -926,22 +950,73 @@ function Study({ index }) {
       <article className="story">
         <small>{p}</small>
         <h1>{title}</h1>
+        {ids.includes("EIL-134") && (
+          <div className="lineage-chain">
+            <a href="#record/EIL-133">
+              <small>01 · Incident</small>Residence 001
+            </a>
+            <a href="#record/EIL-134">
+              <small>02 · Decision</small>One shared engine
+            </a>
+            <a href="#procedure/architectural-inheritance">
+              <small>03 · Prevention</small>Test both consumers
+            </a>
+          </div>
+        )}
         {story.map((s, i) => (
           <section key={s}>
             <h3>
-              {
-                [
-                  "What surfaced",
-                  "John’s decision",
-                  "Engineering response",
-                  "Evidence and limits",
-                ][i]
-              }
+              {ids.includes("EIL-134")
+                ? [
+                    "The architectural objective",
+                    "The deviation and executive review",
+                    "Why the earlier checks missed it",
+                    "What remains open",
+                  ][i]
+                : [
+                    "What surfaced",
+                    "John’s decision",
+                    "Engineering response",
+                    "Evidence and limits",
+                  ][i]}
             </h3>
             <p>{s}</p>
           </section>
         ))}
       </article>
+      {ids.includes("EIL-134") && (
+        <article className="story caseproof">
+          <section>
+            <h3>Cumulative Architectural Inheritance</h3>
+            <p>
+              The production capability is the deliverable. A demonstration is
+              one place to test it. Run a second consumer with unfamiliar
+              content, then change the engine’s response in a controlled trial.
+              If the output ignores the change, stop the release.
+            </p>
+            <p>
+              <a href="https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md">
+                Read the acceptance contract ↗
+              </a>{" "}
+              · <a href={byId["EIL-134"].url}>Inspect the Spatial report ↗</a>
+            </p>
+          </section>
+          <section>
+            <h3>How prior decisions connect</h3>
+            {edges
+              .filter((e) => e[1] === "EIL-134")
+              .map(([id, , , label, text]) => (
+                <p key={id}>
+                  <a href={"#record/" + id}>
+                    {id} · {label}
+                  </a>
+                  <br />
+                  {text}
+                </p>
+              ))}
+          </section>
+        </article>
+      )}
       {ids.includes(inventory.directive) && <Coverage />}
       <Section title="Supporting records" />
       <List list={ids.map((n) => byId[n])} />

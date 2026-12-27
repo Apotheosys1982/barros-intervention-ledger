@@ -11,7 +11,7 @@ const browser =
     : await chromium.launch({ channel: "chrome", headless: true });
 const checks = [];
 try {
-  for (let width of [1536, 390, 320, 768, 1024]) {
+  for (let width of [1536, 390, 320, 768, 1024, 360, 650, 1081, 1440]) {
     let mobile = width < 720,
       errors = [],
       bad = [],
@@ -29,7 +29,7 @@ try {
     });
     const click = (s) => p.locator(s).first().click(),
       check = async (id) => {
-        await p.waitForTimeout(320);
+        await p.evaluate(() => document.fonts.ready); await p.evaluate(() => new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r())))); await p.waitForTimeout(130);
         const overflow = await p.evaluate(
           () => document.documentElement.scrollWidth - innerWidth,
         );
@@ -43,6 +43,14 @@ try {
     await p.waitForSelector(".hero");
     await p.evaluate(() => document.fonts.ready);
     await check("home");
+    assert.equal(
+      await p.locator(".inherit-feature").getAttribute("href"),
+      "#study/7",
+    );
+    assert.equal(
+      await p.locator(".studies a").first().getAttribute("href"),
+      "#study/7",
+    );
     let metrics = await p.evaluate(() => ({
       loadMs: Math.round(
         performance.getEntriesByType("navigation")[0].loadEventEnd,
@@ -114,6 +122,9 @@ try {
       "studies",
       "study/1",
       "study/6",
+      "study/7",
+      "procedure/architectural-inheritance",
+      "record/EIL-134",
       "record/EIL-130",
       "record/EIL-131",
       "projects",
@@ -133,6 +144,14 @@ try {
           .getByRole("heading", { name: /Check why a stopped service/ })
           .waitFor();
         await check("lifecycle");
+      }
+      if (route === "study/7") {
+        assert.equal(
+          await p.locator(".caseproof a[href^='#record/']").count(),
+          10,
+        );
+        assert.match(await p.locator(".story").first().innerText(), /Open/i);
+        await check("inheritance");
       }
       if (route === "study/6") {
         const map = p.locator(".coverage");

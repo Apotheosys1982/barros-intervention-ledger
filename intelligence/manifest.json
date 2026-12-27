@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.3.4",
+  "version": "1.4.0",
   "records": "data/records.json",
   "policies": [
     {
@@ -159,6 +159,12 @@
       "name": "Public application identity",
       "rule": "Review the application, mobile view, installed identity, sharing card and repository together before closing a release.",
       "regression": "Reject a missing tag, broken card URL, wrong icon dimensions or invalid manifest. Test the actual linked destination with a fresh browser."
+    },
+    {
+      "id": "cumulative-architectural-inheritance",
+      "name": "Cumulative Architectural Inheritance",
+      "rule": "The production capability is the deliverable. Demonstrations consume and qualify it. Keep it reusable across projects, content, configurations and environments.",
+      "regression": "Require two distinct consumers of one pinned implementation. Exercise unseen input, a replacement control and retained features. Reject stale proof and propagate verified upgrades."
     }
   ],
   "items": [
@@ -2002,6 +2008,88 @@
       ],
       "skill": "skills/eil-service-lifecycle/SKILL.md",
       "regression": "check:service-lifecycle"
+    },
+    {
+      "id": "architectural-inheritance",
+      "name": "Verify cumulative architectural inheritance across independent consumers",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-134",
+        "EIL-133",
+        "EIL-040",
+        "EIL-048",
+        "EIL-057",
+        "EIL-089",
+        "EIL-105",
+        "EIL-111",
+        "EIL-112",
+        "EIL-114",
+        "EIL-128"
+      ],
+      "policies": [
+        "Cumulative Architectural Inheritance"
+      ],
+      "symptoms": [
+        "demo-specific engine",
+        "replacement shader",
+        "hard-coded scene assumptions",
+        "second project lost historical features",
+        "documentation without runtime lineage",
+        "successful demonstration failed portability"
+      ],
+      "cause": "The production capability stayed inside an example. The release process never checked whether the shared implementation determined each consumer’s output.",
+      "applies": "Start every BARROS project, recovery, engine upgrade and delivery change by identifying reusable capabilities. Apply to rendering, cognition, operations, animation, assets, documents, compilers and agent systems.",
+      "avoid": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
+      "evidence": "Reviewed source, lock and artifact digests, resolved symbols, two consumer identities, preserved feature baselines, matched settings, fresh independent challenges, captured outputs and limitations.",
+      "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions.",
+      "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation.",
+      "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence.",
+      "checks": [
+        "Canonical owner recovered",
+        "Project data separated",
+        "Resolved dependency exercised",
+        "Substitution rejected",
+        "Distinct consumers and fresh inputs passed",
+        "Historical behavior retained",
+        "Limitations recorded",
+        "Downstream revisions verified"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Require causal evidence across consumers after Residence 001."
+        }
+      ],
+      "projects": [
+        "BARROS Spatial",
+        "CapabilityForge",
+        "ClaimsForge",
+        "InkForge",
+        "Lex 4i",
+        "MotionForge",
+        "Remote Gateway",
+        "VoiceForge",
+        "Workflow Registry"
+      ],
+      "evidenceStatus": {
+        "EIL-134": "Documented",
+        "EIL-133": "Documented",
+        "EIL-040": "Documented",
+        "EIL-048": "Documented",
+        "EIL-057": "Verified",
+        "EIL-089": "Corroborated",
+        "EIL-105": "Corroborated",
+        "EIL-111": "Corroborated",
+        "EIL-112": "Corroborated",
+        "EIL-114": "Corroborated",
+        "EIL-128": "Corroborated"
+      },
+      "policyIds": [
+        "cumulative-architectural-inheritance"
+      ],
+      "skill": "skills/eil-architectural-inheritance/SKILL.md",
+      "regression": "check:architectural-inheritance"
     }
   ],
   "indexes": {
@@ -2025,13 +2113,15 @@
         "resource-budget",
         "clean-restore",
         "editorial-focus",
-        "dependency-owner"
+        "dependency-owner",
+        "architectural-inheritance"
       ],
       "BARROS Surface": [
         "release-sync"
       ],
       "CapabilityForge": [
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "CareerForge": [
         "knowledge-gaps"
@@ -2047,7 +2137,8 @@
         "product-coverage",
         "workspace-isolation",
         "independent-reconciliation",
-        "shared-authority"
+        "shared-authority",
+        "architectural-inheritance"
       ],
       "CognitionForge": [
         "scope-diff",
@@ -2096,7 +2187,8 @@
       "InkForge": [
         "preserve-approved",
         "resource-budget",
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "IronLoop": [
         "behavior-proof",
@@ -2109,7 +2201,8 @@
       "Lex 4i": [
         "clean-restore",
         "editorial-focus",
-        "dependency-owner"
+        "dependency-owner",
+        "architectural-inheritance"
       ],
       "LightForge": [
         "scope-diff",
@@ -2128,7 +2221,8 @@
         "visual-match",
         "release-sync",
         "preserve-approved",
-        "fresh-gate"
+        "fresh-gate",
+        "architectural-inheritance"
       ],
       "Remote Gateway": [
         "incident-history",
@@ -2136,7 +2230,8 @@
         "functional-integrity",
         "product-coverage",
         "workspace-isolation",
-        "shared-authority"
+        "shared-authority",
+        "architectural-inheritance"
       ],
       "RenderForge": [
         "visual-match"
@@ -2163,7 +2258,8 @@
         "turn-state",
         "inventory-first",
         "progressive-audio",
-        "service-lifecycle"
+        "service-lifecycle",
+        "architectural-inheritance"
       ],
       "WHITEOUT": [
         "visual-match",
@@ -2181,7 +2277,8 @@
       ],
       "Workflow Registry": [
         "agent-parity",
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ]
     },
     "symptom": {
@@ -2260,6 +2357,9 @@
       "demo mismatch": [
         "behavior-proof"
       ],
+      "demo-specific engine": [
+        "architectural-inheritance"
+      ],
       "dependency mismatch": [
         "dependency-owner"
       ],
@@ -2277,6 +2377,9 @@
       ],
       "disk full": [
         "resource-budget"
+      ],
+      "documentation without runtime lineage": [
+        "architectural-inheritance"
       ],
       "duplicate counts": [
         "behavior-proof"
@@ -2307,6 +2410,9 @@
       ],
       "global revision": [
         "shared-authority"
+      ],
+      "hard-coded scene assumptions": [
+        "architectural-inheritance"
       ],
       "heel changed": [
         "preserve-approved"
@@ -2470,6 +2576,9 @@
       "repeated downloads": [
         "resource-budget"
       ],
+      "replacement shader": [
+        "architectural-inheritance"
+      ],
       "replay stuck": [
         "adjacent-paths"
       ],
@@ -2502,6 +2611,9 @@
       ],
       "search summary": [
         "compute-authority"
+      ],
+      "second project lost historical features": [
+        "architectural-inheritance"
       ],
       "selective restore": [
         "clean-restore"
@@ -2568,6 +2680,9 @@
       ],
       "streaming reply": [
         "stream-feedback"
+      ],
+      "successful demonstration failed portability": [
+        "architectural-inheritance"
       ],
       "sudden text": [
         "stream-feedback"
@@ -2730,6 +2845,9 @@
       "Verify against an independent registry": [
         "independent-reconciliation"
       ],
+      "Verify cumulative architectural inheritance across independent consumers": [
+        "architectural-inheritance"
+      ],
       "Work exceeds the authorized change": [
         "scope-diff"
       ]
@@ -2747,6 +2865,9 @@
       "capability-inventory": [
         "inventory-first",
         "product-coverage"
+      ],
+      "cumulative-architectural-inheritance": [
+        "architectural-inheritance"
       ],
       "deterministic-computational-authority": [
         "compute-authority",
@@ -2953,7 +3074,8 @@
       ],
       "EIL-040": [
         "agent-parity",
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "EIL-041": [
         "progressive-audio"
@@ -2980,7 +3102,8 @@
         "viewport"
       ],
       "EIL-048": [
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "EIL-049": [
         "preserve-approved",
@@ -3008,7 +3131,8 @@
         "release-sync"
       ],
       "EIL-057": [
-        "fresh-gate"
+        "fresh-gate",
+        "architectural-inheritance"
       ],
       "EIL-058": [
         "turn-state",
@@ -3118,7 +3242,8 @@
       ],
       "EIL-089": [
         "agent-parity",
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "EIL-090": [
         "draft-review"
@@ -3166,7 +3291,8 @@
         "editorial-focus"
       ],
       "EIL-105": [
-        "inventory-first"
+        "inventory-first",
+        "architectural-inheritance"
       ],
       "EIL-106": [
         "scope-diff",
@@ -3187,17 +3313,20 @@
       ],
       "EIL-111": [
         "functional-integrity",
-        "independent-reconciliation"
+        "independent-reconciliation",
+        "architectural-inheritance"
       ],
       "EIL-112": [
-        "functional-integrity"
+        "functional-integrity",
+        "architectural-inheritance"
       ],
       "EIL-113": [
         "functional-integrity",
         "shared-authority"
       ],
       "EIL-114": [
-        "functional-integrity"
+        "functional-integrity",
+        "architectural-inheritance"
       ],
       "EIL-115": [
         "clean-restore",
@@ -3248,7 +3377,8 @@
         "shared-authority"
       ],
       "EIL-128": [
-        "dependency-owner"
+        "dependency-owner",
+        "architectural-inheritance"
       ],
       "EIL-129": [
         "product-coverage",
@@ -3264,7 +3394,11 @@
         "release-sync"
       ],
       "EIL-133": [
-        "dependency-owner"
+        "dependency-owner",
+        "architectural-inheritance"
+      ],
+      "EIL-134": [
+        "architectural-inheritance"
       ]
     },
     "skill": {
@@ -3273,6 +3407,9 @@
       ],
       "skills/eil-agent-parity/SKILL.md": [
         "agent-parity"
+      ],
+      "skills/eil-architectural-inheritance/SKILL.md": [
+        "architectural-inheritance"
       ],
       "skills/eil-behavior-proof/SKILL.md": [
         "behavior-proof"

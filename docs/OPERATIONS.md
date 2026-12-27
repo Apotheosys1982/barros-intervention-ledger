@@ -50,3 +50,5 @@ For shared deployments, reconcile products, hosts and entry actions before testi
 Start with `node tools/eil.mjs search "Tailscale keeps reopening after a shutdown"`. The [procedure](../skills/eil-service-lifecycle/SKILL.md) distinguishes a session stop, a reversible pause and a later restart check. Never infer permission to disable automatic startup from a one-time stop.
 
 The read-only [assessor](../tools/service-lifecycle.mjs) takes a sanitized observation and a positive minimum duration in seconds. Select the window to span multiple expected polling intervals. The [historical receipt](../verification/service-lifecycle.json) is a worked example. A quiet interval and a disabled override are both required for pauseVerified. This evaluates supplied observations only. It does not execute a service change, establish sole causation, measure resource savings or certify post-login behavior.
+
+Start reusable work with [EIL-134](INHERITANCE.md). Initialize an unresolved plan in a separate directory. Re-run after every owner or delivery change. The discovery procedure remains proposed pending independent skill evaluation.

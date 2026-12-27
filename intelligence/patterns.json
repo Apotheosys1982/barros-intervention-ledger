@@ -1277,5 +1277,58 @@
         "change": "Capture the distinction between a session stop and a reversible pause across logins."
       }
     ]
+  },
+  {
+    "id": "architectural-inheritance",
+    "name": "Verify cumulative architectural inheritance across independent consumers",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-134",
+      "EIL-133",
+      "EIL-040",
+      "EIL-048",
+      "EIL-057",
+      "EIL-089",
+      "EIL-105",
+      "EIL-111",
+      "EIL-112",
+      "EIL-114",
+      "EIL-128"
+    ],
+    "policies": [
+      "Cumulative Architectural Inheritance"
+    ],
+    "symptoms": [
+      "demo-specific engine",
+      "replacement shader",
+      "hard-coded scene assumptions",
+      "second project lost historical features",
+      "documentation without runtime lineage",
+      "successful demonstration failed portability"
+    ],
+    "cause": "The production capability stayed inside an example. The release process never checked whether the shared implementation determined each consumer’s output.",
+    "applies": "Start every BARROS project, recovery, engine upgrade and delivery change by identifying reusable capabilities. Apply to rendering, cognition, operations, animation, assets, documents, compilers and agent systems.",
+    "avoid": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
+    "evidence": "Reviewed source, lock and artifact digests, resolved symbols, two consumer identities, preserved feature baselines, matched settings, fresh independent challenges, captured outputs and limitations.",
+    "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions.",
+    "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation.",
+    "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence.",
+    "checks": [
+      "Canonical owner recovered",
+      "Project data separated",
+      "Resolved dependency exercised",
+      "Substitution rejected",
+      "Distinct consumers and fresh inputs passed",
+      "Historical behavior retained",
+      "Limitations recorded",
+      "Downstream revisions verified"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Require causal evidence across consumers after Residence 001."
+      }
+    ]
   }
 ]

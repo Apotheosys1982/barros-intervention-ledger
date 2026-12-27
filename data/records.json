@@ -2942,5 +2942,30 @@
     "source": "BRS-ESTATE-001, RF-CORE-013 and BRS-ARCH-001",
     "checkpoint": null,
     "url": "https://github.com/Apotheosys1982/barros-spatial"
+  },
+  {
+    "id": "EIL-134",
+    "at": "2026-12-26",
+    "type": "Decision",
+    "project": "BARROS Spatial",
+    "category": "Operations",
+    "title": "When a Demonstration Is Mistaken for the Capability: Failure of Cumulative Architectural Inheritance",
+    "issue": "Critical systemic failure. Reuse of source fragments could pass for inheritance while a second project bypassed the qualified engine. Residence 001 exposed this gap during visual review.",
+    "decision": "John P. Barros III requires reusable production capabilities with independent consumers. Recover, resolve, consume, extend, verify and propagate. Require a fresh behavioral challenge before releasing an inheritance claim.",
+    "reasoning": "Earlier checks covered discovery, portability and executable evidence separately. No mandatory test connected an approved source to the output of two different consumers under changed inputs.",
+    "result": "Open. The Spatial campaign recorded matched Arroyo output and local Residence recovery. Executive review of the corrected property, wider consumer adoption and independent qualification remain outstanding.",
+    "observation": "EIL-133 records the property incident. This follow-up establishes a cross-system prevention requirement. The rejection and implementation decisions are attributed to the operator review and engineering account.",
+    "standard": "Cumulative Architectural Inheritance",
+    "competencies": [
+      "Systems architecture",
+      "Technical leadership",
+      "Software verification",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Partial",
+    "source": "BARROS-EIL-003 · EIL-133 · BRS-ARCH-001 · RF-CORE-013",
+    "checkpoint": "67ed32958232c146f5187dfbdb31eef335f10333",
+    "url": "https://github.com/Apotheosys1982/barros-spatial/blob/67ed32958232c146f5187dfbdb31eef335f10333/ARCH-001.md"
   }
 ]

@@ -1,4 +1,4 @@
-## Surface edition · v1.3.4
+## Surface edition · v1.4.0
 
 Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Published engineering records only. A procedure entry does not certify an application. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
 
@@ -35,3 +35,7 @@ Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/b
 ## EIL-133 · BRS-ARCH-001
 
 A dependency import alone cannot establish inheritance. Follow skills/eil-dependency-owner/SKILL.md and retain matched control captures.
+
+## BARROS engineering · Cumulative Architectural Inheritance · EIL-134
+
+For BARROS engineering only, recover → resolve → consume → extend → verify → propagate. At initialization, recovery, upgrade and delivery changes, use the [Ledger reviewer contract](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md) and eil-architectural-inheritance. Identify the owner, pin source and dependency digests, separate content, and prove the loaded implementation affects results in two independent projects with unseen input and preserved controls. Reject unauthorized replacements, ignored outputs, stale receipts and lost features. Document limitations, propagate verified upgrades and retest each consumer before closing a capability claim. Demo success alone cannot authorize closure. Preserve existing access limits and approval requirements.

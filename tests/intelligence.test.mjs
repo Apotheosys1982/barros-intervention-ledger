@@ -65,7 +65,13 @@ test("replay frozen trials and compare both arms", () => {
     execFileSync(process.execPath, ["regressions/replay.mjs"]),
   );
   const frozen = read("verification/experiment.json");
-  const rankings = read("verification/rankings-132.json");
+  const rankings = read("verification/rankings-134.json");
+  assert.deepEqual(
+    rankings.map((rows) =>
+      rows.filter(([id]) => id !== "architectural-inheritance"),
+    ),
+    read("verification/rankings-132.json"),
+  );
   assert.deepEqual(
     x.cases.map((c) => c.ranking),
     rankings,

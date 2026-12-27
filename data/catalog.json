@@ -130,6 +130,11 @@
       "Public application identity",
       "Review the application, mobile view, installed identity, sharing card and repository together before closing a release.",
       "Reject a missing tag, broken card URL, wrong icon dimensions or invalid manifest. Test the actual linked destination with a fresh browser."
+    ],
+    [
+      "Cumulative Architectural Inheritance",
+      "The production capability is the deliverable. Demonstrations consume and qualify it. Keep it reusable across projects, content, configurations and environments.",
+      "Require two distinct consumers of one pinned implementation. Exercise unseen input, a replacement control and retained features. Reject stale proof and propagate verified upgrades."
     ]
   ],
   "competencies": [
@@ -422,6 +427,76 @@
       "Interpretation",
       "Recovery and intentional shutdown",
       "Supervision can restore an unavailable service. It must also respect an operator’s decision to leave that service off."
+    ],
+    [
+      "EIL-040",
+      "EIL-134",
+      "Interpretation",
+      "Scope beyond one example",
+      "Require a different project as well as another input."
+    ],
+    [
+      "EIL-048",
+      "EIL-134",
+      "Interpretation",
+      "Inventory before replacement",
+      "Inventory identifies a candidate. Trace its execution to the output."
+    ],
+    [
+      "EIL-057",
+      "EIL-134",
+      "Interpretation",
+      "Fresh evidence",
+      "Generate a new challenge for every run and reject old receipts."
+    ],
+    [
+      "EIL-089",
+      "EIL-134",
+      "Interpretation",
+      "Reusable workflow",
+      "Turn recovery, consumption and propagation into a versioned procedure."
+    ],
+    [
+      "EIL-105",
+      "EIL-134",
+      "Interpretation",
+      "Name the capability",
+      "Define the owner independently of the project exhibiting its work."
+    ],
+    [
+      "EIL-111",
+      "EIL-134",
+      "Interpretation",
+      "Unfamiliar input",
+      "Require an unseen case without editing the engine."
+    ],
+    [
+      "EIL-112",
+      "EIL-134",
+      "Interpretation",
+      "Ownership across environments",
+      "Move content assumptions out of infrastructure. Exercise both hosts against the same release."
+    ],
+    [
+      "EIL-114",
+      "EIL-134",
+      "Interpretation",
+      "Executable closure",
+      "Measure causal participation even when the demonstration passes."
+    ],
+    [
+      "EIL-128",
+      "EIL-134",
+      "Interpretation",
+      "Preserve boundaries",
+      "Reuse a reader without purchase orders or a renderer without the original house."
+    ],
+    [
+      "EIL-133",
+      "EIL-134",
+      "Documented",
+      "Residence 001",
+      "The rejected property review prompted the systemic prevention decision."
     ]
   ],
   "studies": [
@@ -529,6 +604,27 @@
       "John asked for a trial that begins with a visitor’s own document. He kept one shared operational ledger, gave each employee a separate selection and required an independent price check. Later he suspended every public route to a private workspace, including the one inside ClaimsForge.",
       "ClaimsForge took ownership of recognition and order review. Gateway controls access. The Ledger now records the entry action and distinctive evidence for each product. Its browser check opens the document sandbox and locates its file input before testing the private control.",
       "The pilot read a second-page marker. In a separate test, matching order fields still failed a one-cent contract check. Those tests come from the release records. The new live check covers access controls only. It does not repeat recognition, ERP integration or private authentication."
+    ],
+    [
+      "When a Demonstration Is Mistaken for the Capability: Failure of Cumulative Architectural Inheritance",
+      "BARROS Spatial · Critical · Open",
+      [
+        "EIL-134",
+        "EIL-133",
+        "EIL-040",
+        "EIL-048",
+        "EIL-057",
+        "EIL-089",
+        "EIL-105",
+        "EIL-111",
+        "EIL-112",
+        "EIL-114",
+        "EIL-128"
+      ],
+      "The team developed lighting, materials and optics across successive Spatial releases. Solace Arroyo brought them together in a house. John P. Barros III asked Codex to change the property and retain the accumulated rendering capability.",
+      "Codex reported that scene assumptions were embedded in the renderer. It built a separate shader, lighting path and furniture generator for Residence 001. The implementation account acknowledged missing systems. John rejected the result in visual review and directed the team to separate engine ownership from scene content across BARROS.",
+      "The earlier rules asked teams to find the owner and exercise a workflow. They left a gap between those checks. A second project could acknowledge the owner and still compute the result elsewhere. John required one versioned capability, independent consumers and evidence that each result actually depends on the shared implementation.",
+      "BRS-ARCH-001 reported no pixel changes across fourteen matched Arroyo comparisons. Local Residence recovery covered three views. These controls establish preservation and repeatability. BRS-ARCH-002 still requires cumulative integration, physical comparisons and executive visual review. The incident remains open."
     ]
   ]
 }
