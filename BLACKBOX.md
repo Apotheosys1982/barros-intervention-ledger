@@ -79,3 +79,7 @@ The editorial and credential screens reduce publication risk. They cannot prove 
 ## Publication check
 
 The table and local timings describe the initial application build at 7c11163. On first deployment an HTML mismatch led to the v1.0.1 verifier correction described in [the ledger](LEDGER.md). Data, tests, layout and controls are unchanged. The site verifier records the raw HTML digest separately and only normalizes the exact pinned Netlify comment. Other files require byte equality. The v1.0.1 release assets contain the final recovery and live runs.
+
+## 1.3.4 · BRS-ARCH-001
+
+EIL-133 extends dependency-owner to 1.2.0. Local registry compiled. 91 tests passed, replay and build succeeded. Chrome and WebKit checked 1536, 390, 320, 768 and 1024 CSS pixels. The record describes a rejected visualization and a bounded renderer comparison, not completed portfolio acceptance.

@@ -1,1 +1,1 @@
-release.svg  https://shieldcn.dev/badge/Surface-v1.3.3-166755.svg?logo=github
+release.svg  https://shieldcn.dev/badge/Surface-v1.3.4-166755.svg?logo=github

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.3.3",
+  "version": "1.3.4",
   "records": "data/records.json",
   "policies": [
     {
@@ -1454,7 +1454,7 @@
     {
       "id": "dependency-owner",
       "name": "A host silently diverges from its runtime",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "origins": [
         "EIL-058",
         "EIL-076",
@@ -1462,7 +1462,8 @@
         "EIL-078",
         "EIL-117",
         "EIL-119",
-        "EIL-128"
+        "EIL-128",
+        "EIL-133"
       ],
       "policies": [
         "Regression prevention"
@@ -1472,15 +1473,17 @@
         "vendored copy",
         "consumer version drift",
         "stale runtime",
-        "dependency mismatch"
+        "dependency mismatch",
+        "rendering regression",
+        "scene-specific engine fork"
       ],
       "cause": "The consumer ships a copied implementation or resolves a different package.",
       "applies": "A reusable component has its own lifecycle.",
       "avoid": "Do not move application-specific data into a shared runtime for convenience.",
       "evidence": "Import graph, lock file, package artifact and installed runtime identity",
       "diagnose": "Trace the executable path to its source and compare the public package to the version actually resolved by the consumer.",
-      "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision.",
-      "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point. Exercise a downstream consumer without importing the source application’s business rules.",
+      "correct": "Fix the behavior at its owner. Test the independent package before pinning the consumer to that revision. Recover, resolve, consume, extend, verify and propagate. Move scene calibration into explicit consumer inputs. Require two independently authored scenes on the same package.",
+      "verify": "Install from a clean artifact, run both suites and inspect the version at the final delivery point. Exercise a downstream consumer without importing the source application’s business rules. Capture the original application and the migrated one with the same camera, scene assets, profile and resolution. Compare output pixels and native fields. Break the import and reject any silent fallback.",
       "checks": [
         "Owner suite passed",
         "Resolved dependency matches",
@@ -1495,9 +1498,14 @@
         {
           "version": "1.1.0",
           "change": "Exercise a downstream consumer without importing the source application’s business rules."
+        },
+        {
+          "version": "1.2.0",
+          "change": "Require source and behavior evidence across two projects after the Residence 001 substitution."
         }
       ],
       "projects": [
+        "BARROS Spatial",
         "CognitionForge",
         "Fieldnote",
         "Lex 4i",
@@ -1510,7 +1518,8 @@
         "EIL-078": "Verified",
         "EIL-117": "Corroborated",
         "EIL-119": "Corroborated",
-        "EIL-128": "Corroborated"
+        "EIL-128": "Corroborated",
+        "EIL-133": "Documented"
       },
       "policyIds": [
         "regression-prevention"
@@ -2015,7 +2024,8 @@
         "behavior-proof",
         "resource-budget",
         "clean-restore",
-        "editorial-focus"
+        "editorial-focus",
+        "dependency-owner"
       ],
       "BARROS Surface": [
         "release-sync"
@@ -2454,6 +2464,9 @@
       "rejected rider": [
         "preserve-approved"
       ],
+      "rendering regression": [
+        "dependency-owner"
+      ],
       "repeated downloads": [
         "resource-budget"
       ],
@@ -2480,6 +2493,9 @@
       ],
       "sandbox transfer": [
         "workspace-isolation"
+      ],
+      "scene-specific engine fork": [
+        "dependency-owner"
       ],
       "scope creep": [
         "scope-diff"
@@ -3246,6 +3262,9 @@
       ],
       "EIL-132": [
         "release-sync"
+      ],
+      "EIL-133": [
+        "dependency-owner"
       ]
     },
     "skill": {

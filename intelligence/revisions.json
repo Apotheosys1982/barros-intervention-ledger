@@ -122,5 +122,21 @@
       "Public application identity"
     ],
     "parent": "799e7b646328513000080628e71a5d93449d07a8"
+  },
+  {
+    "reason": "Enforce actual engine inheritance after a property-specific substitution",
+    "source": "BRS-ARCH-001",
+    "add": [
+      "EIL-133"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "dependency-owner",
+        "1.2.0"
+      ]
+    ],
+    "policies": [],
+    "parent": "5b81b5ccc78ddd8745369a365cca2773440306ce"
   }
 ]

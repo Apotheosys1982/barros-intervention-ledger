@@ -1,3 +1,7 @@
+## What’s new in BARROS Engineering Intervention Ledger v1.3.4
+
+EIL-133 records the Residence 001 rendering regression. The dependency-owner procedure now requires matching package identities, actual execution in distinct projects and a control that rejects silent fallback. The record distinguishes first-scene comparison from second-scene acceptance.
+
 ## What’s new in BARROS Engineering Intervention Ledger v1.3.3
 
 [Public identity and release checks](presentation/RELEASE.md) · EIL-132 adds mandatory icon, install, preview and repository verification to release synchronization. Historical trials are preserved.

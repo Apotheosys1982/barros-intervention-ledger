@@ -2919,5 +2919,28 @@
     "source": "BRS-SURFACE-ROLLOUT-002 and BRS-SURFACE-PRESENTATION-003 · Surface presentation contract",
     "checkpoint": null,
     "url": "https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md"
+  },
+  {
+    "id": "EIL-133",
+    "at": "2026-12-26",
+    "type": "Decision",
+    "project": "BARROS Spatial",
+    "title": "Residence 001 lost the qualified rendering path",
+    "category": "Operations",
+    "issue": "A new property used a separate shader and simplified furnishings. Shared texture inputs and portions of the tracing code did not preserve the Arroyo rendering pipeline.",
+    "decision": "Require consumers to resolve canonical engines by version and digest, isolate project data and verify actual runtime use in both the baseline and a second project.",
+    "reasoning": "Scene calibration, resource rules and material bindings lived with the original demonstration. No release gate detected substitution before visual review.",
+    "result": "The first presentation was rejected. Extraction produced identical pixels across seven matched Arroyo cameras with existing light fields. This alone does not qualify a second property, native recomputation or visual acceptance.",
+    "standard": "Regression prevention",
+    "competencies": [
+      "Release engineering",
+      "Software verification",
+      "UI/UX design"
+    ],
+    "status": "Documented",
+    "outcome": "Recorded",
+    "source": "BRS-ESTATE-001, RF-CORE-013 and BRS-ARCH-001",
+    "checkpoint": null,
+    "url": "https://github.com/Apotheosys1982/barros-spatial"
   }
 ]
