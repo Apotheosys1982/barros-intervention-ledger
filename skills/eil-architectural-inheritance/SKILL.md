@@ -1,6 +1,6 @@
 ---
 name: eil-architectural-inheritance
-description: "Verify cumulative architectural inheritance across independent consumers. Use when investigating demo-specific engine, replacement shader, hard-coded scene assumptions, second project lost historical features, documentation without runtime lineage, successful demonstration failed portability, finished artifact without authoring adapter, build passed but visual quality regressed, stale light fields, one-off property fixes."
+description: "Verify cumulative architectural inheritance across independent consumers. Use when investigating demo-specific engine, replacement shader, hard-coded scene assumptions, second project lost historical features, documentation without runtime lineage, successful demonstration failed portability, finished artifact without authoring adapter, build passed but visual quality regressed, lighting field mismatches current geometry, one-off property fixes."
 ---
 
 # Verify cumulative architectural inheritance across independent consumers
@@ -45,7 +45,7 @@ Reject an access mismatch, missing packaged loader, stale or oversized scene, br
 
 ## Evidence and receipt
 
-Version 1.3.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.3.1 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-134](https://barros-intervention-ledger.netlify.app/#record/EIL-134) · Documented
 - [EIL-133](https://barros-intervention-ledger.netlify.app/#record/EIL-133) · Documented

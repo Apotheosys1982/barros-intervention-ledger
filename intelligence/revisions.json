@@ -212,5 +212,19 @@
     ],
     "policies": [],
     "parent": "5911a1ef01328725f4faccfab8465f8cc9813e10"
+  },
+  {
+    "reason": "Restore retrieval specificity without modifying frozen trials or the matching algorithm.",
+    "source": "Frozen release smoke check replay · observed rank drift",
+    "add": [],
+    "revise": [],
+    "procedures": [
+      [
+        "architectural-inheritance",
+        "1.3.1"
+      ]
+    ],
+    "policies": [],
+    "parent": "4b6b621220f45c0494461bdbcdc97dbff9651141"
   }
 ]

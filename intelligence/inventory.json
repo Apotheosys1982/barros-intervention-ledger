@@ -20,7 +20,7 @@
       ],
       "evidence": {
         "skills/eil-visual-match/SKILL.md": "51bb174d8a09077b149e301f48241abf385499278388797c313867f771a23f54",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -41,7 +41,7 @@
       ],
       "evidence": {
         "skills/eil-scope-diff/SKILL.md": "416b8f4eaf804764e5ee6e323e0d51f6b5dfdec5984a151017540d23923fc834",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -63,7 +63,7 @@
       ],
       "evidence": {
         "skills/eil-viewport/SKILL.md": "aa83815b4b1c5e76d2c6153d5868056361ebedb50874642bb12012a53fab1b71",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -85,7 +85,7 @@
       ],
       "evidence": {
         "skills/eil-behavior-proof/SKILL.md": "0bffbc8950246be71bec51950c5c925b266987e1b38ccd51c5d4be5474359298",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -107,7 +107,7 @@
       ],
       "evidence": {
         "skills/eil-release-sync/SKILL.md": "a074e2431f4e2fbb5c2f824448041c812ea576fc8df07ebc984f2b3926ecc1ac",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -128,7 +128,7 @@
       ],
       "evidence": {
         "skills/eil-preserve-approved/SKILL.md": "c34f7f931908ae1070f290b1710e4f2d1d8a128297f8eb54463c4b7dfdc0b4e5",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -151,7 +151,7 @@
       ],
       "evidence": {
         "skills/eil-adjacent-paths/SKILL.md": "05c14a2248bc30aaa8027220a86bea881ec4a46931167b20123b39344ef69083",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -173,7 +173,7 @@
       ],
       "evidence": {
         "skills/eil-resource-budget/SKILL.md": "9d399f38ff2fb1e4fc05d65d0e78cc29e2ef766a1ff57909142ddac12c50d6dc",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -195,7 +195,7 @@
       ],
       "evidence": {
         "skills/eil-clean-restore/SKILL.md": "57bbaa926bc1f611aa99dacca5bff13432a7fa4f177a87ab0f8f659032eb280f",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -216,7 +216,7 @@
       ],
       "evidence": {
         "skills/eil-incident-history/SKILL.md": "db15fe3639424c97a2e545d333ee3f4b5a242c8e9e5b5ed1dd29999f87721542",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -236,7 +236,7 @@
       ],
       "evidence": {
         "skills/eil-agent-parity/SKILL.md": "19b6b80ca2d35d711c04487a44adacfc7a8e38c1588a09a69ca26e682cfc39c8",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -258,7 +258,7 @@
       ],
       "evidence": {
         "skills/eil-knowledge-gaps/SKILL.md": "17004610c4ed5a110d86b9853d5c3c9612d1fdedb47e981385be639e05ed9f83",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -280,7 +280,7 @@
       ],
       "evidence": {
         "skills/eil-compute-authority/SKILL.md": "6d2795b4eaad365924b0d892bea4116dfa1e1fa331254b5c01bbc7b501579f51",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -303,7 +303,7 @@
       ],
       "evidence": {
         "skills/eil-turn-state/SKILL.md": "d5d03633b31c8898aac4fc9ade944560c9948516518f3878cff1d1a031bc9529",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -325,7 +325,7 @@
       ],
       "evidence": {
         "skills/eil-warm-cache/SKILL.md": "ad2d75e848f0a55e79b465a3ccdceaa29b72d4287aca972171254a95827bdb21",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -346,7 +346,7 @@
       ],
       "evidence": {
         "skills/eil-inventory-first/SKILL.md": "559a3b0774b22b049349d2268eea60d9b6cb2a5f068669c11e943dd63a853003",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -367,7 +367,7 @@
       ],
       "evidence": {
         "skills/eil-draft-review/SKILL.md": "47a4fc99d70314990381652d9656776399a0e51f9f98963669a3e79d4ac2648d",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -390,7 +390,7 @@
       ],
       "evidence": {
         "skills/eil-progressive-audio/SKILL.md": "37388b73dabb158b32a6d0331146d79f4a275f53b438fde3db921c54ccc31c27",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -413,7 +413,7 @@
       ],
       "evidence": {
         "skills/eil-fresh-gate/SKILL.md": "dd00ff38e40f79324015f6643de0f39f58e1f36f9211b82dd83afaafdaae41a1",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -434,7 +434,7 @@
       ],
       "evidence": {
         "skills/eil-offline-start/SKILL.md": "030e4503415b61ef8d1b9c85aceedc757c2cd4733cfe0fcc479d9010b80974bd",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -457,7 +457,7 @@
       ],
       "evidence": {
         "skills/eil-editorial-focus/SKILL.md": "84da596cc65b6e63c18f6ad97ed58b043651fa7fd69263c4a83c226b7113ce27",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -481,7 +481,7 @@
       ],
       "evidence": {
         "skills/eil-dependency-owner/SKILL.md": "d6fca19dbdc463996b5e42e03f4d59b2e8d99009c0f2ef189e9bf56229ae300a",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -503,7 +503,7 @@
       ],
       "evidence": {
         "skills/eil-input-chain/SKILL.md": "ecc01be75bece6b833ab786a224a0e090e11eda2b67212d6a3d7f7b99cd92cf6",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -525,7 +525,7 @@
       ],
       "evidence": {
         "skills/eil-stream-feedback/SKILL.md": "9a83443cbe814bdec2b648fede1bdabfc935bf0688cdf03be766a6485f53e937",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -548,7 +548,7 @@
       ],
       "evidence": {
         "skills/eil-functional-integrity/SKILL.md": "7f54ef1af3b029cd30f7798adfd0d47be6dfb2bed6093ca49953bea89ae10d7c",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -571,7 +571,7 @@
       ],
       "evidence": {
         "skills/eil-product-coverage/SKILL.md": "2daacba4489715b078480936eb43eee46a28d6a9c66146c133f057c69531dc23",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -593,7 +593,7 @@
       ],
       "evidence": {
         "skills/eil-workspace-isolation/SKILL.md": "9bab35b180e3d9fccd9b3b03d8cf4d0760a04a6ad45a97a9845612e71144695f",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -614,7 +614,7 @@
       ],
       "evidence": {
         "skills/eil-independent-reconciliation/SKILL.md": "8e2fdd21811656756ed63313425d01fd72206a0f3ead91b62e7f05a0cb259a1e",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -636,7 +636,7 @@
       ],
       "evidence": {
         "skills/eil-shared-authority/SKILL.md": "50a2ebcface560c3306551e5ab1d94c732f9e39b9c8cff438191d65f4cd6e916",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -659,7 +659,7 @@
       ],
       "evidence": {
         "skills/eil-service-lifecycle/SKILL.md": "eb1b3003373b606be5f61a41d936c51ec535a5007e12adeefc44935208e04dce",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }
@@ -671,7 +671,7 @@
       "observed": "proposed",
       "limits": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
       "cost": "Local processing, no inference required",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "operations": [
         "demo-specific engine",
         "replacement shader",
@@ -681,12 +681,12 @@
         "successful demonstration failed portability",
         "finished artifact without authoring adapter",
         "build passed but visual quality regressed",
-        "stale light fields",
+        "lighting field mismatches current geometry",
         "one-off property fixes"
       ],
       "evidence": {
-        "skills/eil-architectural-inheritance/SKILL.md": "7e5972bee8f57558f44954625be27939b63a8fe19c4ed7cb8c31f0e9fc507b92",
-        "intelligence/manifest.json": "371ce433ab8e7c17253e9f0809c5d0d29aadc198ed17a4aa2e4f6a1954fc1e86",
+        "skills/eil-architectural-inheritance/SKILL.md": "a9080113a2a7c183522c2d64a37f490d967de350bacd7a10af3321b5182fcbd2",
+        "intelligence/manifest.json": "9c4c50ed2fb1ed8eb952089d380eea7877f733ea5c6be471bf9f356d45da9293",
         "data/records.json": "c285146603993effd9599044b5233ee7c5b8f026057c63b2ade265f7bb4a6964",
         "data/catalog.json": "3680214a38924fe8348fc4e6407620da7141c78d6e026b2f2dec5557131bd5d4"
       }

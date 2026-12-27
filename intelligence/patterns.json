@@ -1288,7 +1288,7 @@
   {
     "id": "architectural-inheritance",
     "name": "Verify cumulative architectural inheritance across independent consumers",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "origins": [
       "EIL-134",
       "EIL-133",
@@ -1316,7 +1316,7 @@
       "successful demonstration failed portability",
       "finished artifact without authoring adapter",
       "build passed but visual quality regressed",
-      "stale light fields",
+      "lighting field mismatches current geometry",
       "one-off property fixes"
     ],
     "cause": "The production capability stayed inside an example. The release process never checked whether the shared implementation determined each consumer’s output.",
@@ -1357,6 +1357,10 @@
       {
         "version": "1.3.0",
         "change": "Require cold authoring recovery, actual asset use, matched output critique and regression controls before closing a quality claim."
+      },
+      {
+        "version": "1.3.1",
+        "change": "Disambiguate invalid illumination inputs from unrelated release receipt diagnostics after frozen replay."
       }
     ]
   }
