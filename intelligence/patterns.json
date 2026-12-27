@@ -1288,7 +1288,7 @@
   {
     "id": "architectural-inheritance",
     "name": "Verify cumulative architectural inheritance across independent consumers",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "origins": [
       "EIL-134",
       "EIL-133",
@@ -1320,8 +1320,8 @@
     "avoid": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
     "evidence": "Reviewed source, lock and artifact digests, resolved symbols, two consumer identities, preserved feature baselines, matched settings, fresh independent challenges, captured outputs and limitations.",
     "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes.",
-    "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry.",
-    "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations.",
+    "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry. Recover the qualified template, including controls, asset conversion and deployment. Bind the new content through its existing interfaces. Keep the historical implementation recoverable.",
+    "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations. For architectural visualization require a shared player, compact asset provenance, matched camera and physical references, independent review of three assembled refinement rounds, an unrelated third property and explicit operator acceptance. A changed pixel or passing navigation test only proves execution.",
     "checks": [
       "Canonical owner recovered",
       "Project data separated",
@@ -1331,7 +1331,8 @@
       "Historical behavior retained",
       "Limitations recorded",
       "Downstream revisions verified",
-      "Delivery path and access preserved"
+      "Delivery path and access preserved",
+      "Template continuity and independent output quality demonstrated"
     ],
     "qualification": "proposed",
     "history": [
@@ -1342,6 +1343,10 @@
       {
         "version": "1.1.0",
         "change": "Include the delivery path and independent anonymous recovery after the Residence launch failure."
+      },
+      {
+        "version": "1.2.0",
+        "change": "Trace production templates through delivery and separate feature execution from output quality."
       }
     ]
   }

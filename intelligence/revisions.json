@@ -178,5 +178,21 @@
       "Public delivery inheritance"
     ],
     "parent": "ca9c1b65a3c57d55016064b9292ada670737b12a"
+  },
+  {
+    "reason": "Keep EIL-134 open through output qualification. Reject silent substitutions above and below the engine.",
+    "source": "BRS-VIS-002 · operator review of Residence 001 after Spatial v1.0.3",
+    "add": [],
+    "revise": [
+      "EIL-134"
+    ],
+    "procedures": [
+      [
+        "architectural-inheritance",
+        "1.2.0"
+      ]
+    ],
+    "policies": [],
+    "parent": "b9428d80c25518cc5af705d0434f9346e286243e"
   }
 ]
