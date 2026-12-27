@@ -1,6 +1,6 @@
 # BARROS Engineering Intervention Ledger
 
-[![Engineering Intervention Ledger v1.4.0](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.0) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+[![Engineering Intervention Ledger v1.4.1](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.1) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
 
 ## Featured case · [When a Demonstration Is Mistaken for the Capability](https://barros-intervention-ledger.netlify.app/#study/7)
 
@@ -14,7 +14,7 @@ Published engineering records only. A procedure entry does not certify an applic
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.4.0](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.0) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.4.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
@@ -32,11 +32,17 @@ John P. Barros III directed the work documented here. This edition reconstructs 
 
 When a demo succeeds but the standalone application cannot process a new input, start with the [functional integrity skill](skills/eil-functional-integrity/SKILL.md) and [acceptance contract](docs/ACCEPTANCE.md). The [Gateway test harness](https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.2/tools/qualify.mjs) consumes this interface.
 
-## Operational intelligence · v1.4.0
+## What’s new in BARROS Engineering Intervention Ledger v1.4.1
+
+[EIL-135](https://barros-intervention-ledger.netlify.app/#record/EIL-135) connects the Residence 001 public launch failure to EIL-132 and EIL-134. Recover the delivery behavior along with the engine. The release and inheritance procedures now require an anonymous launch, recovery from interruption, actual interaction and downloaded release agreement for public demos.
+
+The catalog contains 135 interventions, 31 procedures and skills, 28 standards and 51 lineage links. The release reviewer includes one positive fixture and 13 rejection controls. The operator rejected the visual result of the first mobile package. That decision stands separately from successful browser and recovery tests. Physical iPhone acceptance remains open.
+
+## Operational intelligence · v1.4.1
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-31 diagnostic procedures and 31 agent skills connect the 134 source records to 27 prevention policies. Search a checkout without installing anything beyond Node 22.
+31 diagnostic procedures and 31 agent skills connect the 135 source records to 28 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -54,9 +60,9 @@ Read the matched skill and its source evidence before acting. Two independently 
 
 ## Coverage · December 26, 2026
 
-134 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 53 entries expand coverage.
+135 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 57 entries expand coverage.
 
-The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 258 record associations. The [27 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [49 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
+The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 262 record associations. The [28 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [51 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
 ## Run locally
 

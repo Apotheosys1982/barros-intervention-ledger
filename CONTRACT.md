@@ -19,3 +19,7 @@ For shared deployments, reconcile products, hosts and entry actions before testi
 
 ## EIL-134
 [The inheritance contract](docs/INHERITANCE.md) governs reusable capabilities. Qualification requires independent runtime and propagation evidence. The CLI checklist records declared findings only.
+
+## EIL-135 · Delivery is part of inheritance
+
+Before public rollout, pin the strongest qualified launcher, approved access, source package, image quality and size budgets outside the candidate. Reject a private wrapper on a public entry, a monolithic offline substitution, unreviewed mobile reductions or stale assets. Do not change access for other destinations. Use clean anonymous clients, force a retry and exercise an observable action. Compare the GitHub download with the served runtime. Keep physical device and visual acceptance separate. Block release closure on missing evidence. A successful build, a screenshot, HTTP 200 and a deployment notification are each insufficient.

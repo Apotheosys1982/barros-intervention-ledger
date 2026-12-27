@@ -2967,5 +2967,30 @@
     "source": "BARROS-EIL-003 · EIL-133 · BRS-ARCH-001 · RF-CORE-013",
     "checkpoint": "67ed32958232c146f5187dfbdb31eef335f10333",
     "url": "https://github.com/Apotheosys1982/barros-spatial/blob/67ed32958232c146f5187dfbdb31eef335f10333/ARCH-001.md"
+  },
+  {
+    "id": "EIL-135",
+    "at": "2026-12-26",
+    "type": "Repeat",
+    "project": "BARROS Spatial",
+    "category": "Operations",
+    "title": "A public walkthrough stalled before the first frame",
+    "issue": "The Residence 001 public demo initially required a private review link. Removing that restriction exposed a single large offline document. The operator then observed an iPhone stuck on the opening screen.",
+    "decision": "John P. Barros III required direct public access and reuse of the established Solace Arroyo delivery process. Retain explicit access boundaries for other products. Require a fresh browser action and matched GitHub recovery before closure.",
+    "reasoning": "Engine checks covered scene output. They did not bind the public entry route, delivery loader, asset budget and real interaction to the same release. A correct renderer could still be unreachable. The exact cause on the reported phone is unknown.",
+    "result": "Partial. Fresh emulated WebKit and desktop Chrome traversed the public terrace. Throttled Chrome recovered from a failed part. All seven production parts matched, and an anonymous GitHub download reproduced the hosted release files. Physical iPhone and photographic acceptance remain open.",
+    "observation": "The original document was 36,374,793 bytes before transfer encoding. The Arroyo site uses one verified scene file. Its packer also supports multiple parts. Residence adopted the pinned packer, adapted its loader and selected seven compressed parts totaling 9,225,988 bytes. The mobile profile reduces texture, shadow and display resolution.",
+    "standard": "Public delivery inheritance",
+    "competencies": [
+      "Systems architecture",
+      "Technical leadership",
+      "Software verification",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Partial",
+    "source": "Residence 001 · VIS-001 v1.0.1 through v1.0.3 · Solace Arroyo 50833b2",
+    "checkpoint": "fdc08a60bffc94f94b883df676fc3021f6793cc5",
+    "url": "https://github.com/Apotheosys1982/barros-spatial/blob/fdc08a60bffc94f94b883df676fc3021f6793cc5/VIS-001-MOBILE.json"
   }
 ]

@@ -125,6 +125,7 @@ try {
       "study/7",
       "procedure/architectural-inheritance",
       "record/EIL-134",
+      "record/EIL-135",
       "record/EIL-130",
       "record/EIL-131",
       "projects",
@@ -134,6 +135,7 @@ try {
       await p.goto(base + "/#" + route);
       await check(route.replace("/", "_"));
       assert((await p.locator("main a").count()) > 0);
+      if (route === "record/EIL-135") assert.match(await p.locator("main").innerText(), /public walkthrough stalled/i);
       if (route === "record/EIL-131") {
         assert.match(
           await p.locator(".split").innerText(),
@@ -148,7 +150,7 @@ try {
       if (route === "study/7") {
         assert.equal(
           await p.locator(".caseproof a[href^='#record/']").count(),
-          10,
+          11,
         );
         assert.match(await p.locator(".story").first().innerText(), /Open/i);
         await check("inheritance");

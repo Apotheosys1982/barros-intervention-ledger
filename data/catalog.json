@@ -135,6 +135,11 @@
       "Cumulative Architectural Inheritance",
       "The production capability is the deliverable. Demonstrations consume and qualify it. Keep it reusable across projects, content, configurations and environments.",
       "Require two distinct consumers of one pinned implementation. Exercise unseen input, a replacement control and retained features. Reject stale proof and propagate verified upgrades."
+    ],
+    [
+      "Public delivery inheritance",
+      "Delivery behavior belongs to the production capability. Pin the authorized access mode, launcher and distribution profile independently from scene code.",
+      "Reject an access mismatch, missing packaged loader, stale or oversized scene, broken retry, noninteractive shell or mismatched published recovery. Test a cold launch and action."
     ]
   ],
   "competencies": [
@@ -497,6 +502,20 @@
       "Documented",
       "Residence 001",
       "The rejected property review prompted the systemic prevention decision."
+    ],
+    [
+      "EIL-132",
+      "EIL-135",
+      "Documented",
+      "Public identity",
+      "Test the canonical entry itself as well as public metadata."
+    ],
+    [
+      "EIL-134",
+      "EIL-135",
+      "Documented",
+      "Delivery inheritance",
+      "Extend the existing engine requirement through the first interactive frame and recovery."
     ]
   ],
   "studies": [

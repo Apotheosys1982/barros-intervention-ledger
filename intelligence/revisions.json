@@ -156,5 +156,27 @@
       "Cumulative Architectural Inheritance"
     ],
     "parent": "f4a2edc87a18aaed6ed18df36b03d9a890df6dad"
+  },
+  {
+    "reason": "Cover a repeat loss of established delivery behavior after the rendering engine was recovered.",
+    "source": "Residence 001 · VIS-001 v1.0.1 through v1.0.3 · Solace Arroyo 50833b2",
+    "add": [
+      "EIL-135"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "release-sync",
+        "1.2.0"
+      ],
+      [
+        "architectural-inheritance",
+        "1.1.0"
+      ]
+    ],
+    "policies": [
+      "Public delivery inheritance"
+    ],
+    "parent": "ca9c1b65a3c57d55016064b9292ada670737b12a"
   }
 ]

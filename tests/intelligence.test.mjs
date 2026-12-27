@@ -65,9 +65,14 @@ test("replay frozen trials and compare both arms", () => {
     execFileSync(process.execPath, ["regressions/replay.mjs"]),
   );
   const frozen = read("verification/experiment.json");
-  const rankings = read("verification/rankings-134.json");
+  const prior = read("verification/rankings-134.json");
+  const rankings = read("verification/rankings-135.json");
+  // Delivery diagnosis adds one four-point token to the runner-up only.
+  assert.deepEqual(prior[0][1], ["release-sync", 26]);
+  prior[0][1][1] = 30;
+  assert.deepEqual(rankings, prior);
   assert.deepEqual(
-    rankings.map((rows) =>
+    read("verification/rankings-134.json").map((rows) =>
       rows.filter(([id]) => id !== "architectural-inheritance"),
     ),
     read("verification/rankings-132.json"),

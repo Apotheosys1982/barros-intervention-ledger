@@ -1,3 +1,9 @@
+## What’s new in BARROS Engineering Intervention Ledger v1.4.1
+
+[EIL-135](https://barros-intervention-ledger.netlify.app/#record/EIL-135) connects the Residence 001 public launch failure to EIL-132 and EIL-134. Recover the delivery behavior along with the engine. The release and inheritance procedures now require an anonymous launch, recovery from interruption, actual interaction and downloaded release agreement for public demos.
+
+The catalog contains 135 interventions, 31 procedures and skills, 28 standards and 51 lineage links. The release reviewer includes one positive fixture and 13 rejection controls. The operator rejected the visual result of the first mobile package. That decision stands separately from successful browser and recovery tests. Physical iPhone acceptance remains open.
+
 ## v1.3.3 • BRS-SURFACE-PRESENTATION-003
 
 91 tests passed on the expanded registry. Replay confirmed the winning procedures and scores. The 131-record ranking remains archived. See verification/rankings-132.json and presentation/RELEASE.md.
@@ -91,3 +97,7 @@ Baseline f4a2edc had 133 records and passed 91 tests. Reviewed intake appended t
 98 tests include discovery and six inheritance tests. The synthetic two-band kernel demonstrates the review protocol. No production rendering, independent agent trial, physical iPhone check, executive acceptance or ecosystem-wide enforcement follows from that result. See [limitations](docs/INHERITANCE.md) and the separate release receipt for production hashes. Gateway access remains suspended.
 
 The first live coverage run rejected Lex4I’s tinted disabled text on both viewports. A disabled-state color correction at bf2611d restored the original threshold. The same release check then passed with access still suspended. No threshold changes.
+
+### Delivery qualification · v1.4.1
+
+The first replay diverged. The additional delivery language moved only the release-sync runner-up in the first case from 26 to 30. The preceding fixture and winners are preserved. One browser check expected ten case links and now verifies eleven, including the new delivery reference. The corrected run passed 112 tests including 14 randomized delivery fixtures. Both Chrome and WebKit navigated nine local layouts. Existing workspace restrictions remain in force. These fixture tests do not certify the Residence artwork or hardware.

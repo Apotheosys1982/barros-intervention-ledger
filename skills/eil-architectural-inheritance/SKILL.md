@@ -13,20 +13,22 @@ Reviewed source, lock and artifact digests, resolved symbols, two consumer ident
 
 ## Diagnose
 
-1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions.
+1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes.
 
 Possible mechanism — The production capability stayed inside an example. The release process never checked whether the shared implementation determined each consumer’s output.
 
 ## Correct within scope
 
-6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation.
+6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry.
 
 The production capability is the deliverable. Demonstrations consume and qualify it. Keep it reusable across projects, content, configurations and environments.
+Delivery behavior belongs to the production capability. Pin the authorized access mode, launcher and distribution profile independently from scene code.
 
 ## Validate
 
-9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence.
+9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations.
 Require two distinct consumers of one pinned implementation. Exercise unseen input, a replacement control and retained features. Reject stale proof and propagate verified upgrades.
+Reject an access mismatch, missing packaged loader, stale or oversized scene, broken retry, noninteractive shell or mismatched published recovery. Test a cold launch and action.
 
 - Canonical owner recovered
 - Project data separated
@@ -36,10 +38,11 @@ Require two distinct consumers of one pinned implementation. Exercise unseen inp
 - Historical behavior retained
 - Limitations recorded
 - Downstream revisions verified
+- Delivery path and access preserved
 
 ## Evidence and receipt
 
-Version 1.0.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
+Version 1.1.0 · proposed. Check each precedent against the current revision. Preserve approved neighboring behavior. Stop on conflicting authority or missing prerequisites.
 
 - [EIL-134](https://barros-intervention-ledger.netlify.app/#record/EIL-134) · Documented
 - [EIL-133](https://barros-intervention-ledger.netlify.app/#record/EIL-133) · Documented
@@ -52,5 +55,6 @@ Version 1.0.0 · proposed. Check each precedent against the current revision. Pr
 - [EIL-112](https://barros-intervention-ledger.netlify.app/#record/EIL-112) · Corroborated
 - [EIL-114](https://barros-intervention-ledger.netlify.app/#record/EIL-114) · Corroborated
 - [EIL-128](https://barros-intervention-ledger.netlify.app/#record/EIL-128) · Corroborated
+- [EIL-135](https://barros-intervention-ledger.netlify.app/#record/EIL-135) · Documented
 
 Return the affected revision, symptom, matching IDs, applicability and exclusions, authorized diff, fresh results including failures, limitations and rollback. A recorded precedent does not authorize operations.

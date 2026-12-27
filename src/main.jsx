@@ -995,10 +995,11 @@ function Study({ index }) {
               If the output ignores the change, stop the release.
             </p>
             <p>
-              <a href="https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md">
+              <a href="https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.1/docs/INHERITANCE.md">
                 Read the acceptance contract ↗
               </a>{" "}
               · <a href={byId["EIL-134"].url}>Inspect the Spatial report ↗</a>
+              {" "}· <a href="#record/EIL-135">Delivery regression · EIL-135</a>
             </p>
           </section>
           <section>

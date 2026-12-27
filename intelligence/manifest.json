@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.4.0",
+  "version": "1.4.1",
   "records": "data/records.json",
   "policies": [
     {
@@ -165,6 +165,12 @@
       "name": "Cumulative Architectural Inheritance",
       "rule": "The production capability is the deliverable. Demonstrations consume and qualify it. Keep it reusable across projects, content, configurations and environments.",
       "regression": "Require two distinct consumers of one pinned implementation. Exercise unseen input, a replacement control and retained features. Reject stale proof and propagate verified upgrades."
+    },
+    {
+      "id": "public-delivery-inheritance",
+      "name": "Public delivery inheritance",
+      "rule": "Delivery behavior belongs to the production capability. Pin the authorized access mode, launcher and distribution profile independently from scene code.",
+      "regression": "Reject an access mismatch, missing packaged loader, stale or oversized scene, broken retry, noninteractive shell or mismatched published recovery. Test a cold launch and action."
     }
   ],
   "items": [
@@ -450,7 +456,7 @@
     {
       "id": "release-sync",
       "name": "The public site serves an older build",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "origins": [
         "EIL-008",
         "EIL-011",
@@ -461,11 +467,13 @@
         "EIL-070",
         "EIL-072",
         "EIL-078",
-        "EIL-132"
+        "EIL-132",
+        "EIL-135"
       ],
       "policies": [
         "Release synchronization",
-        "Public application identity"
+        "Public application identity",
+        "Public delivery inheritance"
       ],
       "symptoms": [
         "stale deploy",
@@ -478,14 +486,15 @@
       "applies": "A published revision and delivery URL can be compared.",
       "avoid": "Do not replace a live build without release authority and rollback.",
       "evidence": "Tag commit, dependency lock, build manifest and live entry URL",
-      "diagnose": "Resolve the tag and final public URL. Compare served version and hashes to a clean build, including workers, sharing images and icons.",
-      "correct": "Correct the first stale link or cache identity. Promote the qualified artifact once and preserve the prior deploy.",
-      "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection. Start at GitHub. Check desktop and mobile behavior, installed identity and social artwork against the initial response. Run the Surface negative controls.",
+      "diagnose": "Resolve the tag and final public URL. Compare served version and hashes to a clean build, including workers, sharing images and icons. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes.",
+      "correct": "Correct the first stale link or cache identity. Promote the qualified artifact once and preserve the prior deploy. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry.",
+      "verify": "Open the normal user path again, verify each file and record the revision. Investigate unexpected host injection. Start at GitHub. Check desktop and mobile behavior, installed identity and social artwork against the initial response. Run the Surface negative controls. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations.",
       "checks": [
         "Revision matches",
         "Asset checksums verified",
         "Rollback available",
-        "Linked demo, mobile layout, install icons, launch path and link preview match the release"
+        "Linked demo, mobile layout, install icons, launch path and link preview match the release",
+        "Delivery path and access preserved"
       ],
       "qualification": "proposed",
       "history": [
@@ -496,10 +505,15 @@
         {
           "version": "1.1.0",
           "change": "Check the five public presentation surfaces before release closure."
+        },
+        {
+          "version": "1.2.0",
+          "change": "Include the delivery path and independent anonymous recovery after the Residence launch failure."
         }
       ],
       "projects": [
         "ALPINE",
+        "BARROS Spatial",
         "BARROS Surface",
         "Fieldnote",
         "Frontier Ground",
@@ -517,11 +531,13 @@
         "EIL-070": "Verified",
         "EIL-072": "Verified",
         "EIL-078": "Verified",
-        "EIL-132": "Documented"
+        "EIL-132": "Documented",
+        "EIL-135": "Documented"
       },
       "policyIds": [
         "release-synchronization",
-        "public-application-identity"
+        "public-application-identity",
+        "public-delivery-inheritance"
       ],
       "skill": "skills/eil-release-sync/SKILL.md",
       "regression": "check:release-sync"
@@ -2012,7 +2028,7 @@
     {
       "id": "architectural-inheritance",
       "name": "Verify cumulative architectural inheritance across independent consumers",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "origins": [
         "EIL-134",
         "EIL-133",
@@ -2024,10 +2040,12 @@
         "EIL-111",
         "EIL-112",
         "EIL-114",
-        "EIL-128"
+        "EIL-128",
+        "EIL-135"
       ],
       "policies": [
-        "Cumulative Architectural Inheritance"
+        "Cumulative Architectural Inheritance",
+        "Public delivery inheritance"
       ],
       "symptoms": [
         "demo-specific engine",
@@ -2041,9 +2059,9 @@
       "applies": "Start every BARROS project, recovery, engine upgrade and delivery change by identifying reusable capabilities. Apply to rendering, cognition, operations, animation, assets, documents, compilers and agent systems.",
       "avoid": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
       "evidence": "Reviewed source, lock and artifact digests, resolved symbols, two consumer identities, preserved feature baselines, matched settings, fresh independent challenges, captured outputs and limitations.",
-      "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions.",
-      "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation.",
-      "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence.",
+      "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes.",
+      "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry.",
+      "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations.",
       "checks": [
         "Canonical owner recovered",
         "Project data separated",
@@ -2052,13 +2070,18 @@
         "Distinct consumers and fresh inputs passed",
         "Historical behavior retained",
         "Limitations recorded",
-        "Downstream revisions verified"
+        "Downstream revisions verified",
+        "Delivery path and access preserved"
       ],
       "qualification": "proposed",
       "history": [
         {
           "version": "1.0.0",
           "change": "Require causal evidence across consumers after Residence 001."
+        },
+        {
+          "version": "1.1.0",
+          "change": "Include the delivery path and independent anonymous recovery after the Residence launch failure."
         }
       ],
       "projects": [
@@ -2083,10 +2106,12 @@
         "EIL-111": "Corroborated",
         "EIL-112": "Corroborated",
         "EIL-114": "Corroborated",
-        "EIL-128": "Corroborated"
+        "EIL-128": "Corroborated",
+        "EIL-135": "Documented"
       },
       "policyIds": [
-        "cumulative-architectural-inheritance"
+        "cumulative-architectural-inheritance",
+        "public-delivery-inheritance"
       ],
       "skill": "skills/eil-architectural-inheritance/SKILL.md",
       "regression": "check:architectural-inheritance"
@@ -2110,6 +2135,7 @@
       ],
       "BARROS Spatial": [
         "behavior-proof",
+        "release-sync",
         "resource-budget",
         "clean-restore",
         "editorial-focus",
@@ -2912,6 +2938,10 @@
       "public-application-identity": [
         "release-sync"
       ],
+      "public-delivery-inheritance": [
+        "release-sync",
+        "architectural-inheritance"
+      ],
       "public-workspace-suspension": [
         "workspace-isolation"
       ],
@@ -3398,6 +3428,10 @@
         "architectural-inheritance"
       ],
       "EIL-134": [
+        "architectural-inheritance"
+      ],
+      "EIL-135": [
+        "release-sync",
         "architectural-inheritance"
       ]
     },
