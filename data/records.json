@@ -3068,5 +3068,32 @@
     "source": "BRS-WORKFORGE-DAYONE-008 · BRS-WORKFORGE-INSTRUCTION-009 · December 28 operator intervention and independent review · WorkForge Preview 4.1",
     "checkpoint": "e11aede537e941cbe2aab08105540b95fa3ce020",
     "url": "https://github.com/Apotheosys1982/barros-workforge/blob/e11aede537e941cbe2aab08105540b95fa3ce020/curriculum/chapters.json"
+  },
+  {
+    "id": "EIL-139",
+    "at": "2026-12-28",
+    "type": "Repeat",
+    "project": "BARROS WorkForge",
+    "category": "Instructional relevance and independent review integrity",
+    "title": "Manual domain operations were accepted as a proxy for learning to direct AI",
+    "issue": "After EIL-136 and EIL-138, John P. Barros III identified a different systemic failure: a purchase-order row editor presented ordered and billed quantities, USD values, arithmetic and hold controls as part of learning AI. The form can work without requiring the learner to direct AI. The operator challenged why both prior usability audits and multidisciplinary reviews had not rejected this mismatch. Candidate evidence includes an exact AI build prompt and a working authored offline dashboard, but its guided workflow emphasizes changing supplied data and operating controls rather than directing AI to design, modify and verify the system.",
+    "decision": "John authorized BRS-WORKFORGE-INSTRUCTION-009-B within the existing campaign: audit all 40 techniques, 12 textbooks and every instructional studio, exercise, scenario, assessment, navigation and Mentor path. Remove, replace or relocate irrelevant administrative activities even if software tests pass. Each instructional component must teach a transferable AI competency, explain why, show how to direct AI with complete instructions, produce an inspectable result, verify it independently and transfer the method. Preserve genuine domain applications as optional demonstrations, not learning-outcome proxies.",
+    "reasoning": "The engineering acceptance criteria and prior independent reviews over-weighted operational correctness, interface discoverability and examples. The reviewer checked whether a task was usable, not whether performing it actually acquired the intended AI capability. Even the earlier independent corrective specification used the discrepancy fixture as a worked example. Council agreement did not supply independent evidence. This repeated operator intervention exposes a review failure by engineering, strategic specification and independent acceptance; the learner objective must independently govern all three.",
+    "observation": "The submitted 009 candidate describes a 'Find an overbilled order' reference file, using rows A 10/100 at $25, B 5/5 at $10 and C 4/4 at $15 and local hold actions. The operator's screenshot shows those values and controls. The candidate itself reports an authored reference and no novice evidence. A correct $2,250 variance, changing a field or holding a row cannot demonstrate prompt-directed construction or adaptation. It can be useful as a test oracle after AI-directed creation, not as the primary instructional objective.",
+    "result": "Direction only. The controlling 009-B amendment was dispatched to the active engineering campaign; no new implementation or instructional qualification asserted. The audit must classify every activity as retain, rewrite, remove or relocate; separately verify the actual AI-directed path and qualified Playground behavior. Retain EIL-136 transfer and EIL-138 instruction-first gates, with actual novice evidence required. Independent review must challenge relevance before technical acceptance. Corrective engineering and human evidence remain outstanding.",
+    "standard": "AI instructional relevance",
+    "competencies": [
+      "Technical instruction",
+      "Product engineering",
+      "UI/UX design",
+      "Quality assurance",
+      "Software verification",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Direction only",
+    "source": "BRS-WORKFORGE-INSTRUCTION-009-B · December 28 executive correction · operator screenshot and cited candidate chapter/portable example; private evidence withheld",
+    "checkpoint": null,
+    "url": "https://github.com/Apotheosys1982/barros-workforge"
   }
 ]

@@ -150,6 +150,11 @@
       "Instruction-first learning",
       "A person with absolutely no previous AI experience must be able to open any foundational lesson, understand its purpose, follow its instructions and reproduce its demonstrated result without requiring assistance from the instructor. Reading and observable examples precede guided modification and optional assessment. Preserve accessible reference navigation and existing qualified functions.",
       "Reject a foundational lesson that requires an answer, jargon knowledge, account or inference before exposing its explanation and complete worked example. Independently challenge a fresh novice with the demonstrated task, record help and actual artifact/result, then test transfer separately. Browser and model-driven exercises cannot replace observed human qualification."
+    ],
+    [
+      "AI instructional relevance",
+      "An instructional activity must teach the learner how to direct, configure, evaluate, build, automate or improve AI-enabled systems. Domain data and tool operation can illustrate or verify outcomes, but not substitute for a transferable AI competency. Independently review the educational objective before assessing software.",
+      "For every chapter, exercise, studio and Mentor path require competency, purpose, actual AI-directed process, complete instruction, outcome, independent verification and unfamiliar transfer. Reject a manual-only activity that can pass by editing a supplied field or operating a prebuilt application without practicing the target AI skill; a labeled reference demonstration may remain outside assessment. Require traceable before/after dispositions and no invented human outcomes."
     ]
   ],
   "competencies": [
@@ -547,6 +552,13 @@
       "Documented",
       "Teach before testing",
       "The later operator intervention adds instruction-first presentation and novice reproduction to the earlier practice-depth and independent transfer requirements."
+    ],
+    [
+      "EIL-138",
+      "EIL-139",
+      "Documented",
+      "Teach the intended AI competency",
+      "The subsequent operator intervention identified instructional relevance and independent review accountability in addition to instruction-first presentation."
     ]
   ],
   "studies": [

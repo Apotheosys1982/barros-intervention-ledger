@@ -1,5 +1,7 @@
 ## Unreleased source interventions
 
+- EIL-139: AI instructional relevance and independent review integrity; adds a manual-domain negative control and site-wide relevance audit. Instructional-depth advances to v1.2.0. No implementation or learner claim.
+
 - EIL-137: conversation reference interaction and architectural inheritance.
 - EIL-138: instruction-first learning, novice reproduction and exercise redesign. The instructional-depth procedure advances to v1.1.0; implementation and human acceptance remain open. [Details](docs/WORKFORGE.md).
 

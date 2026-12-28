@@ -62,3 +62,7 @@ BARROS-EIL-003 preserves EIL-133 and records a new governance decision in EIL-13
 ## December 28 · EIL-138
 
 [WorkForge follow-up](WORKFORGE.md) summarizes the operator review, earlier directly observed Preview 4.1 interaction and the coordinated corrective direction BRS-WORKFORGE-INSTRUCTION-009. Public source is pinned in the record. No private deliberations or independent human study are published.
+
+## December 28 · EIL-139
+
+[The WorkForge relevance review](WORKFORGE.md) summarizes the executive correction, synthetic example and prior independent review omission. The candidate report and screenshot are retained privately; public summaries do not expose raw exchanges or private infrastructure. No human instructional study or corrective implementation is claimed.

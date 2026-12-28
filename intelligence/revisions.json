@@ -234,5 +234,23 @@
       "Instruction-first learning"
     ],
     "parent": "8f968231cf830cdc45eafc9e53491afc0d2523aa"
+  },
+  {
+    "reason": "Record repeated systemic AI instructional relevance and independent review failure under 009-B, retaining depth and instruction-first gates.",
+    "source": "December 28 operator screenshot and correction; BRS-WORKFORGE-INSTRUCTION-009-B; candidate chapter and authored dashboard",
+    "add": [
+      "EIL-139"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "instructional-depth",
+        "1.2.0"
+      ]
+    ],
+    "policies": [
+      "AI instructional relevance"
+    ],
+    "parent": "26d5b36605dccb399a21fb5b7d8a716d9520c23c"
   }
 ]

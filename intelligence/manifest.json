@@ -183,6 +183,12 @@
       "name": "Instruction-first learning",
       "rule": "A person with absolutely no previous AI experience must be able to open any foundational lesson, understand its purpose, follow its instructions and reproduce its demonstrated result without requiring assistance from the instructor. Reading and observable examples precede guided modification and optional assessment. Preserve accessible reference navigation and existing qualified functions.",
       "regression": "Reject a foundational lesson that requires an answer, jargon knowledge, account or inference before exposing its explanation and complete worked example. Independently challenge a fresh novice with the demonstrated task, record help and actual artifact/result, then test transfer separately. Browser and model-driven exercises cannot replace observed human qualification."
+    },
+    {
+      "id": "ai-instructional-relevance",
+      "name": "AI instructional relevance",
+      "rule": "An instructional activity must teach the learner how to direct, configure, evaluate, build, automate or improve AI-enabled systems. Domain data and tool operation can illustrate or verify outcomes, but not substitute for a transferable AI competency. Independently review the educational objective before assessing software.",
+      "regression": "For every chapter, exercise, studio and Mentor path require competency, purpose, actual AI-directed process, complete instruction, outcome, independent verification and unfamiliar transfer. Reject a manual-only activity that can pass by editing a supplied field or operating a prebuilt application without practicing the target AI skill; a labeled reference demonstration may remain outside assessment. Require traceable before/after dispositions and no invented human outcomes."
     }
   ],
   "items": [
@@ -2151,14 +2157,16 @@
     {
       "id": "instructional-depth",
       "name": "Test whether a learner can transfer a skill",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "origins": [
         "EIL-136",
-        "EIL-138"
+        "EIL-138",
+        "EIL-139"
       ],
       "policies": [
         "Instructional outcome evidence",
-        "Instruction-first learning"
+        "Instruction-first learning",
+        "AI instructional relevance"
       ],
       "symptoms": [
         "shallow curriculum",
@@ -2173,15 +2181,18 @@
         "hidden worked example",
         "copyable prompts missing",
         "browser dashboard learning",
-        "textbook before quiz"
+        "textbook before quiz",
+        "domain task mistaken for AI education",
+        "manual form without AI directed work",
+        "instructional relevance"
       ],
-      "cause": "Engineering optimized for coverage and measured the controls it built instead of observing the learner perform the requested job. The instructional sequence may also ask for a skill before explaining and demonstrating it.",
-      "applies": "A training product claims competence, readiness or instructional completeness on the strength of visible content, guided answers or automated runs. Also applies when a first-day learner cannot discover or reproduce the demonstrated result from the lesson itself.",
+      "cause": "Engineering optimized for coverage and measured the controls it built instead of observing the learner perform the requested job. The instructional sequence may also ask for a skill before explaining and demonstrating it. A review may also validate the wrong educational object: manual job operation instead of learning to direct AI.",
+      "applies": "A training product claims competence, readiness or instructional completeness on the strength of visible content, guided answers or automated runs. Also applies when a first-day learner cannot discover or reproduce the demonstrated result from the lesson itself. Also when exercises teach domain operation rather than a transferable AI capability.",
       "avoid": "Retain software regression checks. Do not grade open reasoning by keyword or a model’s opinion alone. Use authorized synthetic material and never publish private learner activity.",
-      "evidence": "Original professional objective, prior lesson and claim, learner-created artifact, new scenario, independent expected result, help provided, failure and revision, and separate human decision",
-      "diagnose": "Recover the prior objective and current lesson. Begin as a first-day learner: find the chapter, identify its plain-language purpose and locate the complete example without answering anything or enabling model inference. Trace required clicks and terminology. Follow the demonstrated steps with the expected inputs and outputs. Then separately test the task an employee should perform unaided. Remove disclosed solutions only for the independent transfer assessment; identify the first missing decision.",
-      "correct": "Build one coherent article and guided practice path before scaling. Explain the problem and vocabulary, show a complete copyable prompt with sufficient synthetic inputs, expected result and verified runnable artifact where relevant. Teach exactly how to run, inspect, modify and recover it. Display worked contrasts immediately. Replace confusing exercises with guided practical modifications; provide feedback, revision and optional independent challenges after instruction. Keep a single canonical content store, stable methodology identifiers, accessible reference navigation and existing qualified studios. No mandatory accounts or models for foundational reading. Preserve outstanding gaps.",
-      "verify": "First challenge an actual independent novice to open a foundational lesson, understand its purpose, follow its instructions and reproduce the shown result unaided. Record lesson ID, source revision, context, elapsed time, assistance, expected result and actual artifact; a blocked or unobserved human trial is non-green. Require full foundational coverage before qualification. Independently define a materially different transfer task with its own expected outcome, not a memorized answer. Observe explanation, error repair and recovery. Test accessible reading, model-disabled navigation, copying, links and artifact export separately from human outcomes. Distinguish emulation from physical-device and assistive technology acceptance.",
+      "evidence": "Original professional objective, prior lesson and claim, learner-created artifact, new scenario, independent expected result, help provided, failure and revision, and separate human decision Relevance inventory, exact AI instructions, actual or clearly labeled reference artifact, trace of learner-directed changes and independently determined transfer criteria.",
+      "diagnose": "Recover the original learning objective independently of engineering tests. Inventory all routes, chapters, exercises, studios and guidance. Ask whether a user can complete the activity without practicing the stated AI skill, e.g. by editing a supplied field or clicking a prebuilt hold control. Record purpose, actual AI-directed interaction, exact instruction, result, independent verification and transfer. Identify activities with missing or substituted requirements. Separately test first-day discovery and visible worked examples without mandatory inference or answers. Then challenge the independently defined unfamiliar task without disclosed solutions.",
+      "correct": "Teach concepts and show exact reusable prompts with synthetic inputs, expected outputs and reference provenance before practice. Have learners direct AI to create or revise an artifact, compare decisions or configure a workflow, check the result against independent criteria, and recover or adapt it. Model-off reference walkthroughs remain available but not proof of actual AI use. Rewrite, remove or relocate activities that primarily teach domain administration; keep genuine applications as labeled demonstrations. Retain a coherent reference library, stable technique identifiers, accessible ungated reading, approved infrastructure and qualified Playground functions. Separate optional independent challenges from guided instruction.",
+      "verify": "Review each activity's AI competency mapping, input prompt, outcome and actual learner-directed step. Add a negative control: a manual-only task cannot satisfy an AI-directed capability gate even when its numbers and UI are correct. Separately verify authored references, actual software, novice reproduction without instructor assistance and unfamiliar transfer without answer key. Record per-lesson outcome, context, assistance, device, time and blockers; no self-attestation or AI trial substitutes for a human. Verify existing regressions, privacy, accessibility and publication gates. Preserve independent reviewer responsibility and do not let a consensus or passed engineering test override missing relevance evidence.",
       "checks": [
         "Professional task and independent criteria defined",
         "Worked contrast and learner-authored attempt observed",
@@ -2193,7 +2204,11 @@
         "Guided task includes copyable prompt inputs and observable expected result",
         "Reference reading and example access ungated with model disabled",
         "True novice independently reproduces each foundational result without instructor assistance",
-        "Guided reproduction and separate unfamiliar transfer reported independently"
+        "Guided reproduction and separate unfamiliar transfer reported independently",
+        "Every learning activity has a traceable transferable AI competency and disposition",
+        "Learner directs AI through a complete instruction and verifies the resulting artifact or outcome",
+        "Manual domain-only operation cannot satisfy AI learning acceptance",
+        "Independent reviewer challenges relevance before accepting functional results"
       ],
       "qualification": "proposed",
       "history": [
@@ -2204,6 +2219,10 @@
         {
           "version": "1.1.0",
           "change": "EIL-138 adds the mandatory instruction-first sequence and independent novice reproduction following the Preview 4.1 operator intervention. Curriculum and human acceptance remain open."
+        },
+        {
+          "version": "1.2.0",
+          "change": "EIL-139 adds a site-wide AI instructional relevance review and explicit manual-only negative control; independent reviewers must evaluate the actual educational objective."
         }
       ],
       "projects": [
@@ -2211,11 +2230,13 @@
       ],
       "evidenceStatus": {
         "EIL-136": "Documented",
-        "EIL-138": "Documented"
+        "EIL-138": "Documented",
+        "EIL-139": "Documented"
       },
       "policyIds": [
         "instructional-outcome-evidence",
-        "instruction-first-learning"
+        "instruction-first-learning",
+        "ai-instructional-relevance"
       ],
       "skill": "skills/eil-instructional-depth/SKILL.md",
       "regression": "check:instructional-depth"
@@ -2540,6 +2561,9 @@
       "documentation without runtime lineage": [
         "architectural-inheritance"
       ],
+      "domain task mistaken for AI education": [
+        "instructional-depth"
+      ],
       "duplicate counts": [
         "behavior-proof"
       ],
@@ -2606,6 +2630,9 @@
       "installed app": [
         "viewport"
       ],
+      "instructional relevance": [
+        "instructional-depth"
+      ],
       "invalid proposal": [
         "draft-review"
       ],
@@ -2629,6 +2656,9 @@
       ],
       "long clip": [
         "progressive-audio"
+      ],
+      "manual form without AI directed work": [
+        "instructional-depth"
       ],
       "matching fields wrong price": [
         "independent-reconciliation"
@@ -3041,6 +3071,9 @@
     "policy": {
       "agentcapabilityparity": [
         "agent-parity"
+      ],
+      "ai-instructional-relevance": [
+        "instructional-depth"
       ],
       "approved-work-preservation": [
         "preserve-approved"
@@ -3609,6 +3642,9 @@
         "architectural-inheritance"
       ],
       "EIL-138": [
+        "instructional-depth"
+      ],
+      "EIL-139": [
         "instructional-depth"
       ]
     },

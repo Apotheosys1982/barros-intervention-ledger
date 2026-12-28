@@ -52,3 +52,7 @@ For instructional claims read [the WorkForge intervention](docs/WORKFORGE.md) an
 ## EIL-138 · Instruction-first learning
 
 Read [the WorkForge follow-up](docs/WORKFORGE.md) and [instructional-depth v1.1.0](skills/eil-instructional-depth/SKILL.md). Teach before testing. Expose complete examples and guided steps without required answers, inference or accounts. Require observed independent first-day learner reproduction for every foundational lesson; qualify unfamiliar transfer separately. Do not claim educational acceptance from software tests.
+
+## EIL-139 · AI instructional relevance
+
+Apply [the WorkForge relevance follow-up](docs/WORKFORGE.md) and [instructional-depth](skills/eil-instructional-depth/SKILL.md) before accepting any AI education feature. Independently define the target AI competency before inspecting green software results; manual domain-only procedures, a prebuilt reference or council consensus cannot qualify the learning outcome. Require a route-by-route relevance audit and explicit AI-directed instruction, artifact, independent verification and transfer. Preserve true-novice evidence gates.

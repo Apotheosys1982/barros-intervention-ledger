@@ -1,6 +1,6 @@
 # BARROS Engineering Intervention Ledger
 
-**Unreleased source updates:** EIL-137 and EIL-138 bring this source registry to 138 records and 30 standards. The tagged public v1.4.2 edition described below remains unchanged. See [instruction-first learning](docs/WORKFORGE.md) and [source ledger](LEDGER.md).
+**Unreleased source updates:** EIL-137 through EIL-139 bring this source registry to 139 records and 31 standards. The tagged public v1.4.2 edition described below remains unchanged. See [instruction-first learning](docs/WORKFORGE.md) and [source ledger](LEDGER.md).
 
 [![Engineering Intervention Ledger v1.4.2](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.2) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
 
