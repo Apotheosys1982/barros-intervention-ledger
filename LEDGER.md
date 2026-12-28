@@ -132,3 +132,7 @@ John required executable enforcement after the pilot's component checks left a s
 | The project dropdown was shorter than the adjacent search field. | Aligned controls and repeated desktop and mobile checks. | Both engines passed at five widths. |
 
 Public evidence includes synthetic fixture code and technical receipts. Actual operator conversations, credentials, foreign implementations and private working files are excluded. Interface interoperability does not authorize changes to other products.
+
+## EIL-139 · 009-B hosted retest
+
+The [corrective follow-up](docs/WORKFORGE.md#eil-139-follow-up--hosted-instruction-and-007-a-evidence-recurrence) records six reviewed failures, including a regression in the distinction between byte identity and factual support. Engineering evidence is partial. Independent closure remains open.
