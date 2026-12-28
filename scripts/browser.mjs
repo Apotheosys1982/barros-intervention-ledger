@@ -127,6 +127,7 @@ try {
       "record/EIL-134",
       "record/EIL-135",
       "record/EIL-136",
+      "record/EIL-137",
       "study/8",
       "procedure/instructional-depth",
       "record/EIL-130",
@@ -138,6 +139,10 @@ try {
       await p.goto(base + "/#" + route);
       await check(route.replace("/", "_"));
       assert((await p.locator("main a").count()) > 0);
+      if (route === "record/EIL-137") {
+        assert.match(await p.locator(".split").innerText(), /composer/i);
+        assert.equal(await p.locator('.split a[href="#procedure/stream-feedback"]').count(), 1);
+      }
       if (route === "record/EIL-136") {
         assert.match(await p.locator(".split").innerText(), /too little to practice/i);
         assert.match(await p.locator(".split").innerText(), /Partial/);

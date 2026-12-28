@@ -3018,5 +3018,29 @@
     "source": "BRS-WORKFORGE-APPLIED-002 · operator review, December 28, 2026 · WorkForge previews 1–3 · correction 44a0d80 · workshop tests and release checks",
     "checkpoint": "44a0d80de0e4c2c76b4a90ae91ff42a32c617028",
     "url": "https://github.com/Apotheosys1982/barros-workforge/blob/44a0d80de0e4c2c76b4a90ae91ff42a32c617028/docs/WORKSHOP.md"
+  },
+  {
+    "id": "EIL-137",
+    "at": "2026-12-28",
+    "type": "Decision",
+    "project": "BARROS WorkForge",
+    "category": "Interaction design and architectural inheritance",
+    "title": "A Chat destination opened a lesson form and missed the existing Fieldnote conversation experience",
+    "issue": "John P. Barros III specified a first-class conversation workspace and identified Fieldnote as the reference. Codex added navigation and expanded the contextual lesson form. The result put lesson selection, instructional copy and storage controls ahead of the conversation. John had to intervene repeatedly to obtain the requested professional composer, mobile behavior, progressive text and three blinking lights. Codex then investigated the model workers before inspecting the display code that already supplied the behavior.",
+    "decision": "John directed engineering to reuse the existing Fieldnote implementation, deliver the chat experience on mobile and record the intervention. The original work order already established that obligation. Codex was responsible for tracing the reference through the visible interaction before proposing more implementation work.",
+    "reasoning": "A route check showed that a page opened. An inference check showed that an answer arrived. Neither checked the experience between those events. Fieldnote receives chunks inside its worker, validates a completed response and reveals it in the UI. Inspecting the worker alone led to an unnecessary proposal to forward unreviewed chunks. Repeating the requirements cost the operator time and returned design and integration review to the person who had delegated it.",
+    "observation": "Fieldnote d8dd81c, src/app.js lines 163–197 and 268–286, owns progressive display and the thinking indicator. WorkForge owners.mjs verifies the source and scopes these functions and composer styles. An early mobile test also found Send outside the reduced viewport. A narrow breakpoint hid the guide control. WorkForge corrected both. The chat tests cover navigation, conversation, persistence, restoration and constrained viewport behavior.",
+    "result": "Candidate 3c8f044 includes a dedicated conversation screen. On the 8 GB Mac, a cached WebGPU trial observed all three brightness phases and 121 intermediate display lengths, then stopped a second generation without saving it. The one-tab run requested no model download. Separate WebKit checks covered 320, 390 and 430 pixels and a 360-pixel-high viewport. These are browser observations. Physical iPhone keyboard, VoiceOver, independent review, visual acceptance and production promotion remain open.",
+    "standard": "Cumulative Architectural Inheritance",
+    "competencies": [
+      "Systems architecture",
+      "Software verification",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Partial",
+    "source": "BRS-WORKFORGE-PLAYGROUND-004 · December 28 operator correction · Fieldnote rc.20 · WorkForge owners.mjs, tests/chat-cached.mjs and tests/chat-mobile.mjs",
+    "checkpoint": "3c8f044e84f815bbbb23b89dd340fba577918326",
+    "url": "https://github.com/Apotheosys1982/barros-workforge/blob/3c8f044e84f815bbbb23b89dd340fba577918326/tests/chat-cached.mjs"
   }
 ]

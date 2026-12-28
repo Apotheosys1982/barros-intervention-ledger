@@ -196,5 +196,25 @@
       "Instructional outcome evidence"
     ],
     "parent": "b9428d80c25518cc5af705d0434f9346e286243e"
+  },
+  {
+    "reason": "Capture repeated executive correction of a route-only interpretation of first-class chat.",
+    "source": "BRS-WORKFORGE-PLAYGROUND-004 · December 28 operator correction · Fieldnote rc.20 · WorkForge owners.mjs, tests/chat-cached.mjs and tests/chat-mobile.mjs",
+    "add": [
+      "EIL-137"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "architectural-inheritance",
+        "1.2.0"
+      ],
+      [
+        "stream-feedback",
+        "1.1.0"
+      ]
+    ],
+    "policies": [],
+    "parent": "9a811b73366319efe48fa63371b0098bdb8dc5c3"
   }
 ]

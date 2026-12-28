@@ -991,14 +991,16 @@
   {
     "id": "stream-feedback",
     "name": "Slow operations appear frozen",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "origins": [
       "EIL-065",
       "EIL-068",
-      "EIL-081"
+      "EIL-081",
+      "EIL-137"
     ],
     "policies": [
-      "Progressive delivery"
+      "Progressive delivery",
+      "Cumulative Architectural Inheritance"
     ],
     "symptoms": [
       "blinking dots",
@@ -1013,7 +1015,7 @@
     "evidence": "Frame sequence, reduced motion preference and completion trace",
     "diagnose": "Inspect multiple frames across an actual wait. Compare time to acknowledgement and first permitted content against completion.",
     "correct": "Render pending state before expensive work. Update progress accessibly and stream approved content without duplicating the final reply.",
-    "verify": "Exercise slow, fast, canceled and failed tasks. Check that no stale pending state remains.",
+    "verify": "Exercise slow, fast, canceled and failed tasks. Check that no stale pending state remains. Observe changing light states and intermediate text lengths in a real conversation. Check validation before display, conditional scroll following, skip and stop. Repeat on a narrow viewport with a long draft and confirm the send control stays reachable.",
     "checks": [
       "Pending visible",
       "Completion clears pending"
@@ -1023,6 +1025,10 @@
       {
         "version": "1.0.0",
         "change": "Extracted from the cited interventions."
+      },
+      {
+        "version": "1.1.0",
+        "change": "Exercise the Fieldnote renderer inherited by WorkForge after the operator identified missing pending and reveal states."
       }
     ]
   },
@@ -1288,7 +1294,7 @@
   {
     "id": "architectural-inheritance",
     "name": "Verify cumulative architectural inheritance across independent consumers",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "origins": [
       "EIL-134",
       "EIL-133",
@@ -1301,7 +1307,8 @@
       "EIL-112",
       "EIL-114",
       "EIL-128",
-      "EIL-135"
+      "EIL-135",
+      "EIL-137"
     ],
     "policies": [
       "Cumulative Architectural Inheritance",
@@ -1313,15 +1320,18 @@
       "hard-coded scene assumptions",
       "second project lost historical features",
       "documentation without runtime lineage",
-      "successful demonstration failed portability"
+      "successful demonstration failed portability",
+      "chat route without a professional composer",
+      "missing thinking dots",
+      "chat response appears all at once"
     ],
     "cause": "The production capability stayed inside an example. The release process never checked whether the shared implementation determined each consumer’s output.",
     "applies": "Start every BARROS project, recovery, engine upgrade and delivery change by identifying reusable capabilities. Apply to rendering, cognition, operations, animation, assets, documents, compilers and agent systems.",
     "avoid": "Do not execute unreviewed code, approve your own substitution, republish restricted assets or treat an import, demo or old receipt as sufficient proof.",
     "evidence": "Reviewed source, lock and artifact digests, resolved symbols, two consumer identities, preserved feature baselines, matched settings, fresh independent challenges, captured outputs and limitations.",
-    "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes.",
+    "diagnose": "1. Name the production capability and owner. 2. Separate reusable infrastructure from project content. 3. Recover canonical versions and strongest qualified behavior. 4. Trace resolved runtime bytes to observable effects. 5. Identify hard-coded names, dimensions, data and delivery assumptions. Compare approved access, canonical launcher, package, texture and transfer budgets against the strongest prior delivery. Distinguish screen reports from reproduced causes. For interaction inheritance, trace the source product from input through pending state, validation, rendering, interruption and recovery. Compare the empty and active screens on a phone before coding.",
     "correct": "6. Reject unauthorized replacements. Extend the owner through parameters when necessary. 7. Run two materially different consumers and an unseen input without engine edits. 8. Preserve prior feature and quality controls. Compare matched outputs and challenge a disconnected implementation. Retain the approved delivery implementation and explicitly disclose profile changes. Never infer private access or relax a protected entry.",
-    "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations.",
+    "verify": "9. Record unresolved limitations and withheld approvals. 10. Propagate verified owner improvements, pin new digests and rerun downstream gates. Use the reviewer contract at https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md and retain fresh failure evidence. For public demos test anonymous root entry, forced retry, hash agreement, a real action in mobile and desktop browsers and GitHub recovery. Preserve physical-device limitations. Reject a route-only pass. With one tab and a fresh prompt observe three changing lights during actual latency, intermediate visible text, skip, stop, restored history and a reachable Send control with a reduced viewport. Distinguish reviewed display from raw token streaming. Test reduced motion separately.",
     "checks": [
       "Canonical owner recovered",
       "Project data separated",
@@ -1331,7 +1341,8 @@
       "Historical behavior retained",
       "Limitations recorded",
       "Downstream revisions verified",
-      "Delivery path and access preserved"
+      "Delivery path and access preserved",
+      "Reference interaction exercised through completion and cancellation on desktop and narrow screens"
     ],
     "qualification": "proposed",
     "history": [
@@ -1342,6 +1353,10 @@
       {
         "version": "1.1.0",
         "change": "Include the delivery path and independent anonymous recovery after the Residence launch failure."
+      },
+      {
+        "version": "1.2.0",
+        "change": "Record the WorkForge chat intervention and require observable interaction parity with the reference."
       }
     ]
   },

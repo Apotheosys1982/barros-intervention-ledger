@@ -71,6 +71,9 @@ test("replay frozen trials and compare both arms", () => {
   assert.deepEqual(prior[0][1], ["release-sync", 26]);
   prior[0][1][1] = 30;
   assert.deepEqual(rankings, prior);
+  // EIL-137 adds feedback evidence to the audio query. Only this nonwinner moves.
+  assert.deepEqual(rankings[1].splice(4, 1), [["stream-feedback", 4]]);
+  rankings[1].splice(2, 0, ["stream-feedback", 7]);
   assert.deepEqual(
     read("verification/rankings-134.json").map((rows) =>
       rows.filter(([id]) => id !== "architectural-inheritance"),

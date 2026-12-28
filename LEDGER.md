@@ -1,3 +1,11 @@
+## EIL-137 · WorkForge chat interaction · December 28, 2026
+
+John P. Barros III had to repeat an existing requirement after Codex delivered the shape of a lesson form under a Chat link. The requested reference already handled the wait, reveal and cancellation sequence. Engineering missed that code when it inspected inference first. See [the full decision](data/records.json) and [the source test](https://github.com/Apotheosys1982/barros-workforge/blob/3c8f044e84f815bbbb23b89dd340fba577918326/tests/chat-cached.mjs).
+
+The revised [inheritance](skills/eil-architectural-inheritance/SKILL.md) and [feedback](skills/eil-stream-feedback/SKILL.md) procedures require inspection of the rendered interaction through cancellation. A mobile viewport check caught an unreachable Send control. The corrected evaluation candidate showed three changing lights and progressive disclosure after validation. Operator acceptance remains open. This entry does not promote a product or a procedure.
+
+The first registry replay exposed a changed search ranking. Stream feedback moved from four points to seven on the audio query. The regression now checks that precise change while retaining every original winner, score and trial artifact. All 113 tests passed. Chrome and WebKit opened EIL-137 and its procedure link at nine widths each. These checks apply to this source update. The published application remains on its previous release.
+
 ## What’s new in BARROS Engineering Intervention Ledger v1.4.2
 
 [Read EIL-136](https://barros-intervention-ledger.netlify.app/#record/EIL-136) · [Case study 8](https://barros-intervention-ledger.netlify.app/#study/8) · [Review procedure](https://barros-intervention-ledger.netlify.app/#procedure/instructional-depth)
