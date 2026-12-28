@@ -145,6 +145,11 @@
       "Instructional outcome evidence",
       "Define what a learner must produce, explain, repair and transfer before counting curriculum coverage. Report exposure, software behavior, assisted practice and observed independent performance separately.",
       "Withhold proficiency claims if a scripted walkthrough, copied answer or a cosmetic data change can satisfy the assessment. Preserve the original failure and test an unfamiliar task with an independent reviewer."
+    ],
+    [
+      "Instruction-first learning",
+      "A person with absolutely no previous AI experience must be able to open any foundational lesson, understand its purpose, follow its instructions and reproduce its demonstrated result without requiring assistance from the instructor. Reading and observable examples precede guided modification and optional assessment. Preserve accessible reference navigation and existing qualified functions.",
+      "Reject a foundational lesson that requires an answer, jargon knowledge, account or inference before exposing its explanation and complete worked example. Independently challenge a fresh novice with the demonstrated task, record help and actual artifact/result, then test transfer separately. Browser and model-driven exercises cannot replace observed human qualification."
     ]
   ],
   "competencies": [
@@ -535,6 +540,13 @@
       "Interpretation",
       "Separate the task from the test",
       "Use an independently defined outcome and preserve untested obligations when reporting progress."
+    ],
+    [
+      "EIL-136",
+      "EIL-138",
+      "Documented",
+      "Teach before testing",
+      "The later operator intervention adds instruction-first presentation and novice reproduction to the earlier practice-depth and independent transfer requirements."
     ]
   ],
   "studies": [

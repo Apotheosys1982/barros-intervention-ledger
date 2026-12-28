@@ -58,3 +58,7 @@ BARROS-EIL-003 preserves EIL-133 and records a new governance decision in EIL-13
 ## December 28 · EIL-136
 
 [WorkForge review and public evidence](WORKFORGE.md) separates operator judgment, authored tests and independent learner observation. The private conversation is withheld. EIL-111 and EIL-114 are editorial analogies. No new participant study is claimed.
+
+## December 28 · EIL-138
+
+[WorkForge follow-up](WORKFORGE.md) summarizes the operator review, earlier directly observed Preview 4.1 interaction and the coordinated corrective direction BRS-WORKFORGE-INSTRUCTION-009. Public source is pinned in the record. No private deliberations or independent human study are published.

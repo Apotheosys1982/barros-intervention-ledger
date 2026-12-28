@@ -216,5 +216,23 @@
     ],
     "policies": [],
     "parent": "9a811b73366319efe48fa63371b0098bdb8dc5c3"
+  },
+  {
+    "reason": "Record repeated instructional usability failure and prevent assessment-before-instruction while preserving independent transfer criteria.",
+    "source": "WorkForge Preview 4.1 public source and December 28 operator intervention; BRS-WORKFORGE-INSTRUCTION-009",
+    "add": [
+      "EIL-138"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "instructional-depth",
+        "1.1.0"
+      ]
+    ],
+    "policies": [
+      "Instruction-first learning"
+    ],
+    "parent": "8f968231cf830cdc45eafc9e53491afc0d2523aa"
   }
 ]

@@ -1,3 +1,8 @@
+## Unreleased source interventions
+
+- EIL-137: conversation reference interaction and architectural inheritance.
+- EIL-138: instruction-first learning, novice reproduction and exercise redesign. The instructional-depth procedure advances to v1.1.0; implementation and human acceptance remain open. [Details](docs/WORKFORGE.md).
+
 ## What’s new in BARROS Engineering Intervention Ledger v1.4.2
 
 [Read EIL-136](https://barros-intervention-ledger.netlify.app/#record/EIL-136) · [Case study 8](https://barros-intervention-ledger.netlify.app/#study/8) · [Review procedure](https://barros-intervention-ledger.netlify.app/#procedure/instructional-depth)

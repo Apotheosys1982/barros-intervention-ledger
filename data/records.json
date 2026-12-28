@@ -3042,5 +3042,31 @@
     "source": "BRS-WORKFORGE-PLAYGROUND-004 · December 28 operator correction · Fieldnote rc.20 · WorkForge owners.mjs, tests/chat-cached.mjs and tests/chat-mobile.mjs",
     "checkpoint": "3c8f044e84f815bbbb23b89dd340fba577918326",
     "url": "https://github.com/Apotheosys1982/barros-workforge/blob/3c8f044e84f815bbbb23b89dd340fba577918326/tests/chat-cached.mjs"
+  },
+  {
+    "id": "EIL-138",
+    "at": "2026-12-28",
+    "type": "Repeat",
+    "project": "BARROS WorkForge",
+    "category": "Instructional usability and information architecture",
+    "title": "WorkForge asked beginners to demonstrate knowledge before teaching it",
+    "issue": "After EIL-136 increased practice depth, the public Preview 4.1 still privileged exercises, forms, hidden worked answers and specialist controls over accessible instruction. John P. Barros III found the lessons and exercises confusing for a first-day AI user and rejected the instructional architecture. A separate review found the introductory prompt lesson requested an attempt before exposing the complete example; the dashboard path presented harness and graph controls before a usable artifact. The resident guide gave abstract advice to a novice asking for exact first steps.",
+    "decision": "John required a complete instructional and exercise redesign, not merely relocated assessments: a textbook-like, interconnected library with plain-language chapters, visible worked examples, complete copyable prompts, runnable browser artifacts and guided modifications before optional independent practice. Teach before testing; explain before delegating; demonstrate before demanding proficiency. Preserve working studios, application integrations and presentation standards while introducing their complexity progressively.",
+    "reasoning": "EIL-136 addressed insufficient practice and unsupported proficiency claims. This recurrence exposes an earlier failure in the learning sequence: the system assumes the knowledge it is supposed to teach. More exercises or passing UI tests cannot establish that a novice can find, understand and reproduce an example. Treat readable instruction and practical human task completion as distinct prerequisites for assessment, not incidental content around a form.",
+    "observation": "The public source contains substantive chapter material and synthetic tasks, including a distributor order requiring 10 units with 8 received. The direct review found that discovery, presentation and exercise sequencing still impose prior knowledge. Browser-native development and deployment literacy must be taught from a complete standalone example before advanced infrastructure choices, including accurate distinctions between offline files, hosted applications and controlled gateways.",
+    "result": "Correction specified in BRS-WORKFORGE-INSTRUCTION-009 following independent review and a two-model advisory comparison. Existing production remains unchanged. Engineering is assigned to rewrite all 40 methodology paths and their exercises within a coherent 12-subject reference structure. Independent novice trials, regression checks, accessible reading/navigation and executive acceptance remain open. Neither documentation nor an AI-operated walkthrough proves human instructional effectiveness.",
+    "standard": "Instruction-first learning",
+    "competencies": [
+      "Technical instruction",
+      "UI/UX design",
+      "Product engineering",
+      "Quality assurance",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Direction only",
+    "source": "BRS-WORKFORGE-DAYONE-008 · BRS-WORKFORGE-INSTRUCTION-009 · December 28 operator intervention and independent review · WorkForge Preview 4.1",
+    "checkpoint": "e11aede537e941cbe2aab08105540b95fa3ce020",
+    "url": "https://github.com/Apotheosys1982/barros-workforge/blob/e11aede537e941cbe2aab08105540b95fa3ce020/curriculum/chapters.json"
   }
 ]

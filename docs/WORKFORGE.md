@@ -45,3 +45,15 @@ Before scaling a curriculum, name the job a learner should be able to perform. H
 An actionable negative control is a reviewer who follows every offered answer but cannot repair a changed source. Preserve their guided progress. Reject any claim of independent transfer. If no learner has been observed, report the absence plainly. Proficiency, workplace outcomes, physical iPhone behavior and executive acceptance remain open.
 
 [Record](https://barros-intervention-ledger.netlify.app/#record/EIL-136) · [Case study](https://barros-intervention-ledger.netlify.app/#study/8) · [Proposed diagnostic](../skills/eil-instructional-depth/SKILL.md)
+
+## EIL-138 · Instruction before assessment · December 28, 2026
+
+John P. Barros III rejected the exercise-first instructional experience after independently trying WorkForge Preview 4.1. EIL-136 addressed depth of practice and independent transfer; this new intervention addresses the prerequisite: the user must have an actual lesson to read, a complete demonstration to observe and a guided practical result to reproduce before being asked to demonstrate competence.
+
+The introductory lesson asked for an attempt before exposing the worked answer, and the dashboard route presented specialist controls before a first usable artifact. The public source contains chapter prose and synthetic exercises, so this is not a claim that all instructional material was absent. It is a failure of delivery, discoverability, sequence and beginner comprehension. The independent review and subsequent advisory synthesis support a coordinated redesign under BRS-WORKFORGE-INSTRUCTION-009. No private advisory configurations or raw correspondence are published.
+
+**Controlling doctrine:** Teach before testing. Explain before delegating. Demonstrate before demanding proficiency. A person with absolutely no previous AI experience must be able to open any foundational lesson, understand its purpose, follow its instructions and reproduce its demonstrated result without requiring assistance from the instructor.
+
+Retain the qualified interactive infrastructure, but rewrite the articles, exercises and learning paths. Begin with readable, interconnected chapters, immediately visible copyable prompts, synthetic inputs, expected outputs, runnable examples and guided modifications. Provide optional independent transfer tasks after instruction. Preserve the 40 methodology identifiers across a coherent reference library; teach browser-native development and deployment literacy explicitly. Do not equate a model-generated walkthrough or a green regression suite with independent human comprehension.
+
+See [the structured intervention](../data/records.json), [source chapter material](https://github.com/Apotheosys1982/barros-workforge/blob/e11aede537e941cbe2aab08105540b95fa3ce020/curriculum/chapters.json) and [updated diagnostic](../skills/eil-instructional-depth/SKILL.md). Engineering implementation, independent human acceptance and release promotion remain open.

@@ -48,3 +48,7 @@ Before public rollout, pin the strongest qualified launcher, approved access, so
 ## EIL-136 · Instructional quality
 
 For instructional claims read [the WorkForge intervention](docs/WORKFORGE.md) and [the proposed diagnostic](skills/eil-instructional-depth/SKILL.md). Separate software tests from learner observation, record assistance and leave transfer open without a fresh independently reviewed task.
+
+## EIL-138 · Instruction-first learning
+
+Read [the WorkForge follow-up](docs/WORKFORGE.md) and [instructional-depth v1.1.0](skills/eil-instructional-depth/SKILL.md). Teach before testing. Expose complete examples and guided steps without required answers, inference or accounts. Require observed independent first-day learner reproduction for every foundational lesson; qualify unfamiliar transfer separately. Do not claim educational acceptance from software tests.
