@@ -178,5 +178,23 @@
       "Public delivery inheritance"
     ],
     "parent": "ca9c1b65a3c57d55016064b9292ada670737b12a"
+  },
+  {
+    "reason": "Record the operator intervention when WorkForge software coverage obscured insufficient instructional depth and create a separate transfer review.",
+    "source": "BRS-WORKFORGE-APPLIED-002 · operator review, December 28, 2026 · WorkForge previews 1–3 · correction 44a0d80 · workshop tests and release checks",
+    "add": [
+      "EIL-136"
+    ],
+    "revise": [],
+    "procedures": [
+      [
+        "instructional-depth",
+        "1.0.0"
+      ]
+    ],
+    "policies": [
+      "Instructional outcome evidence"
+    ],
+    "parent": "b9428d80c25518cc5af705d0434f9346e286243e"
   }
 ]

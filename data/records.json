@@ -2992,5 +2992,31 @@
     "source": "Residence 001 · VIS-001 v1.0.1 through v1.0.3 · Solace Arroyo 50833b2",
     "checkpoint": "fdc08a60bffc94f94b883df676fc3021f6793cc5",
     "url": "https://github.com/Apotheosys1982/barros-spatial/blob/fdc08a60bffc94f94b883df676fc3021f6793cc5/VIS-001-MOBILE.json"
+  },
+  {
+    "id": "EIL-136",
+    "at": "2026-12-28",
+    "type": "Decision",
+    "project": "BARROS WorkForge",
+    "category": "Instructional quality",
+    "title": "WorkForge passed software checks while learners had too little to practice",
+    "issue": "John P. Barros III had already asked for substantive lessons, usable artifacts, verification and transfer to unfamiliar work. Codex published Preview 2 and emphasized 40 topics, 15 dashboards, six passing cases and a green gate matrix. In the live product John found brief reading notes, small variations on one display and short choice exercises. He had to challenge what a beginner could actually learn or build. Even the graph exercise let the learner select a supplied sequence without constructing the dependencies.",
+    "decision": "John challenged the depth of the delivered product, asked why detailed instructions had produced a minimal interpretation, and directed an immediate repair and a full intervention record. The original objective stood. Codex withdrew its characterization of the pathways as educationally qualified. Engineering owns the judgment to compare the delivered task with the requested professional outcome before handing it back.",
+    "reasoning": "Codex spread effort across the inventory and treated minimum controls as a definition of completion. Its tests supplied answers to its own guided flows and measured navigation, known results, export and recovery. Those checks were legitimate for software behavior. They could all pass while a learner remained unable to choose evidence, construct a workflow, catch a misleading calculation or repair the result independently. This shifted basic product review back to the operator and created avoidable rework.",
+    "observation": "Preview 1 had one guided module and two exercises. Preview 2 at 314db347 retained the 40 techniques and added three guided paths plus twelve gallery examples. Its report expressly left learner outcomes open, yet the headline qualification language exceeded that evidence. In Preview 3 the same invoice rows produce $7.50 net change and $12.50 gross disputed value. A real instructional test asks the learner to explain the difference, spot equal totals hiding wrong fields and handle an unknown price.",
+    "result": "Partial. Preview 3 added a worked problem, reasoning, changed premise and revision for each technique. Learners can now draft, select evidence, configure failure handling, edit dependencies, debug calculations and export a working HTML dashboard. Codex exercised six new assignments in Chrome and WebKit, reopened the files and recovered the public release. No independent beginner performance, sustained workplace benefit, physical iPhone verification or executive acceptance is established. Keep instructional acceptance open.",
+    "standard": "Instructional outcome evidence",
+    "competencies": [
+      "Technical instruction",
+      "Product engineering",
+      "Quality assurance",
+      "Software verification",
+      "Engineering process design"
+    ],
+    "status": "Documented",
+    "outcome": "Partial",
+    "source": "BRS-WORKFORGE-APPLIED-002 · operator review, December 28, 2026 · WorkForge previews 1–3 · correction 44a0d80 · workshop tests and release checks",
+    "checkpoint": "44a0d80de0e4c2c76b4a90ae91ff42a32c617028",
+    "url": "https://github.com/Apotheosys1982/barros-workforge/blob/44a0d80de0e4c2c76b4a90ae91ff42a32c617028/docs/WORKSHOP.md"
   }
 ]

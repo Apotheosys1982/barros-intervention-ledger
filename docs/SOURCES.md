@@ -54,3 +54,7 @@ The report’s earlier warnings already appear under readiness and continuity (0
 EIL-131 uses the operator’s clarification, private service definition, supervisor code inspection, process ancestry, the service manager’s effective override, listener checks and the [sanitized observation](../verification/service-lifecycle.json). The reporting date is the correction day. The first shutdown was the preceding day. The private records stay outside the repository. The public receipt covers a later observation of the current session. A status call is insufficient to prove the cause of a VPN reconnect, and a configured override is insufficient to prove what will happen at the next login.
 
 BARROS-EIL-003 preserves EIL-133 and records a new governance decision in EIL-134. [The source crosswalk and limits](INHERITANCE.md) distinguish the engineering account from independent observations. The new interpretation edges record policy analysis.
+
+## December 28 · EIL-136
+
+[WorkForge review and public evidence](WORKFORGE.md) separates operator judgment, authored tests and independent learner observation. The private conversation is withheld. EIL-111 and EIL-114 are editorial analogies. No new participant study is claimed.

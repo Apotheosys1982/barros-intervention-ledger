@@ -1,4 +1,4 @@
-## Surface edition · v1.4.1
+## Surface edition · v1.4.2
 
 Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Published engineering records only. A procedure entry does not certify an application. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
 
@@ -38,8 +38,13 @@ A dependency import alone cannot establish inheritance. Follow skills/eil-depend
 
 ## BARROS engineering · Cumulative Architectural Inheritance · EIL-134
 
-For BARROS engineering only, recover → resolve → consume → extend → verify → propagate. At initialization, recovery, upgrade and delivery changes, use the [Ledger reviewer contract](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.1/docs/INHERITANCE.md) and eil-architectural-inheritance. Identify the owner, pin source and dependency digests, separate content, and prove the loaded implementation affects results in two independent projects with unseen input and preserved controls. Reject unauthorized replacements, ignored outputs, stale receipts and lost features. Document limitations, propagate verified upgrades and retest each consumer before closing a capability claim. Demo success alone cannot authorize closure. Preserve existing access limits and approval requirements.
+For BARROS engineering only, recover → resolve → consume → extend → verify → propagate. At initialization, recovery, upgrade and delivery changes, use the [Ledger reviewer contract](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/docs/INHERITANCE.md) and eil-architectural-inheritance. Identify the owner, pin source and dependency digests, separate content, and prove the loaded implementation affects results in two independent projects with unseen input and preserved controls. Reject unauthorized replacements, ignored outputs, stale receipts and lost features. Document limitations, propagate verified upgrades and retest each consumer before closing a capability claim. Demo success alone cannot authorize closure. Preserve existing access limits and approval requirements.
 
 ## EIL-135 · Delivery is part of inheritance
 
 Before public rollout, pin the strongest qualified launcher, approved access, source package, image quality and size budgets outside the candidate. Reject a private wrapper on a public entry, a monolithic offline substitution, unreviewed mobile reductions or stale assets. Do not change access for other destinations. Use clean anonymous clients, force a retry and exercise an observable action. Compare the GitHub download with the served runtime. Keep physical device and visual acceptance separate. Block release closure on missing evidence. A successful build, a screenshot, HTTP 200 and a deployment notification are each insufficient.
+
+
+## EIL-136 · Instructional quality
+
+For instructional claims read [the WorkForge intervention](docs/WORKFORGE.md) and [the proposed diagnostic](skills/eil-instructional-depth/SKILL.md). Separate software tests from learner observation, record assistance and leave transfer open without a fresh independently reviewed task.

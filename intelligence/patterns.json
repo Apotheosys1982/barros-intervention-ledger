@@ -1344,5 +1344,47 @@
         "change": "Include the delivery path and independent anonymous recovery after the Residence launch failure."
       }
     ]
+  },
+  {
+    "id": "instructional-depth",
+    "name": "Test whether a learner can transfer a skill",
+    "version": "1.0.0",
+    "origins": [
+      "EIL-136"
+    ],
+    "policies": [
+      "Instructional outcome evidence"
+    ],
+    "symptoms": [
+      "shallow curriculum",
+      "barely usable lessons",
+      "module count hides missing practice",
+      "quiz passes without understanding",
+      "dashboard examples lack substance",
+      "teaching depth",
+      "WorkForge"
+    ],
+    "cause": "Engineering optimized for coverage and measured the controls it built instead of observing the learner perform the requested job.",
+    "applies": "A training product claims competence, readiness or instructional completeness on the strength of visible content, guided answers or automated runs.",
+    "avoid": "Retain software regression checks. Do not grade open reasoning by keyword or a model’s opinion alone. Use authorized synthetic material and never publish private learner activity.",
+    "evidence": "Original professional objective, prior lesson and claim, learner-created artifact, new scenario, independent expected result, help provided, failure and revision, and separate human decision",
+    "diagnose": "Start with the task an employee should perform unaided. Follow the published path from a blank attempt. Remove supplied answers. Check whether a learner could finish by copying the example or changing labels. Identify the first missing decision.",
+    "correct": "Complete one vertical path before multiplying examples. Teach a concept with contrasting outcomes, require an original attempt, expose a credible error, support revision and give the learner an inspectable artifact to reopen. Preserve remaining gaps in the release summary.",
+    "verify": "Have a separate reviewer derive the expected outcome before seeing the implementation. Observe a learner on a materially different problem. Ask for an explanation, a correction and recovery. Report assistance and unresolved outcomes. Never convert a browser trace into evidence of human mastery.",
+    "checks": [
+      "Professional task and independent criteria defined",
+      "Worked contrast and learner-authored attempt observed",
+      "Plausible error detected and corrected",
+      "Artifact reopened and changed outside the guided flow",
+      "Unfamiliar task reviewed with assistance disclosed",
+      "Software evidence and human decisions reported separately"
+    ],
+    "qualification": "proposed",
+    "history": [
+      {
+        "version": "1.0.0",
+        "change": "Derived from operator intervention on WorkForge Preview 2. Instructional acceptance remains open."
+      }
+    ]
   }
 ]

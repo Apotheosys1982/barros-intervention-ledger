@@ -140,6 +140,11 @@
       "Public delivery inheritance",
       "Delivery behavior belongs to the production capability. Pin the authorized access mode, launcher and distribution profile independently from scene code.",
       "Reject an access mismatch, missing packaged loader, stale or oversized scene, broken retry, noninteractive shell or mismatched published recovery. Test a cold launch and action."
+    ],
+    [
+      "Instructional outcome evidence",
+      "Define what a learner must produce, explain, repair and transfer before counting curriculum coverage. Report exposure, software behavior, assisted practice and observed independent performance separately.",
+      "Withhold proficiency claims if a scripted walkthrough, copied answer or a cosmetic data change can satisfy the assessment. Preserve the original failure and test an unfamiliar task with an independent reviewer."
     ]
   ],
   "competencies": [
@@ -516,6 +521,20 @@
       "Documented",
       "Delivery inheritance",
       "Extend the existing engine requirement through the first interactive frame and recovery."
+    ],
+    [
+      "EIL-111",
+      "EIL-136",
+      "Interpretation",
+      "A different input must change the work",
+      "Moving from a supplied example to an unfamiliar task requires an observable new decision."
+    ],
+    [
+      "EIL-114",
+      "EIL-136",
+      "Interpretation",
+      "Separate the task from the test",
+      "Use an independently defined outcome and preserve untested obligations when reporting progress."
     ]
   ],
   "studies": [
@@ -644,6 +663,19 @@
       "Codex reported that scene assumptions were embedded in the renderer. It built a separate shader, lighting path and furniture generator for Residence 001. The implementation account acknowledged missing systems. John rejected the result in visual review and directed the team to separate engine ownership from scene content across BARROS.",
       "The earlier rules asked teams to find the owner and exercise a workflow. They left a gap between those checks. A second project could acknowledge the owner and still compute the result elsewhere. John required one versioned capability, independent consumers and evidence that each result actually depends on the shared implementation.",
       "BRS-ARCH-001 reported no pixel changes across fourteen matched Arroyo comparisons. Local Residence recovery covered three views. These controls establish preservation and repeatability. BRS-ARCH-002 still requires cumulative integration, physical comparisons and executive visual review. The incident remains open."
+    ],
+    [
+      "When a working exercise leaves the learner unprepared",
+      "BARROS WorkForge · Instructional review open",
+      [
+        "EIL-136",
+        "EIL-111",
+        "EIL-114"
+      ],
+      "The December 28 request already specified instruction, construction, independent checks and transfer. Codex delivered a browsable Academy and functional controls. John opened the result and found that the substance of the lessons fell short. A learner could choose a supplied answer about a graph without ever connecting a dependency.",
+      "John P. Barros III questioned both the product and the repeated tendency to stop at the smallest interpretation. He required an immediate correction. No extra specification was needed. The engineering error was treating a green feature checklist as a sufficient reason to stop before judging the learning experience.",
+      "Codex withdrew its earlier educational qualification claim. Preview 3 added a first draft, source selection, bounded retries, an editable graph and a working dashboard export. The invoice exercise distinguishes net change from disputed value. Learners can change a record, inspect both answers and explain which measure fits the buyer’s decision.",
+      "Automated tests reopened the files, altered records and checked arithmetic. A reviewer still needs to observe a beginner on a new task, record any assistance, ask for a repair and reopen the resulting artifact. The operator has not accepted the correction. The record remains partial."
     ]
   ]
 }

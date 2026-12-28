@@ -29,5 +29,6 @@
   "independent-reconciliation": "matching fields but wrong price on the contract from same source comparison",
   "shared-authority": "a shared active selection and global revision cause unrelated reviews to collide",
   "service-lifecycle": "Tailscale keeps reopening after login even though the server was stopped",
-  "architectural-inheritance": "replacement shader lost historical features despite successful demo-specific engine documentation"
+  "architectural-inheritance": "replacement shader lost historical features despite successful demo-specific engine documentation",
+  "instructional-depth": "shallow curriculum passes a quiz but learners cannot transfer a skill"
 }

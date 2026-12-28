@@ -1,6 +1,19 @@
 # BARROS Engineering Intervention Ledger
 
-[![Engineering Intervention Ledger v1.4.1](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.1) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+[![Engineering Intervention Ledger v1.4.2](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.2) · [**Open the live workspace**](https://barros-intervention-ledger.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+
+## What’s new in BARROS Engineering Intervention Ledger v1.4.2
+
+[Read EIL-136](https://barros-intervention-ledger.netlify.app/#record/EIL-136) · [Case study 8](https://barros-intervention-ledger.netlify.app/#study/8) · [Review procedure](https://barros-intervention-ledger.netlify.app/#procedure/instructional-depth)
+
+- Follow the WorkForge review from the original assignment to the point where John P. Barros III had to intervene. The record explains why a working dashboard and a passed exercise did not establish what a learner could do independently.
+- Compare a net invoice change of $7.50 with $12.50 in disputed value. Use the example to ask a learner to diagnose a plausible wrong result and transfer the method to a new case.
+- Search for “shallow curriculum” in the procedure registry. The proposed skill separates software checks, assisted practice, independent performance and executive acceptance. WorkForge instructional acceptance remains open.
+- The preceding v1.4.1 tag added EIL-135 on public demo delivery, including anonymous launch, interruption recovery and source agreement. Those controls remain in place.
+
+The catalog now contains 136 records, eight studies, 32 diagnostic procedures and 29 standards. [Detailed intervention and sources](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/docs/WORKFORGE.md) · [Recovery](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/docs/RECOVERY.md)
+
+John P. Barros III directed the intervention. Codex implemented the correction and wrote this technical summary. The evidence covers software behavior. No independent learner outcome or physical device acceptance is claimed. Check the attached bundle, site archive and verification package against SHA256SUMS.
 
 ## Featured case · [When a Demonstration Is Mistaken for the Capability](https://barros-intervention-ledger.netlify.app/#study/7)
 
@@ -14,7 +27,7 @@ Published engineering records only. A procedure entry does not certify an applic
 
 <a href="https://barros-intervention-ledger.netlify.app/"><img alt="Start here" src="docs/badges/start.svg"></a> <a href="docs/ARCHITECTURE.md"><img alt="Read architecture" src="docs/badges/design.svg"></a> <a href="docs/RECOVERY.md"><img alt="Verify recovery" src="docs/badges/restore.svg"></a>
 
-[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.4.1](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.1) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
+[**Open the ledger**](https://barros-intervention-ledger.netlify.app/) · [Release v1.4.2](https://github.com/Apotheosys1982/barros-intervention-ledger/releases/tag/v1.4.2) · [Changes](CHANGELOG.md) · [BLACKBOX](BLACKBOX.md)
 
 John P. Barros III directed the work documented here. This edition reconstructs technical decisions from dated instructions, reviews, engineering logs, Git checkpoints and recovery receipts. Each entry separates the problem, human direction, editorial reasoning, recorded outcome and a future regression check. Codex implemented the application and prepared the editorial reconstruction under BARROS-EIL-001.
 
@@ -38,11 +51,11 @@ When a demo succeeds but the standalone application cannot process a new input, 
 
 The catalog contains 135 interventions, 31 procedures and skills, 28 standards and 51 lineage links. The release reviewer includes one positive fixture and 13 rejection controls. The operator rejected the visual result of the first mobile package. That decision stands separately from successful browser and recovery tests. Physical iPhone acceptance remains open.
 
-## Operational intelligence · v1.4.1
+## Operational intelligence · v1.4.2
 
 [Find a procedure](https://barros-intervention-ledger.netlify.app/#operations) · [Agent contract](CONTRACT.md) · [Manifest](intelligence/manifest.json) · [Independent trial](docs/EXPERIMENT.md) · [Maintain the registry](docs/OPERATIONS.md)
 
-31 diagnostic procedures and 31 agent skills connect the 135 source records to 28 prevention policies. Search a checkout without installing anything beyond Node 22.
+32 diagnostic procedures and 32 agent skills connect the 136 source records to 29 prevention policies. Search a checkout without installing anything beyond Node 22.
 
 ```sh
 node tools/eil.mjs search "the release gate is green despite a failed job"
@@ -56,13 +69,13 @@ Read the matched skill and its source evidence before acting. Two independently 
 - [Fieldnote and CognitionForge](https://barros-intervention-ledger.netlify.app/#record/EIL-077) · Who decides whether a generated answer reaches the user?
 - [VoiceForge](https://barros-intervention-ledger.netlify.app/#record/EIL-047) · What changed when the keyboard opened on a real phone?
 - [ClaimsForge](https://barros-intervention-ledger.netlify.app/#record/EIL-108) · What does a recovery receipt actually prove?
-- [Seven case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
+- [Eight case studies](https://barros-intervention-ledger.netlify.app/#studies) · Follow a problem through the corrective decision to the limits of the available evidence.
 
-## Coverage · December 26, 2026
+## Coverage · December 28, 2026
 
-135 entries across 33 project and workstream labels. Dated evidence runs from May 4 to December 26, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 57 entries expand coverage.
+136 entries across 34 project and workstream labels. Dated evidence runs from May 4 to December 28, 2026, with gaps. The [original December 17–24 review](https://barros-intervention-ledger.netlify.app/#interventions?baseline=1) remains identifiable as 60 direct or repeated interventions and 18 review findings. Another 58 entries expand coverage.
 
-The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 262 record associations. The [28 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [51 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
+The [competency index](https://barros-intervention-ledger.netlify.app/#competencies) maps 15 competencies to 267 record associations. The [29 standards](https://barros-intervention-ledger.netlify.app/#standards) include checks for future work. The [53 lineage relationships](https://barros-intervention-ledger.netlify.app/#lineage) distinguish documented links, dependencies and interpretations. See [source scope](docs/SOURCES.md) before interpreting counts.
 
 ## Run locally
 

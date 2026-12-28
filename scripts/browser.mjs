@@ -126,6 +126,9 @@ try {
       "procedure/architectural-inheritance",
       "record/EIL-134",
       "record/EIL-135",
+      "record/EIL-136",
+      "study/8",
+      "procedure/instructional-depth",
       "record/EIL-130",
       "record/EIL-131",
       "projects",
@@ -135,6 +138,13 @@ try {
       await p.goto(base + "/#" + route);
       await check(route.replace("/", "_"));
       assert((await p.locator("main a").count()) > 0);
+      if (route === "record/EIL-136") {
+        assert.match(await p.locator(".split").innerText(), /too little to practice/i);
+        assert.match(await p.locator(".split").innerText(), /Partial/);
+        await click('.split a[href="#procedure/instructional-depth"]');
+        await p.getByRole("heading",{name:/learner can transfer a skill/i}).waitFor();
+      }
+      if (route === "study/8") assert.match(await p.locator(".story").first().innerText(), /learner unprepared/i);
       if (route === "record/EIL-135") assert.match(await p.locator("main").innerText(), /public walkthrough stalled/i);
       if (route === "record/EIL-131") {
         assert.match(

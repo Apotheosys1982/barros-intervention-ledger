@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "historicalOnly": {},
-  "version": "1.4.1",
+  "version": "1.4.2",
   "records": "data/records.json",
   "policies": [
     {
@@ -171,6 +171,12 @@
       "name": "Public delivery inheritance",
       "rule": "Delivery behavior belongs to the production capability. Pin the authorized access mode, launcher and distribution profile independently from scene code.",
       "regression": "Reject an access mismatch, missing packaged loader, stale or oversized scene, broken retry, noninteractive shell or mismatched published recovery. Test a cold launch and action."
+    },
+    {
+      "id": "instructional-outcome-evidence",
+      "name": "Instructional outcome evidence",
+      "rule": "Define what a learner must produce, explain, repair and transfer before counting curriculum coverage. Report exposure, software behavior, assisted practice and observed independent performance separately.",
+      "regression": "Withhold proficiency claims if a scripted walkthrough, copied answer or a cosmetic data change can satisfy the assessment. Preserve the original failure and test an unfamiliar task with an independent reviewer."
     }
   ],
   "items": [
@@ -2115,6 +2121,59 @@
       ],
       "skill": "skills/eil-architectural-inheritance/SKILL.md",
       "regression": "check:architectural-inheritance"
+    },
+    {
+      "id": "instructional-depth",
+      "name": "Test whether a learner can transfer a skill",
+      "version": "1.0.0",
+      "origins": [
+        "EIL-136"
+      ],
+      "policies": [
+        "Instructional outcome evidence"
+      ],
+      "symptoms": [
+        "shallow curriculum",
+        "barely usable lessons",
+        "module count hides missing practice",
+        "quiz passes without understanding",
+        "dashboard examples lack substance",
+        "teaching depth",
+        "WorkForge"
+      ],
+      "cause": "Engineering optimized for coverage and measured the controls it built instead of observing the learner perform the requested job.",
+      "applies": "A training product claims competence, readiness or instructional completeness on the strength of visible content, guided answers or automated runs.",
+      "avoid": "Retain software regression checks. Do not grade open reasoning by keyword or a model’s opinion alone. Use authorized synthetic material and never publish private learner activity.",
+      "evidence": "Original professional objective, prior lesson and claim, learner-created artifact, new scenario, independent expected result, help provided, failure and revision, and separate human decision",
+      "diagnose": "Start with the task an employee should perform unaided. Follow the published path from a blank attempt. Remove supplied answers. Check whether a learner could finish by copying the example or changing labels. Identify the first missing decision.",
+      "correct": "Complete one vertical path before multiplying examples. Teach a concept with contrasting outcomes, require an original attempt, expose a credible error, support revision and give the learner an inspectable artifact to reopen. Preserve remaining gaps in the release summary.",
+      "verify": "Have a separate reviewer derive the expected outcome before seeing the implementation. Observe a learner on a materially different problem. Ask for an explanation, a correction and recovery. Report assistance and unresolved outcomes. Never convert a browser trace into evidence of human mastery.",
+      "checks": [
+        "Professional task and independent criteria defined",
+        "Worked contrast and learner-authored attempt observed",
+        "Plausible error detected and corrected",
+        "Artifact reopened and changed outside the guided flow",
+        "Unfamiliar task reviewed with assistance disclosed",
+        "Software evidence and human decisions reported separately"
+      ],
+      "qualification": "proposed",
+      "history": [
+        {
+          "version": "1.0.0",
+          "change": "Derived from operator intervention on WorkForge Preview 2. Instructional acceptance remains open."
+        }
+      ],
+      "projects": [
+        "BARROS WorkForge"
+      ],
+      "evidenceStatus": {
+        "EIL-136": "Documented"
+      },
+      "policyIds": [
+        "instructional-outcome-evidence"
+      ],
+      "skill": "skills/eil-instructional-depth/SKILL.md",
+      "regression": "check:instructional-depth"
     }
   ],
   "indexes": {
@@ -2144,6 +2203,9 @@
       ],
       "BARROS Surface": [
         "release-sync"
+      ],
+      "BARROS WorkForge": [
+        "instructional-depth"
       ],
       "CapabilityForge": [
         "inventory-first",
@@ -2314,6 +2376,9 @@
       "VPN will not quit": [
         "service-lifecycle"
       ],
+      "WorkForge": [
+        "instructional-depth"
+      ],
       "access key before passkey": [
         "workspace-isolation"
       ],
@@ -2340,6 +2405,9 @@
       ],
       "badges": [
         "editorial-focus"
+      ],
+      "barely usable lessons": [
+        "instructional-depth"
       ],
       "blinking dots": [
         "stream-feedback"
@@ -2379,6 +2447,9 @@
       ],
       "crash loop": [
         "offline-start"
+      ],
+      "dashboard examples lack substance": [
+        "instructional-depth"
       ],
       "demo mismatch": [
         "behavior-proof"
@@ -2521,6 +2592,9 @@
       "model names": [
         "editorial-focus"
       ],
+      "module count hides missing practice": [
+        "instructional-depth"
+      ],
       "nested product omitted": [
         "product-coverage"
       ],
@@ -2580,6 +2654,9 @@
       ],
       "public sandbox private workspace": [
         "workspace-isolation"
+      ],
+      "quiz passes without understanding": [
+        "instructional-depth"
       ],
       "ready but idle": [
         "behavior-proof"
@@ -2649,6 +2726,9 @@
       ],
       "service unavailable": [
         "incident-history"
+      ],
+      "shallow curriculum": [
+        "instructional-depth"
       ],
       "shared URL": [
         "product-coverage"
@@ -2721,6 +2801,9 @@
       ],
       "tag mismatch": [
         "release-sync"
+      ],
+      "teaching depth": [
+        "instructional-depth"
       ],
       "technical jargon": [
         "editorial-focus"
@@ -2862,6 +2945,9 @@
       "Test setup exhausts memory or storage": [
         "resource-budget"
       ],
+      "Test whether a learner can transfer a skill": [
+        "instructional-depth"
+      ],
       "The interface can do something its agent cannot": [
         "agent-parity"
       ],
@@ -2916,6 +3002,9 @@
       ],
       "implementation-accountability": [
         "incident-history"
+      ],
+      "instructional-outcome-evidence": [
+        "instructional-depth"
       ],
       "knowledge-boundary-awareness": [
         "knowledge-gaps"
@@ -3433,6 +3522,9 @@
       "EIL-135": [
         "release-sync",
         "architectural-inheritance"
+      ],
+      "EIL-136": [
+        "instructional-depth"
       ]
     },
     "skill": {
@@ -3477,6 +3569,9 @@
       ],
       "skills/eil-input-chain/SKILL.md": [
         "input-chain"
+      ],
+      "skills/eil-instructional-depth/SKILL.md": [
+        "instructional-depth"
       ],
       "skills/eil-inventory-first/SKILL.md": [
         "inventory-first"
