@@ -97,3 +97,17 @@ A second failure occurred between applications. A simulated decision could stay 
 3. Ask new questions with changed quantities, ordinary vocabulary, topic changes and a legitimately unknown fact. Check the actual explanation, why it applies and the next action. Freeze discovered failures as regressions and reserve new questions for independent review.
 4. Read a real exported file at the receiving end. Change a claim, remove its status, replay an old version and supply a correct digest over misleading prose. Demand a hold even if bytes agree. Treat draft, independent review and authorized execution separately.
 5. Publish the evaluation address and exact recoverable source together. Leave acceptance open until an independent observer reproduces the intended outcome. Routing, keyword scores, build success, screenshots and agreement between advisers cannot close this gate.
+
+### EIL-139 follow-up · Respect the product definition before preserving an interaction
+
+The operator intervened again when a reference workspace still asked people to complete training forms. Earlier engineering and independent reviews both reinforced the error. They rewarded evidence collection and treated an explicit product correction as an extra feature. A filled form, a count of accessible URLs and an exact response replay each answered a narrower question than whether the reader received a useful answer.
+
+For the instructional workspace apply these controls before claiming delivery.
+
+1. Start from the current governing definition. An older implementation can supply a calculation or workflow without retaining an obsolete interface. Remove learner scoring, response gates and optional quizzes at their source. Keep adverse cases in engineering checks.
+2. Enter with no saved state. Read the original prompt, complete answer, changed instruction and revised result without clicking for a solution. A blank first task or an answer hidden behind a form fails this inspection.
+3. Follow a fresh question from the same composer to a specific source and actual operation. Download the result. Open it independently and vary the input. Confirm that a withheld action stays withheld. A routing trace alone is insufficient.
+4. Verify the real screen edges, safe areas and keyboard access. Measuring only the internal reader missed a clipped mobile send button. Record the viewport and preserve the failed observation alongside the correction.
+5. Keep independent acceptance separate. Link claims to rendered states, saved files and a reviewer who did not build the candidate. Leave unavailable observations open. Never transfer routine testing to the executive.
+
+This is a proposed extension to the existing intervention. It changes no historical status or published acceptance decision.
